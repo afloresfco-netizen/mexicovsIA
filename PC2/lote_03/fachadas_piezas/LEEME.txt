@@ -1,0 +1,15 @@
+MUESTRA PRELIMINAR — FACHADAS CENTRO — CODEX B, PC 2
+20 diciembre 2026. Una pieza por tipo; pendiente revisión de A antes de ampliar.
+
+Archivo                         ancho x fondo x alto (m)   triángulos
+SM_Balcon_Centro_01.fbx         1.80 x 0.58 x 1.07        312
+SM_Puerta_Centro_01.fbx         1.20 x 0.154 x 2.60       348
+SM_Ventana_Centro_01.fbx        1.22 x 0.19 x 1.76        144
+
+Piezas originales creadas proceduralmente por Codex para este proyecto; sin recursos externos ni marcas. Autorizadas para uso y modificación en el proyecto. No requieren texturas ni materiales; las vistas PNG usan un material gris únicamente para revisión. UV de proyección cúbica, ajustar escala/orientación de materiales al integrar.
+
+Ejes de trabajo: X ancho, Z arriba, frente hacia -Y; origen central en la base, sobre el plano posterior de fachada. Exportación FBX -Y/Z, unidades de escena en metros, escala FBX_ALL. Piezas superpuestas: la puerta y la ventana no recortan el muro. Formadas por cajas unidas como un objeto con componentes intersecados; no son una malla continua ni tienen colisión o LOD dedicados. Son una muestra de silueta, con acabado y detalle limitados, no un kit fotorrealista terminado.
+
+Validación: Blender 5.2.2 LTS exportó cada FBX y lo reimportó en una escena limpia; comprobó un objeto de malla, dimensiones con tolerancia de 5 mm y origen en cero. Conteos y mediciones en validacion.json; vistas PNG generadas desde los FBX reimportados. No se probó importación en Unreal, orientación final, materiales, colisiones ni rendimiento. La laptop debe hacer esa prueba.
+
+generar.py reproduce los modelos y vistas. ejecutar.sh toma el candado local antes de ejecutar Blender y lo libera al terminar. No ejecutar si otro productor usa Blender. Siguiente paso: revisar las capturas y probar los FBX en la laptop; ampliar a tres variantes por tipo solo tras revisión.

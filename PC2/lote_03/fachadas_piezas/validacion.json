@@ -1,0 +1,32 @@
+{
+  "SM_Balcon_Centro_01.fbx": {
+    "medidas_m": [
+      1.7999999523162842,
+      0.5800000429153442,
+      1.0699999332427979
+    ],
+    "triangulos": 312,
+    "importado": true,
+    "vertices": 208
+  },
+  "SM_Puerta_Centro_01.fbx": {
+    "medidas_m": [
+      1.2000000476837158,
+      0.15399999916553497,
+      2.5999999046325684
+    ],
+    "triangulos": 348,
+    "importado": true,
+    "vertices": 232
+  },
+  "SM_Ventana_Centro_01.fbx": {
+    "medidas_m": [
+      1.2200000286102295,
+      0.1899999976158142,
+      1.7599999904632568
+    ],
+    "triangulos": 144,
+    "importado": true,
+    "vertices": 96
+  }
+}
