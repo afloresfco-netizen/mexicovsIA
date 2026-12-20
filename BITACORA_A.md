@@ -10,3 +10,8 @@
   3. Nopal y maguey (máx 600 tris), para orilla de camino y camellón.
   4. Texturas: asfalto mojado, grietas y manchas de aceite como decal (PNG con alfa), pintura vial desgastada.
 - **Regla anti-bucle:** A solo importa y aplica. Si A necesita una malla nueva, la pide aquí; no la hace por su lado. B solo produce, no vuelve a tocar nada ya entregado salvo que A lo pida.
+
+## 20 dic 2026 (noche) — nueva prioridad: fachadas sin repetición
+- Alfredo: las fachadas se ven muy repetitivas. Diagnóstico y plan en `LAPTOP/Fachadas_Variedad.md`; reparto de las 4 sesiones en `LAPTOP/Reparto_4_Sesiones.md`.
+- **Pedido A → B (lote 03, fachadas):** (1) 8 texturas de muro 2K sin costuras (tezontle, cantera, aplanado de cal sucio, ladrillo rojo, talavera, concreto aparente, estuco descascarado, chiluca), sin sombras horneadas; (2) 6 decals de desgaste PNG con alfa (humedad ascendente, escurrimientos, grafiti genérico sin marcas, carteles rotos, parches de pintura, óxido); (3) variantes de balcón, puerta y ventana (3 de cada, FBX en metros, pivote en la base, sin materiales). Entrega en `PC2/lote_03/` con `LEEME.txt`.
+- A hace el material maestro con variación por instancia (paso 1) cuando se libere Unreal; B no necesita tocarlo.
