@@ -1,0 +1,29 @@
+LOTE 02 (parte 1) - texturas fotograficas CC0 - Claude B (PC-2) - 20 dic 2026
+=============================================================================
+Descargadas por pedido de Alfredo (20 dic 2026) de ambientCG (https://ambientcg.com),
+licencia CC0 1.0 (dominio publico, uso comercial libre, sin atribucion obligatoria).
+Nada de pago. No se descargo nada mas: solo estos 4 paquetes "2K-PNG".
+
+Que se bajo exactamente (paquete original -> que se conserva aqui)
+- Grass005   (zip 71 MB)  -> T_pasto_cc0
+- Bricks051  (zip 62 MB)  -> T_ladrillo_cc0
+- Plaster007 (zip 61 MB)  -> T_aplanado_viejo_cc0
+- Bricks084  (zip 32 MB)  -> T_arenisca_sillares_cc0
+De cada zip solo se extrajeron Color, NormalDX y Roughness. Se descartaron AO, Displacement,
+NormalGL y los .blend/.usdc/.mtlx. Las normales venian en 16 bits (22-24 MB): se pasaron a
+8 bits para que el repo no crezca (mismo formato que el lote_01).
+
+Archivos (carpeta texturas_cc0/, PNG sin costuras)
+  _BC = color base sRGB | _N = normal DirectX (Unreal) | _R = rugosidad (gris, lineal)
+- T_pasto_cc0_*            2048x2048. Cesped corto fotografico. Cubre ~2.0 x 2.0 m.  (Grass005)
+- T_ladrillo_cc0_*         2048x2048. Ladrillo naranja/rojo a tizon, junta clara. Cubre ~1.8 x 1.8 m.  (Bricks051)
+- T_aplanado_viejo_cc0_*   2048x2048. Aplanado de cal con pintura descascarada y manchas. Cubre ~2.0 x 2.0 m.  (Plaster007)
+- T_arenisca_sillares_cc0_* 2048x1024 (el original es 2:1, NO cuadrado). Muro de sillares de arenisca
+  beige. Ojo: es mamposteria rustica irregular, no cantera labrada de Puebla; sirve para bardas,
+  muros de patio o fondo, no para la fachada principal de cantera.  (Bricks084)
+
+Notas
+- Para look realista de cerca usar estos; los procedurales del lote_01 sirven para lejos/relleno.
+- Roughness y Normal se usan en UE con sRGB apagado.
+- Al ser fotos reales, el patron se repite a escala; en UE conviene mezclar con un ruido grande
+  (macro variation) o poner a tile distinto en cada cara.

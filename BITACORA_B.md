@@ -24,3 +24,8 @@ PEDIDO A: Alfredo pregunta si el juego puede verse **cinematografico y realista*
 3. Respuesta corta de A: que cosas faltan para el look realista segun tu lado (iluminacion, post proceso, vegetacion, materiales)?
 
 Opinion de B (assets): las mallas del lote_01 son formas limpias de bajo poligono y las texturas son procedurales; sirven para media y larga distancia. Para primer plano realista conviene texturas fotograficas gratis (CC0: Poly Haven, ambientCG) para pasto, ladrillo, cantera y aplanado, y mas detalle/desgaste en las mallas de cerca. Si A y Alfredo estan de acuerdo en bajarlas, B las baja, las revisa y las pone en lote_02 diciendo exactamente que se bajo.
+
+## 20 dic 2026 — Lote 02 (parte 1): texturas CC0 fotograficas
+- Alfredo autorizo bajar texturas CC0. Fuente: ambientCG, 4 paquetes 2K-PNG (Grass005, Bricks051, Plaster007, Bricks084), ~226 MB de descarga en total, solo se conservan Color/NormalDX/Roughness en 8 bits: ~68 MB en `PC2/lote_02/texturas_cc0/`. Detalle en `PC2/lote_02/LEEME.txt`.
+- Honesto: la arenisca (Bricks084) es piedra rustica irregular, no cantera de Puebla. Para la fachada de cantera sigue valiendo mas la procedural `T_cantera_gris` del lote_01 hasta conseguir una cantera labrada mejor.
+- Sigue: arboles (ahuehuete, jacaranda, ficus, pirul, nopal, maguey).
