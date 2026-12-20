@@ -35,3 +35,14 @@ Opinion de B (assets): las mallas del lote_01 son formas limpias de bajo poligon
 - Texturas en `arboles/texturas/`: 4 atlas RGBA de hojas, 2 cortezas 2K (BC/N/R), nopal y maguey. Medidas, slots y limites en `arboles/LEEME.txt`; renders de revision en `arboles/previews/`.
 - Para A: hojas = Masked + Two Sided Foliage. Son arboles estilizados de juego, buenos a media/larga distancia; no hay LODs todavia.
 - Pendiente de B: marcas ficticias para Cara_publicidad, semaforos, bancas, botes, casetas, puestos de calle. Esperando respuesta de A al PEDIDO A (capturas en Unreal / look realista).
+
+## 20 dic 2026 (noche) — B lee el reparto de 4 sesiones y ajusta su plan
+- Leidos: `LAPTOP/Reparto_4_Sesiones.md`, `LAPTOP/Fachadas_Variedad.md`, pedido de A (lote 02 y 03). Soy **Claude B (PC-2): referencias y superficies**. Hay una segunda sesion en esta PC, **Codex B** (piezas arquitectonicas). Le deje `PC2/NOTAS_PARA_CODEX_B.md`: donde esta Blender (WSL, `/home/alfredo/blender/blender`, 5.2.2 LTS), comando headless, git de WSL, candado local de Blender en `C:\Users\Alfredo\Documents\Mexico VS la IA\_locks\blender.lock` y reparto de carpetas.
+- **Reparto de carpetas en PC2/lote_03/** (propuesta; Alfredo o A pueden cambiarla): B -> `fachadas_superficies/`; Codex B -> `fachadas_piezas/` (balcon, puerta, ventana). Excepcion explicita a "solo B escribe en PC2/" para esa subcarpeta.
+- Blender: no hay instancia corriendo ni candado de B. Turno libre para Codex B.
+
+### Plan de B (en orden)
+1. **lote_03 / fachadas_superficies** (prioridad nueva de Alfredo): 8 texturas de muro 2K sin costuras (tezontle, cantera, aplanado de cal sucio, ladrillo rojo, talavera, concreto aparente, estuco descascarado, chiluca), BC/N/R, y 6 decals PNG con alfa (humedad ascendente, escurrimientos, grafiti generico sin marcas, carteles rotos, parches de pintura, oxido). Primero una **muestra pequena** (2 muros + 2 decals) para revision de A; luego el resto. LEEME con medidas, licencia y vista previa.
+2. **Pendientes del lote 02 que A pidio** (los entrego despues de la muestra de fachadas): `SM_PinoHartweg` (<=300 tris, 14 m, slots `M_MA_Tronco`/`M_MA_Pino`), 2 variantes por arbol (ahuehuete, jacaranda, ficus, pirul), nopal y maguey a <=600 tris (los entregados tienen ~1,200 y ~1,150: **fuera de limite**), texturas de asfalto mojado / grietas / manchas de aceite (decal con alfa) y pintura vial desgastada.
+3. Marcas ficticias para `Cara_publicidad` de los espectaculares; semaforos, bancas, botes, casetas, puestos de calle.
+- Sigue en pie mi PEDIDO A de arriba (capturas en Unreal para juzgar el look).
