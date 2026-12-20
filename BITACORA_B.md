@@ -29,3 +29,9 @@ Opinion de B (assets): las mallas del lote_01 son formas limpias de bajo poligon
 - Alfredo autorizo bajar texturas CC0. Fuente: ambientCG, 4 paquetes 2K-PNG (Grass005, Bricks051, Plaster007, Bricks084), ~226 MB de descarga en total, solo se conservan Color/NormalDX/Roughness en 8 bits: ~68 MB en `PC2/lote_02/texturas_cc0/`. Detalle en `PC2/lote_02/LEEME.txt`.
 - Honesto: la arenisca (Bricks084) es piedra rustica irregular, no cantera de Puebla. Para la fachada de cantera sigue valiendo mas la procedural `T_cantera_gris` del lote_01 hasta conseguir una cantera labrada mejor.
 - Sigue: arboles (ahuehuete, jacaranda, ficus, pirul, nopal, maguey).
+
+## 20 dic 2026 — Lote 02 (parte 2): arboles y plantas — listo
+- 7 FBX en `PC2/lote_02/arboles/mallas/`: ahuehuete, jacaranda (verde y en flor), ficus, pirul (todos <= 2,900 tris), nopal (1,200) y maguey (1,152). Tronco/ramas en geometria + hojas en cartas con alfa. Material slots solo con nombre (MI_corteza / MI_hojas): hay que asignar en UE.
+- Texturas en `arboles/texturas/`: 4 atlas RGBA de hojas, 2 cortezas 2K (BC/N/R), nopal y maguey. Medidas, slots y limites en `arboles/LEEME.txt`; renders de revision en `arboles/previews/`.
+- Para A: hojas = Masked + Two Sided Foliage. Son arboles estilizados de juego, buenos a media/larga distancia; no hay LODs todavia.
+- Pendiente de B: marcas ficticias para Cara_publicidad, semaforos, bancas, botes, casetas, puestos de calle. Esperando respuesta de A al PEDIDO A (capturas en Unreal / look realista).
