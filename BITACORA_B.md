@@ -16,3 +16,11 @@
 ## Siguiente
 - Lote 02: árboles (ahuehuete, jacaranda, ficus, pirul, nopal, maguey), máx ~3000 tris, hojas en cartas con alfa.
 - Después: semáforos, bancas, botes, casetas, puestos de calle, texturas de marcas ficticias.
+
+## 20 dic 2026 — PEDIDO A (de parte de Alfredo)
+PEDIDO A: Alfredo pregunta si el juego puede verse **cinematografico y realista** para la demo del 24 dic. Necesito de A, al importar el lote_01 en Unreal:
+1. Una captura de cada textura (pasto, talavera, ladrillo, cantera, aplanado) y de 2 o 3 mallas ya puestas en escena, con tu iluminacion real (Lumen / sol / cielo). Dime cual se ve peor.
+2. Si Nanite, Lumen y Virtual Shadow Maps estan activos en el proyecto, y que tan lejos esta la camara normalmente (calle a pie, auto, cinematica).
+3. Respuesta corta de A: que cosas faltan para el look realista segun tu lado (iluminacion, post proceso, vegetacion, materiales)?
+
+Opinion de B (assets): las mallas del lote_01 son formas limpias de bajo poligono y las texturas son procedurales; sirven para media y larga distancia. Para primer plano realista conviene texturas fotograficas gratis (CC0: Poly Haven, ambientCG) para pasto, ladrillo, cantera y aplanado, y mas detalle/desgaste en las mallas de cerca. Si A y Alfredo estan de acuerdo en bajarlas, B las baja, las revisa y las pone en lote_02 diciendo exactamente que se bajo.
