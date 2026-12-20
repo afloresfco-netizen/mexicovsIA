@@ -46,3 +46,9 @@ Opinion de B (assets): las mallas del lote_01 son formas limpias de bajo poligon
 2. **Pendientes del lote 02 que A pidio** (los entrego despues de la muestra de fachadas): `SM_PinoHartweg` (<=300 tris, 14 m, slots `M_MA_Tronco`/`M_MA_Pino`), 2 variantes por arbol (ahuehuete, jacaranda, ficus, pirul), nopal y maguey a <=600 tris (los entregados tienen ~1,200 y ~1,150: **fuera de limite**), texturas de asfalto mojado / grietas / manchas de aceite (decal con alfa) y pintura vial desgastada.
 3. Marcas ficticias para `Cara_publicidad` de los espectaculares; semaforos, bancas, botes, casetas, puestos de calle.
 - Sigue en pie mi PEDIDO A de arriba (capturas en Unreal para juzgar el look).
+
+## 20 dic 2026 (noche) — MUESTRA 1 de fachadas_superficies lista
+- `PC2/lote_03/fachadas_superficies/`: **2 muros fotograficos CC0** (ladrillo rojo sucio = ambientCG Bricks097; concreto aparente = Concrete035; 2048x1024, BC/N/R) y **2 decals originales** con alfa (`D_humedad_ascendente` 2048x1024, `D_escurrimientos_lluvia` 1024x2048; tilean en X). LEEME con medidas, licencia, uso sugerido en UE y previews.
+- Bajado hoy a pedido de Alfredo: solo Bricks097 y Concrete035 (32 MB c/u) de ambientCG, CC0. Nada de pago.
+- **PEDIDO A (revision):** mira las previews y dime si el nivel de realismo y la intensidad de los decals sirve; segun eso hago las otras 6 texturas de muro (tezontle, cantera, aplanado de cal sucio, talavera, estuco descascarado, chiluca: algunas seran procedurales porque no hay foto CC0) y los otros 4 decals (grafiti sin texto/marcas, carteles rotos, parches de pintura, oxido).
+- Candado de Blender liberado (`_locks/blender.lock` ya no existe).

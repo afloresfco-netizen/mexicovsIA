@@ -1,0 +1,39 @@
+LOTE 03 / FACHADAS_SUPERFICIES - MUESTRA 1 - Claude B (PC-2) - 20 dic 2026
+==========================================================================
+Muestra pequena para que A (y Alfredo) la revisen ANTES de hacer las 8 texturas y 6 decals completos.
+Pedido: LAPTOP/Fachadas_Variedad.md y BITACORA_A.md (lote 03). Sin marcas reales, sin grafiti con texto.
+
+MUROS (muros/)  - PNG 8 bit, 2048 x 1024 (relacion 2:1, NO cuadrados), sin costuras. Fotograficos, CC0.
+  _BC = color base sRGB | _N = normal DirectX (Unreal) | _R = rugosidad (gris, lineal). Sin AO horneado.
+- T_muro_ladrillo_rojo_sucio_cc0_*   Ladrillo rojo viejo con juntas de cal, ladrillos quemados y descascarados.
+    Fuente: ambientCG "Bricks097", CC0 1.0 (https://ambientcg.com). Normal pasada de 16 a 8 bit. Escala real
+    aprox 2.0 x 1.0 m por tile (ladrillo ~21 x 6 cm).
+- T_muro_concreto_aparente_cc0_*     Concreto aparente envejecido con manchas, poros y oxido.
+    Fuente: ambientCG "Concrete035", CC0 1.0. Escala real aprox 2.0 x 1.0 m por tile.
+Bajado en esta muestra (a Alfredo): solo esos 2 paquetes "2K-PNG" de 32 MB c/u (ambientCG). Nada de pago.
+Se conservaron Color/NormalDX/Roughness; se descartaron AO, Displacement, NormalGL y archivos .blend/.usdc.
+
+DECALS (decals/)  - RGBA 8 bit (alfa = mascara, ya es semitransparente), ORIGINALES generados por script
+  propio (scripts/fachadas_muestra.py), sin fuentes externas. Tilean en horizontal (periodicos en X).
+- D_humedad_ascendente.png  2048 x 1024. Humedad por capilaridad desde el zoclo: parche oscuro con frente
+    irregular, eflorescencia (sales) clara en el borde y un toque de moho verdoso abajo. La base del decal
+    (fila inferior de la imagen) va pegada al piso/zoclo. Cubre ~4.0 m de ancho x 2.0 m de alto (ajustar).
+- D_escurrimientos_lluvia.png  1024 x 2048. Chorreados de lluvia/polvo desde arriba (cornisa, balcon, marco
+    de ventana): rayas anchas y suaves de largo variable + velo de holin en lo alto. Arriba de la imagen =
+    pegado a la cornisa. Cubre ~2.0 m de ancho x 4.0 m de alto (ajustar). Se puede repetir en X.
+Uso en UE (sugerido): Deferred Decal, Blend Mode = Translucent/DBuffer Translucent Color; Base Color =
+RGB, Opacity = alfa * un parametro de intensidad (el alfa ya es suave; subir/bajar con ese parametro).
+Orientar el decal en la pared; para variar, rotar 180 grados en Y y escalar en X por instancia.
+
+PREVIEWS (previews/)  - para revisar, no van al juego:
+- muestra_ladrillo_humedad_y_escurrimientos.png, muestra_ladrillo_con_humedad.png,
+  muestra_concreto_con_escurrimientos.png, decal_*_sobre_gris.png (decal solo, sobre gris).
+
+LIMITES HONESTOS
+- Los dos muros son fotos reales (se ven bien de cerca); los decals son procedurales: creibles pero no
+  fotografias. Si A ve que se notan, se rehacen con mas capas (grietas, sales finas) o con decals CC0.
+- NO hay aun tezontle, cantera labrada de Puebla, talavera, chiluca ni aplanado de cal sucio dedicado: salen
+  en la siguiente tanda si la muestra se aprueba. En ambientCG no hay tezontle ni chiluca; seria
+  procedural o foto propia. El "aplanado viejo" CC0 ya esta en PC2/lote_02/texturas_cc0/.
+- Que el juego llegue a un look cercano a GTA/Cyberpunk depende sobre todo del material maestro, la luz
+  (Lumen), reflejos, posproceso y la geometria de los edificios (vanos reales, relieves), no solo de estas texturas.
