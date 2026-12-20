@@ -1,0 +1,110 @@
+LOTE 01 - Claude B (PC-2) - 20 dic 2026
+============================================================
+Todo es ORIGINAL, generado por script propio en Blender 5.2.2 LTS + numpy (carpeta scripts/).
+Licencia: sin fuentes externas, sin descargas, sin marcas reales. Uso libre en Mexico Magico.
+
+MALLAS  (carpeta mallas/)  -  FBX, metros, +Z arriba, pivote en la base, SIN materiales
+------------------------------------------------------------
+Export: escala 1.0 'FBX All', ejes -Y adelante / +Z arriba. Al importar en UE: 1 m = 100 uu,
+sin crear materiales, sin 'combine meshes' (los espectaculares traen 2 mallas).
+Medidas = caja envolvente X (ancho) x Y (fondo) x Z (alto), en metros.
+
+SM_senal_verde_poste.fbx
+   medidas: 2.4 x 0.12 x 3.6 m | triangulos: 180 | mallas: SM_senal_verde_poste
+   Senal informativa verde en 2 postes. Cara del letrero hacia +Y. Panel 2.40x1.20 m, base del panel a 2.20 m (norma SCT/SICT: >=2.0 m).
+
+SM_senal_verde_portico.fbx
+   medidas: 13.9 x 0.9 x 6.29 m | triangulos: 556 | mallas: SM_senal_verde_portico
+   Portico de autopista, claro 13 m entre ejes de columnas, gabarito libre ~5.5 m. Cara de los letreros hacia +Y. Dos paneles (5.0x2.4 y 3.0x1.8 m).
+
+SM_senal_verde_brazo.fbx
+   medidas: 5.9 x 0.8 x 7.5 m | triangulos: 140 | mallas: SM_senal_verde_brazo
+   Senal verde de brazo en voladizo hacia +X (sobre el carril). Panel 4.0x2.2 m cara hacia +Y, poste 7.5 m.
+
+SM_poste_cables.fbx
+   medidas: 27.1 x 9.48 x 10.1 m | triangulos: 752 | mallas: SM_poste_cables
+   Poste de concreto 10 m con cruceta, aisladores, transformador y cables hacia el SIGUIENTE poste a +25 m en X (repetir cada 25 m rotando la copia). Acometida a -Y 9 m. El pivote es la base del poste.
+
+SM_poste_cables_vano20.fbx
+   medidas: 21.4 x 0.28 x 8.0 m | triangulos: 678 | mallas: SM_poste_cables_vano20
+   Poste de madera 8 m (calle de barrio), 4+2 cables hacia el siguiente poste a +20 m en X.
+
+SM_barda_block.fbx
+   medidas: 3.09 x 0.38 x 2.58 m | triangulos: 144 | mallas: SM_barda_block
+   Barda de tabique/block 3.0 m de modulo, 2.58 m de alto con pilastra en x=0 (pivote en el eje de la pilastra). Repetir cada 3.0 m en X. UV de caja en metros (tileable).
+
+SM_barda_reja.fbx
+   medidas: 3.07 x 0.34 x 2.47 m | triangulos: 352 | mallas: SM_barda_reja
+   Barda con base de mamposteria 0.76 m y reja de herreria hasta 2.4 m. Modulo de 3.0 m, pilastra en x=0.
+
+SM_barda_baja.fbx
+   medidas: 3.06 x 0.31 x 1.21 m | triangulos: 48 | mallas: SM_barda_baja
+   Barda baja de 1.2 m (casas/jardines), modulo 3.0 m, pilastra en x=0.
+
+SM_barda_pilar_esquina.fbx
+   medidas: 0.42 x 0.42 x 2.65 m | triangulos: 24 | mallas: SM_barda_pilar_esquina
+   Pilar de esquina/remate de bardas, 2.65 m de alto, 0.34 m de lado.
+
+SM_espectacular_monopolo.fbx
+   medidas: 12.5 x 1.99 x 17.83 m | triangulos: 782 | mallas: SM_espectacular_estructura, Cara_publicidad
+   Espectacular de monopolo con poste de 15 m (cara a 11.3-17.3 m de altura), cara 12.0x6.0 m (2:1) hacia +Y. Dos mallas: 'SM_espectacular_estructura' y 'Cara_publicidad' (un plano con UV 0-1, para asignar la textura de la marca ficticia).
+
+SM_espectacular_azotea.fbx
+   medidas: 10.0 x 3.04 x 6.57 m | triangulos: 214 | mallas: SM_espectacular_estructura, Cara_publicidad
+   Espectacular de azotea/bardas, cara 9.6x4.2 m hacia +Y, con contrafuertes a -Y. Mallas: estructura + 'Cara_publicidad' (UV 0-1).
+
+SM_cartelera_urbana.fbx
+   medidas: 1.5 x 0.45 x 2.42 m | triangulos: 38 | mallas: SM_cartelera_urbana, Cara_publicidad
+   Cartelera urbana de banqueta 1.2x1.8 m, cara hacia +Y (+ 'Cara_publicidad' con UV 0-1).
+
+SM_tope_vial.fbx
+   medidas: 3.5 x 0.7 x 0.1 m | triangulos: 158 | mallas: SM_tope_vial
+   Tope de concreto 3.5 m de largo (un carril), 0.10 m alto, 0.70 m de base (perfil circular). Largo en X, para franjas amarillas via UV (u=largo 0-1, v=ancho 0-1).
+
+SM_tope_carretera_largo.fbx
+   medidas: 7.0 x 1.2 x 0.12 m | triangulos: 358 | mallas: SM_tope_carretera_largo
+   Tope largo de carretera, 7.0 m (dos carriles), 0.12 m alto, 1.2 m de base. Largo en X.
+
+SM_vibradores_boton.fbx
+   medidas: 5.38 x 0.18 x 0.03 m | triangulos: 392 | mallas: SM_vibradores_boton
+   Hilera de 14 botones de vialeta/vibrador (diam 0.18 m, alto 0.025 m) a lo largo de 5.2 m en X.
+
+Total de triangulos del lote (mallas): 4816
+
+Notas de uso
+- Los postes con cables traen el cable hasta el siguiente poste (+25 m / +20 m en X): repetir en fila y
+  rotar la copia para curvas; el ultimo poste de la fila deja cables colgando (poner el remate a mano).
+- 'Cara_publicidad' (espectaculares) es un plano con UV 0-1 sin material: ahi va la imagen de la marca
+  FICTICIA. No hay logos reales en ningun archivo.
+- Bardas y topes llevan UV en metros (cara de caja) / u=largo, v=ancho: las texturas tilean solas.
+
+TEXTURAS  (carpeta texturas/)  -  PNG 2048x2048, sin costuras (verificadas en mosaico 2x2)
+------------------------------------------------------------
+Sufijos: _BC = color base (sRGB) | _N = normal DirectX (Unreal; verde invertido vs OpenGL) |
+         _R = rugosidad (gris 8 bit, usar como lineal). Sin sombras horneadas ni luz pintada.
+Todas son procedurales (numpy, ruido periodico por FFT): tilean exactos. Escala real sugerida:
+- T_pasto_verde: Pasto verde corto con hojas finas y algo de variacion. Cubre 2.0 x 2.0 m.
+- T_talavera_azulejo: Azulejo estilo talavera poblana (azul cobalto + amarillo sobre crema), 8x8 azulejos con 3 motivos rotados al azar y juntas. Azulejo de 15 cm -> la textura cubre 1.2 x 1.2 m.
+- T_ladrillo_poblano: Ladrillo rojo (muros de Puebla), hiladas a tizon con junta de mortero. Ladrillo de 24x12 cm -> la textura cubre 1.9 x 1.9 m.
+- T_cantera_gris: Cantera gris verdosa en sillares (4 por hilada, 8 hiladas), juntas finas, vetas y poros. Sillar de 60x30 cm -> cubre 2.4 x 2.4 m.
+- T_aplanado_ocre / T_aplanado_almagre: Aplanado de cal pintado: ocre y rojo almagre (colores tipicos de fachadas coloniales), con humedad y desconchados. Comparten T_aplanado_N y T_aplanado_R. Cubre 2.0 x 2.0 m.
+
+  texturas/T_aplanado_N.png  (12.0 MB)
+  texturas/T_aplanado_R.png  (2.7 MB)
+  texturas/T_aplanado_almagre_BC.png  (6.0 MB)
+  texturas/T_aplanado_ocre_BC.png  (6.4 MB)
+  texturas/T_cantera_gris_BC.png  (6.0 MB)
+  texturas/T_cantera_gris_N.png  (11.2 MB)
+  texturas/T_cantera_gris_R.png  (2.9 MB)
+  texturas/T_ladrillo_poblano_BC.png  (6.3 MB)
+  texturas/T_ladrillo_poblano_N.png  (9.5 MB)
+  texturas/T_ladrillo_poblano_R.png  (2.8 MB)
+  texturas/T_pasto_verde_BC.png  (6.8 MB)
+  texturas/T_pasto_verde_N.png  (10.7 MB)
+  texturas/T_pasto_verde_R.png  (2.8 MB)
+  texturas/T_talavera_azulejo_BC.png  (5.5 MB)
+  texturas/T_talavera_azulejo_N.png  (8.0 MB)
+  texturas/T_talavera_azulejo_R.png  (2.6 MB)
+
+PENDIENTE del lote siguiente: arboles (ahuehuete, jacaranda, ficus, pirul, nopal, maguey) con hojas en cartas alfa;
+texturas de las marcas ficticias para las Cara_publicidad; semaforos, bancas, botes, casetas.
