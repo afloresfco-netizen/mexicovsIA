@@ -138,3 +138,6 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 - **PEDIDO A:** orden de importacion sugerido: lote_03 superficies, arboles de lote_02, heroe_caseta con lote_04. lote_05 espera a que B3 corrija los anchos.
 - Coches: se usan los City Sample; los 5 de heroe_caseta se descartan. El trailer si se termina.
 - Sin git-lfs en PC-2: los JPG llegan como punteros, pero `gh api .../contents/<ruta>` da la descarga real. Verificados 34 de 34 por SHA-256.
+
+## 21 dic 2026 (tarde) — Alfredo APROBO `PC2/LISTA_CORTA_24DIC.md`: arranca PC-2
+- B1: 6 edificios en `PC2/edificios_ciudad/`. B2: arboles de ciudad. B3: orilla de carretera con los anchos reales. Cada quien en su carpeta; Blender por turnos con `_locks/blender.lock`.

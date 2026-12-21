@@ -1,7 +1,7 @@
 # Lista corta al 24 dic: qué se ve de juguete en el juego
 
 21 dic 2026, Claude B1. Sale de comparar las 12 capturas de `LAPTOP/capturas/` con `LAPTOP/referencias/`.
-**Estado: PROPUESTA, falta el visto bueno de Alfredo.** PC-2 no empieza hasta tenerlo.
+**Estado: APROBADA por Alfredo el 21 dic 2026.**
 
 Ordenada por lo que más se nota en pantalla.
 
