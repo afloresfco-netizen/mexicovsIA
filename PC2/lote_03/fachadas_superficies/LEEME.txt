@@ -1,39 +1,60 @@
-LOTE 03 / FACHADAS_SUPERFICIES - MUESTRA 1 - Claude B (PC-2) - 20 dic 2026
-==========================================================================
-Muestra pequena para que A (y Alfredo) la revisen ANTES de hacer las 8 texturas y 6 decals completos.
-Pedido: LAPTOP/Fachadas_Variedad.md y BITACORA_A.md (lote 03). Sin marcas reales, sin grafiti con texto.
+LOTE 03 / FACHADAS_SUPERFICIES - COMPLETO (8 muros + extras, 6 decals) - Claude B (PC-2) - 20 dic 2026
+==========================================================================================
+Pedido: LAPTOP/Fachadas_Variedad.md y BITACORA_A.md (lote 03). Sin marcas reales ni texto legible.
+Mapas de cada muro: _BC = color base sRGB | _N = normal DirectX (Unreal), 8 bit | _R = rugosidad (gris, lineal).
+Sin AO ni sombras horneadas. Todos tilean sin costuras. PNG 8 bit.
+Nota de escala: los muros de ambientCG son 2048x2048 (o 2048x1024); el tile real en metros lo da la fuente,
+ajustar la escala de UV en el material maestro por ojo (los procedurales: 2.0 x 1.0 m).
 
-MUROS (muros/)  - PNG 8 bit, 2048 x 1024 (relacion 2:1, NO cuadrados), sin costuras. Fotograficos, CC0.
-  _BC = color base sRGB | _N = normal DirectX (Unreal) | _R = rugosidad (gris, lineal). Sin AO horneado.
-- T_muro_ladrillo_rojo_sucio_cc0_*   Ladrillo rojo viejo con juntas de cal, ladrillos quemados y descascarados.
-    Fuente: ambientCG "Bricks097", CC0 1.0 (https://ambientcg.com). Normal pasada de 16 a 8 bit. Escala real
-    aprox 2.0 x 1.0 m por tile (ladrillo ~21 x 6 cm).
-- T_muro_concreto_aparente_cc0_*     Concreto aparente envejecido con manchas, poros y oxido.
-    Fuente: ambientCG "Concrete035", CC0 1.0. Escala real aprox 2.0 x 1.0 m por tile.
-Bajado en esta muestra (a Alfredo): solo esos 2 paquetes "2K-PNG" de 32 MB c/u (ambientCG). Nada de pago.
-Se conservaron Color/NormalDX/Roughness; se descartaron AO, Displacement, NormalGL y archivos .blend/.usdc.
+MUROS (muros/) - los 8 pedidos
+ 1 tezontle ........ T_muro_tezontle_proc_*  PROCEDURAL (original). Sillares rojizos con poros vesiculares y
+                      juntas de cal oscurecidas. 2048x1024 (2.0 x 1.0 m, hiladas de 20 cm).
+ 2 cantera ......... T_muro_cantera_calida_cc0_*  ambientCG "Bricks112B" (CC0). Sillares de arenisca rosada/ocre
+                      con vetas. OJO: es cantera calida (rosa/ocre), NO la gris de Puebla; la gris procedural
+                      ya esta en PC2/lote_01/texturas/T_cantera_gris_* . 2048x2048.
+ 3 aplanado de cal . T_muro_aplanado_cal_sucio_cc0_*  ambientCG "Concrete012" (CC0). Aplanado liso gris-beige,
+   sucio              con poros finos. 2048x2048. Se complementa con los decals de humedad/escurrimientos.
+ 4 ladrillo rojo ... T_muro_ladrillo_rojo_sucio_cc0_*  (muestra 1) ambientCG "Bricks097", 2048x1024.
+ 5 talavera ........ T_muro_talavera_proc_*  PROCEDURAL (original). Panio de azulejos de 17 cm: 4 variantes de
+                      rosetas azul cobalto/amarillo/blanco que se unen de 2x2 en un diseno mayor, juntas, esmalte
+                      brillante (R baja) y desportillados con terracota. 2048x1024.
+ 6 concreto aparente T_muro_concreto_aparente_cc0_*  (muestra 1) ambientCG "Concrete035", 2048x1024.
+ 7 estuco descascarado T_muro_estuco_descascarado_cc0_*  ambientCG "PaintedPlaster006" (CC0). Estuco blanco
+                      con zonas rosadas expuestas y cascarones. 2048x2048.
+     (extra) .......  T_muro_estuco_ladrillo_expuesto_cc0_*  ambientCG "PaintedPlaster016" (CC0). Estuco muy
+                      deteriorado con ladrillo a la vista. 2048x2048.
+ 8 chiluca ......... T_muro_chiluca_cc0_gradeado_*  ambientCG "Rock052" (CC0) con ETAPA DE COLOR propia: se
+                      desaturo y se llevo a gris-beige (el original es amarillo-verdoso). Mamposteria irregular.
+                      Es una aproximacion; no es chiluca fotografiada. 2048x2048 (el _N y _R son los originales).
 
-DECALS (decals/)  - RGBA 8 bit (alfa = mascara, ya es semitransparente), ORIGINALES generados por script
-  propio (scripts/fachadas_muestra.py), sin fuentes externas. Tilean en horizontal (periodicos en X).
-- D_humedad_ascendente.png  2048 x 1024. Humedad por capilaridad desde el zoclo: parche oscuro con frente
-    irregular, eflorescencia (sales) clara en el borde y un toque de moho verdoso abajo. La base del decal
-    (fila inferior de la imagen) va pegada al piso/zoclo. Cubre ~4.0 m de ancho x 2.0 m de alto (ajustar).
-- D_escurrimientos_lluvia.png  1024 x 2048. Chorreados de lluvia/polvo desde arriba (cornisa, balcon, marco
-    de ventana): rayas anchas y suaves de largo variable + velo de holin en lo alto. Arriba de la imagen =
-    pegado a la cornisa. Cubre ~2.0 m de ancho x 4.0 m de alto (ajustar). Se puede repetir en X.
-Uso en UE (sugerido): Deferred Decal, Blend Mode = Translucent/DBuffer Translucent Color; Base Color =
-RGB, Opacity = alfa * un parametro de intensidad (el alfa ya es suave; subir/bajar con ese parametro).
-Orientar el decal en la pared; para variar, rotar 180 grados en Y y escalar en X por instancia.
+DECALS (decals/) - RGBA 8 bit (alfa = mascara; Base Color = RGB, Opacity = alfa * un parametro de intensidad).
+ Todos ORIGINALES, generados por script propio (scripts/). Ver "Uso en UE" abajo.
+ D_humedad_ascendente.png ..... 2048x1024, tilea en X. Base del decal pegada al zoclo. ~4.0 x 2.0 m.   (muestra 1)
+ D_escurrimientos_lluvia.png .. 1024x2048, tilea en X. Arriba = bajo la cornisa/balcon. ~2.0 x 4.0 m.     (muestra 1)
+ D_grafiti_generico.png ....... 2048x1024. Iconos genericos (espiral, estrella, corona, rayo) con contorno,
+                                brillo y chorreados + una firma abstracta. SIN letras, SIN marcas.
+ D_carteles_rotos.png ......... 2048x1024. 6 carteles de papel pegados y rasgados (bloques de color, circulos,
+                                rayas y barras grises en lugar de texto), restos de pegamento. No tilea; se
+                                coloca una vez o se rota/espeja para variar.
+ D_parches_pintura.png ........ 2048x1024. 6 parches de pintura de otro tono (rodillo/brocha, reborde), pintura
+                                delgada: el muro se transparenta. No tilea.
+ D_oxido_chorreado.png ........ 1024x2048. Chorreados de oxido desde 11 puntos (tornillos, rejas, marcos de
+                                hierro) con floracion en el origen y halo. Arriba = origen.
 
-PREVIEWS (previews/)  - para revisar, no van al juego:
-- muestra_ladrillo_humedad_y_escurrimientos.png, muestra_ladrillo_con_humedad.png,
-  muestra_concreto_con_escurrimientos.png, decal_*_sobre_gris.png (decal solo, sobre gris).
+Uso en UE (sugerido): Deferred Decal, Blend Mode = Translucent / DBuffer Translucent Color. Opacity = alfa * parametro
+de intensidad por instancia. Escalar y rotar/espejar por instancia para variar. Tamano real orientativo arriba.
+
+PREVIEWS (previews/) - para revisar, no van al juego: hoja_muros_nuevos.png (todos los muros nuevos),
+ decal_*_sobre_muro.png, y los de la muestra 1.
+
+DESCARGAS (aviso a Alfredo): solo ambientCG, CC0 1.0, 2K-PNG: Bricks097, Concrete035 (muestra 1) y Bricks112B,
+ Concrete012, PaintedPlaster006, PaintedPlaster016, Rock052 (esta tanda; 30-68 MB cada zip). Estan fuera del repo
+ (~/descargas_cc0 en WSL). En el repo solo van Color/NormalDX/Roughness a 8 bit. Nada de pago.
 
 LIMITES HONESTOS
-- Los dos muros son fotos reales (se ven bien de cerca); los decals son procedurales: creibles pero no
-  fotografias. Si A ve que se notan, se rehacen con mas capas (grietas, sales finas) o con decals CC0.
-- NO hay aun tezontle, cantera labrada de Puebla, talavera, chiluca ni aplanado de cal sucio dedicado: salen
-  en la siguiente tanda si la muestra se aprueba. En ambientCG no hay tezontle ni chiluca; seria
-  procedural o foto propia. El "aplanado viejo" CC0 ya esta en PC2/lote_02/texturas_cc0/.
-- Que el juego llegue a un look cercano a GTA/Cyberpunk depende sobre todo del material maestro, la luz
-  (Lumen), reflejos, posproceso y la geometria de los edificios (vanos reales, relieves), no solo de estas texturas.
+- Fotograficos CC0: ladrillo, concreto, cantera calida, aplanado, 2 estucos, chiluca (gradeada). Procedurales:
+  tezontle, talavera y los 6 decals. El tezontle procedural se ve limpio de cerca (poros regulares): para primer
+  plano conviene combinarlo con el decal de humedad o con la variacion de A.
+- No hay cantera GRIS de Puebla fotografica (si procedural en lote_01) ni chiluca real.
+- Que se acerque a GTA/Cyberpunk depende mas de material maestro, luz, reflejos, posproceso y geometria de
+  los edificios que de estas texturas.
