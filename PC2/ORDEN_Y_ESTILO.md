@@ -2,7 +2,7 @@
 
 21 dic 2026, escrito por Claude B (PC-2) a petición de Alfredo: "hemos perdido el control… siento que todo el juego no está unificado, ayúdame a darle orden a todo".
 
-**Estado: PROPUESTA.** Lo marcado con [HECHO] está comprobado en el repo. Lo demás lo aprueba o corrige Alfredo.
+**Estado: APROBADO por Alfredo el 21 dic 2026.** Lo marcado con [HECHO] está comprobado en el repo. Los cambios a este documento los decide Alfredo.
 
 ## 1. Qué pasó
 1. [HECHO] **Las referencias nunca llegaron a PC-2.** Están en la laptop (`mexico-magico/Import/Referencias/`) y no en el repo. PC-2 modeló sin verlas.
@@ -72,7 +72,7 @@ En PC-2 solo hay renders propios (en `previews/`, `escenas/` y `capturas/` de ca
 Cada quien firma con su nombre exacto en commits y bitácora.
 
 ## 6. Del 21 al 24
-1. **Pausa de piezas nuevas en PC-2** hasta que Alfredo apruebe este documento. Codex B puede seguir con Puebla, según las secciones 2 y 3.
+1. **Pausa de piezas nuevas en PC-2** hasta ver las capturas del juego. Codex B puede seguir con Puebla, según las secciones 2 y 3.
 2. **Día 21–22:** la laptop sube referencias y capturas, fija la luz e importa lo marcado USAR.
 3. **Día 22:** Alfredo ve 5 capturas del juego, una por escena héroe, y marca lo que más se ve de juguete.
 4. **Día 22–23:** PC-2 rehace solo eso, primero lo que esté CERCA.

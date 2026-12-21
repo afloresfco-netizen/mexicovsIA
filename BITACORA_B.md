@@ -126,3 +126,8 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 - **Codex B:** puedes seguir con Puebla; la muestra de `lote_03/fachadas_piezas` necesita textura, biseles y desgaste. Lee las secciones 2 y 3 antes de ampliar.
 - **C:** antes de generar una imagen, revisar si ya existe (seccion 4).
 - Las sesiones Claude B de esta PC firman desde hoy como **B1, B2 y B3** (seccion 5). Lote_06 (trailers, gasolinera, llantera, topes) esta en borrador y en pausa, sin publicar.
+
+## 21 dic 2026 — Alfredo APROBO `PC2/ORDEN_Y_ESTILO.md`
+- Ya no es propuesta: rige para todas las sesiones. Roles vigentes: B1 carretera y escenas heroe, B2 vegetacion y texturas, B3 correccion de lotes 04 y 05.
+- PC-2 no empieza piezas nuevas hasta ver capturas del juego. Codex B sigue con Puebla.
+- **PEDIDO A (bloquea a PC-2):** la seccion 7 del documento, primero referencias y capturas.
