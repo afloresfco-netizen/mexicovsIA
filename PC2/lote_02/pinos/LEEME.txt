@@ -1,0 +1,29 @@
+LOTE 02 / PINOS - Claude B (PC-2) - 20 dic 2026
+==============================================
+Pedido A (BITACORA_A.md, lote 02): SM_PinoHartweg + variantes por zona (SM_Oyamel, SM_PinoJoven).
+
+MALLAS (mallas/, FBX en metros, +Z arriba, pivote en la base; el tronco entra 0.10 m bajo el suelo)
+  Archivo              ancho x fondo x alto (m)   triangulos (tope)   Uso
+  SM_PinoHartweg.fbx   8.1 x 8.4 x 14.0           254  (300)          pino de montana de la autopista (55,000 instancias)
+  SM_Oyamel.fbx        6.8 x 7.3 x 20.0           246  (300)          abeto alto y angosto (zona alta)
+  SM_PinoJoven.fbx     5.5 x 5.8 x  6.1           132  (200)          pino joven / reforestacion
+Medidas exactas en mallas/_medidas_pinos.json. Ranuras de material (solo nombres, sin shader):
+  0 = M_MA_Tronco   1 = M_MA_Pino      (las tres mallas)
+
+TEXTURAS (texturas/) RGBA 1024x512, PNG, originales (generadas por script propio, sin fuentes externas):
+  T_pino_agujas_BC.png        SM_PinoHartweg
+  T_oyamel_agujas_BC.png      SM_Oyamel (verde azulado oscuro)
+  T_pino_joven_agujas_BC.png  SM_PinoJoven (verde claro)
+  El alfa recorta el borde irregular de cada "falda" de follaje: usar material MASKED (umbral ~0.35) y Two Sided.
+  Para el tronco usar PC2/lote_02/arboles/texturas/T_corteza_surcada_parda_BC/_N/_R.png (ya entregada).
+  UV del follaje: u da la vuelta a la copa (repite 3 veces, tilea), v: 0 = junto al tronco, 1 = punta de la falda.
+
+COMO ESTAN HECHAS: cada pino es un tronco de 3 tramos mas 12-18 "pisos" de follaje; cada piso es una falda conica
+ abierta de 12-14 triangulos con anillo irregular (sin tapa inferior). Por eso: Two Sided obligatorio en el follaje.
+
+LIMITES HONESTOS
+- Es un pino de LOD barato: de lejos y en masa se lee como conifera; de cerca se ven las faldas escalonadas. Para
+  un primer plano habria que usar una version con tarjetas de agujas (mas triangulos); no se hizo por el presupuesto.
+- Es una conifera generica de montana; no replica la copa abierta e irregular exacta de Pinus hartwegii.
+- Normal/rugosidad del follaje no incluidas (no se necesitan a esta distancia).
+- Probado solo en Blender (previews/*.png, Cycles). No probado en Unreal.

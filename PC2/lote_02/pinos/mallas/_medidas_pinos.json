@@ -1,0 +1,41 @@
+{
+ "SM_PinoHartweg": {
+  "ancho_x": 8.12,
+  "fondo_y": 8.41,
+  "alto_z": 14.03,
+  "tris": 254,
+  "z_min": -0.1,
+  "slots": [
+   "M_MA_Tronco",
+   "M_MA_Pino"
+  ],
+  "textura_follaje": "T_pino_agujas_BC.png",
+  "max_tris": 300
+ },
+ "SM_Oyamel": {
+  "ancho_x": 6.8,
+  "fondo_y": 7.29,
+  "alto_z": 20.0,
+  "tris": 246,
+  "z_min": -0.1,
+  "slots": [
+   "M_MA_Tronco",
+   "M_MA_Pino"
+  ],
+  "textura_follaje": "T_oyamel_agujas_BC.png",
+  "max_tris": 300
+ },
+ "SM_PinoJoven": {
+  "ancho_x": 5.52,
+  "fondo_y": 5.82,
+  "alto_z": 6.11,
+  "tris": 132,
+  "z_min": -0.1,
+  "slots": [
+   "M_MA_Tronco",
+   "M_MA_Pino"
+  ],
+  "textura_follaje": "T_pino_joven_agujas_BC.png",
+  "max_tris": 200
+ }
+}
