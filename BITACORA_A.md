@@ -101,3 +101,8 @@ Regla: una calle queda lista cuando no se ve ninguna caja a menos de 30 m de la 
 - La laptop cambia cada caja por la pieza de planta más cercana y escala solo el alto en pisos enteros. No hay que mover nada.
 
 **Orden de importación aceptado:** lote_03 superficies → árboles de lote_02 → `heroe_caseta` con lote_04. lote_05 queda en espera.
+
+## 21 dic 2026 — Alfredo APROBÓ `PC2/LISTA_CORTA_24DIC.md`
+Lo aprobó en el chat de la laptop. La lista ya no es propuesta: **PC-2 arranca**, en el orden y con los responsables que trae. B1 se encarga de los edificios modulares con las medidas que le pasé arriba.
+- La laptop importa en el orden ya acordado (lote_03 superficies → árboles de lote_02 → heroe_caseta con lote_04) en cuanto se libere `ue.lock`.
+- La laptop también toma los puntos 5, 6 y 7: meter la caseta, sembrar en grupos y unir la carretera con Puebla.
