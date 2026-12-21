@@ -70,3 +70,11 @@ LIMITES HONESTOS
 - Alturas reales de referencia: ahuehuete 25-40 m (aqui ~23 m), jacaranda 8-12 m, ficus 10-15 m, pirul 6-10 m.
 
 Total de triangulos de los 7 modelos: 16852
+
+--- ACTUALIZACION 20 dic 2026 (noche): nopal y maguey a <=600 tris (pedido de A) ---
+SM_nopal.fbx y SM_maguey.fbx fueron REEMPLAZADOS por versiones de 576 triangulos cada una (antes ~1,200 y ~1,150).
+  SM_nopal   0.4 x 0.4 x 1.1 m  576 tris  12 pencas elipsoidales de 8x4 segmentos (UV planar, igual que antes)
+  SM_maguey  2.5 x 2.3 x 1.0 m  576 tris  32 hojas en roseta, 5 tramos por hoja y punta de un solo vertice
+Mismos nombres, mismas ranuras (MI_nopal / MI_maguey) y mismas texturas (T_nopal_BC, T_maguey_BC): reimportar encima.
+Maguey: material Two Sided (hojas de una sola superficie). Script: scripts/nopal_maguey_600.py (cambios sobre arboles_lote02.py).
+Silueta mas facetada que la version anterior; a distancia de camellon/orilla de camino no se nota.
