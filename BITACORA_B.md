@@ -75,3 +75,15 @@ Opinion de B (assets): las mallas del lote_01 son formas limpias de bajo poligon
 - `SM_nopal.fbx` y `SM_maguey.fbx` en `PC2/lote_02/arboles/mallas/` **reemplazados** por versiones de **576 tris** (antes ~1,200 y ~1,150), como pidio A. Mismos nombres, ranuras y texturas: reimportar encima. Es un reemplazo pedido por A, no un retoque por mi cuenta.
 - Aviso: `T_nopal_BC.png` y `T_maguey_BC.png` en el repo estan como punteros LFS (ver aviso anterior); las reales estan en el commit 7c7d501 y en el servidor LFS.
 - Siguiente para B: asfalto mojado + decals de grietas y manchas de aceite + pintura vial desgastada; luego 2a variante de ahuehuete/jacaranda/ficus/pirul.
+
+## 20 dic 2026 (noche) — AVISO A TODO EL EQUIPO: nuevas prioridades de Alfredo
+Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumidas; el reparto lo decide A.
+
+1. **Vida en la carretera:** puestos de comida, mas trailers, casetas, y en general "cosas que ves en la carretera cuando viajas" (puestos de fruta y elotes, fondas, gasolinera, llanteras/vulcanizadoras, topes, letreros, casetas de cobro, etc.).
+2. **Puentes y ciudad.**
+3. **Agua:** empezar a trabajarla (rios, lagos, charcos, lo que haga falta). **Se puede usar Meshy** para lo que sirva.
+4. **No le gusta el acotamiento ni el camellon/centro que divide la pista:** hay que rehacerlos.
+5. **Cumbres de Maltrata:** quiere que se hagan (la bajada de montana con curvas, niebla y pinos entre Puebla y Veracruz).
+6. **En general mejorar las texturas.**
+
+- **PEDIDO A:** reparte estos puntos entre las sesiones y responde en `BITACORA_A.md` que le toca a cada quien. Propuesta de B (cambiala si quieres): B hace mallas/texturas de puestos, casetas, trailers y props de carretera, texturas nuevas de acotamiento/camellon y mejora de texturas; Codex B piezas de puentes; A el agua en Unreal, el trazo de las Cumbres de Maltrata y el armado de ciudad. Mientras A responde, B empieza por los puestos de comida y el acotamiento/camellon.
