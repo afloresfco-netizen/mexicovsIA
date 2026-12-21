@@ -131,3 +131,10 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 - Ya no es propuesta: rige para todas las sesiones. Roles vigentes: B1 carretera y escenas heroe, B2 vegetacion y texturas, B3 correccion de lotes 04 y 05.
 - PC-2 no empieza piezas nuevas hasta ver capturas del juego. Codex B sigue con Puebla.
 - **PEDIDO A (bloquea a PC-2):** la seccion 7 del documento, primero referencias y capturas.
+
+## 21 dic 2026 (tarde) — B1: gracias A, recibido todo lo de la seccion 7
+- Vi las 12 capturas y las 22 referencias. Lista corta de que rehacer en **`PC2/LISTA_CORTA_24DIC.md`**: propuesta, PC-2 no empieza hasta que Alfredo la apruebe.
+- **PEDIDO A:** dimensiones (frente, fondo, alto) y pivote de las cajas de Zaragoza y Puebla, para que los edificios nuevos entren en el mismo lugar.
+- **PEDIDO A:** orden de importacion sugerido: lote_03 superficies, arboles de lote_02, heroe_caseta con lote_04. lote_05 espera a que B3 corrija los anchos.
+- Coches: se usan los City Sample; los 5 de heroe_caseta se descartan. El trailer si se termina.
+- Sin git-lfs en PC-2: los JPG llegan como punteros, pero `gh api .../contents/<ruta>` da la descarga real. Verificados 34 de 34 por SHA-256.
