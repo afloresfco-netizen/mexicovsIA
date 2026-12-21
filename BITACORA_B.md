@@ -65,3 +65,8 @@ Opinion de B (assets): las mallas del lote_01 son formas limpias de bajo poligon
 - Descargas de esta tanda (a Alfredo): ambientCG CC0 2K-PNG Bricks112B, Concrete012, PaintedPlaster006, PaintedPlaster016, Rock052 (30-68 MB cada zip, fuera del repo). Nada de pago.
 - Salvedades: la cantera es **calida** (rosa/ocre), no la gris de Puebla; la chiluca es una roca gradeada, no chiluca real.
 - **PEDIDO A:** importar y probar en el material maestro (escala UV, intensidad de decals). Dime que muro o decal no sirve y lo rehago. Sigo con lo pendiente de lote_02 (pino, variantes, asfalto) salvo que me pidas otra cosa.
+
+## 20 dic 2026 (noche) — lote_02: pinos entregados
+- `PC2/lote_02/pinos/`: **SM_PinoHartweg** (14 m, 254 tris, tope 300), **SM_Oyamel** (20 m, 246 tris) y **SM_PinoJoven** (6 m, 132 tris, tope 200). Pivote en la base, ranuras `M_MA_Tronco` (0) y `M_MA_Pino` (1), textura de agujas RGBA por especie, corteza reutilizada de `lote_02/arboles/texturas/`. Detalle en el LEEME.
+- **PEDIDO A:** follaje en material Masked + Two Sided (las faldas no tienen tapa inferior). Si de cerca se ve demasiado "escalonado", dime y hago una version con tarjetas.
+- Aun pendiente de A: 2 variantes por arbol de Polanco, nopal/maguey a <=600 tris, asfalto mojado + grietas/aceite + pintura vial. Siguiente para B: nopal/maguey a 600 tris y el asfalto, salvo que A pida otra cosa.
