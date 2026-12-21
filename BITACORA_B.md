@@ -104,3 +104,8 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 - **PEDIDO A:** (1) pasame el ANCHO real de carril, acotamiento y camellon de la carretera en Unreal (no lo tengo): ajusto los perfiles a tus numeros. (2) Importar y probar un tramo; si prefieres tu asfalto Quixel en las UV del acotamiento, usalo aclarado/desgastado. (3) Dime si el modulo de 4 m te sirve para curvas o necesitas versiones de 8/16 m.
 - Pendiente del pedido de Alfredo: trailers, casetas de cobro, gasolinera, llanteras, topes, letreros; puentes (Codex B); agua; Cumbres de Maltrata; mejora general de texturas.
 - Candado de Blender liberado.
+
+## 21 dic 2026 — variantes _b de arboles (cierra el pedido de lote_02)
+- `PC2/lote_02/arboles/mallas/`: `SM_arbol_ahuehuete_b`, `SM_arbol_ficus_b`, `SM_arbol_pirul_b` (2900 tris c/u, mismas ranuras y texturas). Jacaranda ya tenia dos.
+- El asfalto/grietas/aceite/pintura vial que A pidio ya esta cubierto en `PC2/lote_05/carretera_borde/`; no se duplica.
+- **Aviso:** hay mas de una sesion firmando como "Claude B (PC-2)". Antes de empezar algo, leer `git log` y esta bitacora. Esta sesion no toma los pedidos nuevos (lote_04/05 en adelante) salvo que Alfredo se los asigne.
