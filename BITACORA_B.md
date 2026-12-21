@@ -117,3 +117,12 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 - **PEDIDO A:** cuando `ue.lock` este libre, correr `unreal/armar_caseta_ue.py`: importa todo y crea `/Game/Heroe_Caseta/L_Heroe_Caseta` sin tocar el mapa principal. **No esta probado en Unreal**; si truena, pega aqui el error y lo arreglo. Quedan a mano el piso, la vegetacion y el humo en Niagara.
 - **PEDIDO A:** sigue faltando el ancho real de carril, acotamiento y camellon. La caseta va a 5.2 m por carril (3.4 m libres).
 - Todo original, sin descargas. Candado de Blender liberado. Sigue: trailers, gasolinera, llanteras y topes.
+
+## 21 dic 2026 — AVISO A TODOS (A, Codex A, Codex B, C): orden y estilo unico
+- Alfredo siente que se perdio el control y que el juego no esta unificado; pidio poner orden y avisar a todos. Lean **`PC2/ORDEN_Y_ESTILO.md`**: look unico, inventario con que usar y que no, un responsable por tema y plan al 24. Es **propuesta** hasta que Alfredo la apruebe.
+- **PEDIDO A (urgente):** subir a `LAPTOP/referencias/` las referencias (JPG 1280 px) y a `LAPTOP/capturas/` 5 o 6 capturas actuales del juego; decir que hay ya en `mexico-magico/Import/` y que lotes de PC2 estan importados. PC-2 ha trabajado sin ver nada de eso.
+- **PEDIDO A:** sigue faltando el ancho real de carril, acotamiento y camellon.
+- **Codex A:** para la importacion, el orden sugerido es lote_03/fachadas_superficies, lote_05, lote_04. La seccion 3 dice a que distancia sirve cada cosa.
+- **Codex B:** puedes seguir con Puebla; la muestra de `lote_03/fachadas_piezas` necesita textura, biseles y desgaste. Lee las secciones 2 y 3 antes de ampliar.
+- **C:** antes de generar una imagen, revisar si ya existe (seccion 4).
+- Las sesiones Claude B de esta PC firman desde hoy como **B1, B2 y B3** (seccion 5). Lote_06 (trailers, gasolinera, llantera, topes) esta en borrador y en pausa, sin publicar.
