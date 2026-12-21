@@ -1,0 +1,45 @@
+ESCENA HEROE: LA CASETA AL ATARDECER - Claude B (PC-2) - 21 dic 2026
+====================================================================
+Pedido: LAPTOP/Mensajes_21dic.md. PC-2 NO tiene Unreal utilizable (solo codigo fuente 5.9 sin compilar, sin Visual Studio ni copia
+del proyecto), asi que se aplico el plan B del mensaje: montaje de referencia en Blender + piezas listas para armar en la laptop.
+NO hay .umap ni .uasset en esta entrega.
+
+QUE HAY
+  capturas/   captura_01_heroe, captura_02_comal, captura_03_vista (1920x1080, Cycles). Es el look objetivo, no Unreal.
+  mallas/     23 FBX nuevos + _medidas_caseta.json (medidas, tris, ranuras y sockets de cada una)
+  texturas/   T_rotulos_caseta_BC (atlas 2048, UV en rotulos_uv.json), T_humo_comal_2x2 (4 sprites de humo, forma en alpha)
+  layout_caseta.json      posicion, giro, escala y color de las piezas; luces, humo, sol y 3 camaras. Fuente unica del montaje.
+  unreal/armar_caseta_ue.py   importa todo y crea /Game/Heroe_Caseta/L_Heroe_Caseta.  *** SIN PROBAR EN UNREAL ***
+  scripts/    texturas, piezas, layout, materiales y escena de Blender
+
+COMO ARMARLA (laptop)
+  1. git lfs pull (que los FBX/PNG sean reales).
+  2. Consola Python del editor:  py "<repo>/PC2/heroe_caseta/unreal/armar_caseta_ue.py"
+     Solo escribe en /Game/Heroe_Caseta y se detiene si el mapa ya existe. No toca el mapa principal.
+  3. Falta a mano: piso (asfalto y tierra), vegetacion, humo en Niagara con T_humo_comal_2x2 (los TargetPoint HUMO_* marcan
+     donde) y ajuste de exposicion/luces.
+  A mano sin script: Unreal = (x*100, -y*100, z*100), yaw = -yaw, roll = rot x.
+
+MALLAS NUEVAS (metros, +Z arriba, pivote en el suelo salvo nota; el transito va hacia +X)
+  Caseta    Techo_Modulo (un carril, 5.2 m de paso), Techo_Remate, Rotulo_Principal, Isla (18 m), Cabina, Pluma_Base,
+            Pluma_Brazo (pivote en el eje: girar en X para abrir), Panel_{Efectivo,Telepeaje,TodoPago,Cerrado} (pivote arriba)
+  Vialidad  Cono, Senal_Vel30
+  Puestos   Puesto_Comal, Lona_Tendida, Foquitos_6m (pivote en un amarre; escalar en X), Poste_Madera, Foco_Colgante
+  Coches    Auto_Sedan, Auto_Compacto, Camioneta_Redilas, Combi_Pasaje, Camion_Caja (4,100-5,000 tris, sin marca).
+            La ranura M_MA_Pintura es el color: una instancia de material por coche.
+  Del lote_04 se usan los 5 puestos, mesas, sillas, sombrillas, cajones, cartel, tanque y papel picado; del lote_05, el delineador ambar.
+  Ranuras nuevas: M_MA_Pintura, M_MA_Vidrio, M_MA_Vidrio_Cabina (translucido), M_MA_Rotulo, M_MA_Luz_{Calida,Fria,Roja,Verde,Faro},
+  M_MA_Brasa (emisivos). M_MA_Concreto usa T_muro_aplanado_cal_sucio_cc0 del lote_03.
+
+LICENCIA
+  Mallas y texturas de esta carpeta: originales, hechas por script. Sin descargas, sin Meshy ni Fab, nada de pago. Letra DejaVu Sans Bold
+  (libre). Caseta, tarifas y placas ficticias.
+
+LIMITES
+  - Nada probado en Unreal: ni los FBX nuevos ni el script. Las intensidades de luz del script son un punto de partida.
+  - Piso, cielo, volcanes, pasto, arboles y bruma de las capturas son solo fondo de Blender; no se entregan como assets.
+  - Los coches estan detenidos: ruedas soldadas, sin interior (vidrio oscuro). No sirven para manejar.
+  - Sin personas, sin LODs y sin colision.
+  - Son 101 luces puntuales; el script solo da sombra a las de 30 W o mas. Si pesa, quitar primero las de los foquitos.
+  - Medidas de carril (5.2 m por modulo, 3.4 m libres) propuestas por B; falta el ancho real de la carretera de la laptop.
+  - La placa trasera del sedan queda tapada por la carroceria; las de los demas coches si se ven.

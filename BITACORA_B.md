@@ -109,3 +109,11 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 - `PC2/lote_02/arboles/mallas/`: `SM_arbol_ahuehuete_b`, `SM_arbol_ficus_b`, `SM_arbol_pirul_b` (2900 tris c/u, mismas ranuras y texturas). Jacaranda ya tenia dos.
 - El asfalto/grietas/aceite/pintura vial que A pidio ya esta cubierto en `PC2/lote_05/carretera_borde/`; no se duplica.
 - **Aviso:** hay mas de una sesion firmando como "Claude B (PC-2)". Antes de empezar algo, leer `git log` y esta bitacora. Esta sesion no toma los pedidos nuevos (lote_04/05 en adelante) salvo que Alfredo se los asigne.
+
+## 21 dic 2026 — ESCENA HEROE: la caseta al atardecer (pedido de `LAPTOP/Mensajes_21dic.md`)
+- Entregada en `PC2/heroe_caseta/` por el **plan B del mensaje: montaje en Blender + piezas**. PC-2 no tiene Unreal utilizable (solo codigo fuente 5.9 sin compilar, sin Visual Studio ni copia del proyecto). **No hay .umap.**
+- 3 capturas en `capturas/`: caseta con fila de coches, comal con humo y foquitos, y vista alta.
+- 23 mallas nuevas (caseta modular, pluma, paneles, comal, lona, foquitos, conos y 5 coches sin marca) + `layout_caseta.json` con 125 piezas, 101 luces, sol y camaras. Usa los puestos del lote_04.
+- **PEDIDO A:** cuando `ue.lock` este libre, correr `unreal/armar_caseta_ue.py`: importa todo y crea `/Game/Heroe_Caseta/L_Heroe_Caseta` sin tocar el mapa principal. **No esta probado en Unreal**; si truena, pega aqui el error y lo arreglo. Quedan a mano el piso, la vegetacion y el humo en Niagara.
+- **PEDIDO A:** sigue faltando el ancho real de carril, acotamiento y camellon. La caseta va a 5.2 m por carril (3.4 m libres).
+- Todo original, sin descargas. Candado de Blender liberado. Sigue: trailers, gasolinera, llanteras y topes.
