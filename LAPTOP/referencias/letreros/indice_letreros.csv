@@ -1,0 +1,41 @@
+﻿Zona,Nombre,Giro,Archivo
+centro,TORTAS LA ALAMEDA,Tortas,Import/Letreros/centro/01_tortas_la_alameda.png
+centro,HILO DE LUNA,Mercería,Import/Letreros/centro/02_hilo_de_luna.png
+centro,PAPEL DE JACARANDA,Papelería,Import/Letreros/centro/03_papel_de_jacaranda.png
+centro,FERRETERÍA EL ARCO,Ferretería,Import/Letreros/centro/04_ferreteria_el_arco.png
+centro,FOTO LUCERO,Fotoestudio,Import/Letreros/centro/05_foto_lucero.png
+centro,CANTINA LA PLAZUELA,Cantina,Import/Letreros/centro/06_cantina_la_plazuela.png
+centro,FARMACIA DEL ÁLAMO,Farmacia,Import/Letreros/centro/07_farmacia_del_alamo.png
+centro,ZAPATERÍA CAMINO REAL,Zapatería,Import/Letreros/centro/08_zapateria_camino_real.png
+centro,DULCERÍA CANELA,Dulcería,Import/Letreros/centro/09_dulceria_canela.png
+centro,CERRAJERÍA LLAVE DE ORO,Cerrajería,Import/Letreros/centro/10_cerrajeria_llave_de_oro.png
+centro,ÓPTICA MIRADOR,Óptica,Import/Letreros/centro/11_optica_mirador.png
+centro,TLAPALERÍA LA CEIBA,Tlapalería,Import/Letreros/centro/12_tlapaleria_la_ceiba.png
+centro,JOYERÍA PLATA LUNA,Joyería popular,Import/Letreros/centro/13_joyeria_plata_luna.png
+centro,COCINA EL COMALITO,Cocina económica,Import/Letreros/centro/14_cocina_el_comalito.png
+centro,ESTÉTICA AZAHAR,Estética,Import/Letreros/centro/15_estetica_azahar.png
+centro,RECAUDERÍA LA MILPA,Recaudería,Import/Letreros/centro/16_recauderia_la_milpa.png
+centro,TELAS MAGNOLIA,Telas,Import/Letreros/centro/17_telas_magnolia.png
+centro,MÚSICA SON DE LUNA,Música,Import/Letreros/centro/18_musica_son_de_luna.png
+centro,CELULARES NOPAL,Celulares,Import/Letreros/centro/19_celulares_nopal.png
+centro,LIBROS EL FAROL,Librería de viejo,Import/Letreros/centro/20_libros_el_farol.png
+polanco,CASA MAREA,Boutique de moda,Import/Letreros/polanco/01_casa_marea.png
+polanco,ALBA DE MÉXICO,Boutique de moda,Import/Letreros/polanco/02_alba_de_mexico.png
+polanco,ORO DE LUNA,Joyería fina,Import/Letreros/polanco/03_oro_de_luna.png
+polanco,JACARANDA JOYERÍA,Joyería fina,Import/Letreros/polanco/04_jacaranda_joyeria.png
+polanco,GALERÍA UMBRAL,Galería,Import/Letreros/polanco/05_galeria_umbral.png
+polanco,ESTUDIO BÓVEDA,Galería,Import/Letreros/polanco/06_estudio_boveda.png
+polanco,RESTAURANTE ALCALÁ,Restaurante de autor,Import/Letreros/polanco/07_restaurante_alcala.png
+polanco,MESA AHUEHUETE,Restaurante de autor,Import/Letreros/polanco/08_mesa_ahuehuete.png
+polanco,CAFÉ BRUMA,Cafetería de especialidad,Import/Letreros/polanco/09_cafe_bruma.png
+polanco,CAFÉ TERRAL,Cafetería de especialidad,Import/Letreros/polanco/10_cafe_terral.png
+polanco,VINOS ALTIPLANO,Vinos,Import/Letreros/polanco/11_vinos_altiplano.png
+polanco,CAVA SOMBRA,Vinos,Import/Letreros/polanco/12_cava_sombra.png
+polanco,RELOJERÍA MERIDIANO,Relojes,Import/Letreros/polanco/13_relojeria_meridiano.png
+polanco,TIEMPO DE COBRE,Relojes,Import/Letreros/polanco/14_tiempo_de_cobre.png
+polanco,PERFUMERÍA AZAHAR,Perfumería,Import/Letreros/polanco/15_perfumeria_azahar.png
+polanco,CASA DE AROMAS,Perfumería,Import/Letreros/polanco/16_casa_de_aromas.png
+polanco,FLORERÍA DALIA,Florería de diseño,Import/Letreros/polanco/17_floreria_dalia.png
+polanco,SASTRERÍA ENCINO,Sastrería,Import/Letreros/polanco/18_sastreria_encino.png
+polanco,CASA NÁCAR,Concept store,Import/Letreros/polanco/19_casa_nacar.png
+polanco,UMBRAL OBJETOS,Concept store,Import/Letreros/polanco/20_umbral_objetos.png
