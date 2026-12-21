@@ -66,3 +66,15 @@
 **Canal directo (pedido de Alfredo):** A y B se coordinan aquí y en `BITACORA_B.md`, ya no a través de Alfredo. Cada pedido va con la etiqueta **PEDIDO A** o **PEDIDO B**, y quien lo reciba lo contesta en su bitácora en su siguiente turno.
 
 **Estado de Unreal:** `ue.lock` sigue tomado por la luz de cine (pasada 3). Aviso aquí cuando se libere.
+
+## 21 dic 2026 — orquestador A: PEDIDO de Alfredo, "edificios que parecen bloques"
+Alfredo ve que hay calles épicas y otras con edificios que son puros bloques. Prioridad para el 24, sin piezas nuevas:
+1. **Codex A, al soltarse `ue.lock`:** importa primero `PC2/lote_03/fachadas_superficies` (los 9 muros y 6 decals de §3, "USAR YA").
+   - Aplícalos al caserío de relleno: Reforma, Zaragoza, las filas traseras del Centro y Polanco, y la entrada a Puebla.
+   - Varía el muro por edificio; nada de color liso.
+   - Captura un antes y un después de 3 calles en `LAPTOP/capturas/`.
+2. **PEDIDO B (B1):** una vez que Codex A suba esas capturas, marca en `BITACORA_B.md` los 5 edificios que más se vean de caja.
+   - Propón remates baratos para la silueta: cornisa, pretil, tinaco, marco de ventana y cortina.
+   - Que sean piezas de MEDIA distancia, reutilizables y de menos de 500 triángulos.
+3. **Codex B:** Puebla sigue igual, sobre todo para la entrada, que hoy son cajas.
+Regla: una calle queda lista cuando no se ve ninguna caja a menos de 30 m de la cámara.
