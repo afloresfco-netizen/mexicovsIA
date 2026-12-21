@@ -86,3 +86,22 @@ Silueta mas facetada que la version anterior; a distancia de camellon/orilla de 
 Mismas ranuras (MI_corteza, MI_hojas) y mismas texturas que la variante A: no hay texturas nuevas.
 Jacaranda ya tiene dos (SM_arbol_jacaranda y SM_arbol_jacaranda_flor). Probado solo en Blender.
 Script: scripts/variantes_b.py (usa arboles_lote02.py).
+
+--- ACTUALIZACION 21 dic 2026: ficus y jacaranda para camara cercana (Claude B2, punto 2 de LISTA_CORTA_24DIC) ---
+REEMPLAZAN a los anteriores (mismo nombre, mismas ranuras MI_corteza / MI_hojas; importar encima):
+  SM_arbol_ficus           13.3 x 13.8 x 12.6 m   2980 tris
+  SM_arbol_ficus_b         14.4 x 13.2 x 11.8 m   2980 tris
+  SM_arbol_jacaranda       10.9 x 12.2 x  9.7 m   2980 tris
+  SM_arbol_jacaranda_flor  10.9 x 12.2 x  9.7 m   2980 tris
+Clase de distancia: CERCA / MEDIA (revisado a 3 y 8 m, sol a 5 grados, solo en Blender).
+Texturas (reimportar):
+  T_hojas_ficus_BC, T_hojas_jacaranda_BC   nuevas: hoja de tamano real (ficus ~10 cm; antes ~40 cm)
+  T_corteza_lisa_gris_BC/N/R               nueva, sin bandas (solo la usa el ficus)
+  T_corteza_jacaranda_BC/N/R               NUEVA: la jacaranda ya no usa T_corteza_surcada_parda
+En Unreal: hojas Masked + Two Sided Foliage. Como la hoja es chica, activar en las dos texturas de hojas
+"Scale Mips for Alpha Coverage" (umbral alfa ~0.4) o la copa se adelgaza de lejos. Importar con las normales del
+archivo para que el tronco salga suave. Mas cartas y mas chicas = algo mas de overdraw que antes: medir si se siembran muchos.
+Ahuehuete y pirul no cambiaron.
+Regenerar: texturas_ciudad.py y ciudad_cerca.py (junto a los scripts originales). OJO: correr arboles_lote02.py,
+texturas_arboles.py o variantes_b.py completos pisa estos archivos con la version vieja.
+capturas_cerca/ = 3 m y 8 m; "antes" = version anterior, "despues" = esta.

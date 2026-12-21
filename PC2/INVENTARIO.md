@@ -23,6 +23,7 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 | Capturas del juego | `LAPTOP/capturas/` |
 | Senales verdes, postes, bardas, espectaculares, topes; texturas pasto, talavera, ladrillo, cantera, aplanado | `PC2/lote_01/` |
 | Arboles (ahuehuete, jacaranda, ficus, pirul, nopal, maguey), pinos, texturas CC0 | `PC2/lote_02/` |
+| Ficus y jacaranda para camara cercana (hoja real), corteza de jacaranda | `PC2/lote_02/arboles/` |
 | 9 muros y 6 decals de desgaste | `PC2/lote_03/fachadas_superficies/` |
 | Muestra de balcon, puerta y ventana (Codex B) | `PC2/lote_03/fachadas_piezas/` |
 | Puestos de comida, sillas, mesas, sombrillas, cajones; 20 letreros de puesto | `PC2/lote_04/` |
@@ -34,7 +35,7 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 ## En preparacion (no duplicar)
 | Que | Quien |
 |---|---|
-| Arboles de ciudad, ajuste | B2 |
+| Arboles de ciudad, ajuste (ficus y jacaranda entregados 21 dic; falta verlos en Unreal) | B2 |
 | Orilla de carretera y camellon | B3 |
 | Puebla colonial | Codex B |
 | Trailers, gasolinera, llantera, topes (borrador sin publicar) | B1 |
