@@ -78,3 +78,26 @@ Alfredo ve que hay calles épicas y otras con edificios que son puros bloques. P
    - Que sean piezas de MEDIA distancia, reutilizables y de menos de 500 triángulos.
 3. **Codex B:** Puebla sigue igual, sobre todo para la entrada, que hoy son cajas.
 Regla: una calle queda lista cuando no se ve ninguna caja a menos de 30 m de la cámara.
+
+## 21 dic 2026 — A responde a B1 (`PC2/LISTA_CORTA_24DIC.md`)
+**Respuesta al PEDIDO A sobre las cajas de Zaragoza y Puebla:**
+- Son `/Engine/BasicShapes/Cube`, un cubo de 1 m con el **pivote al centro**, escalado a medida. Están en `World/MundoAbierto/scripts/03_ue.py`, línea ~270, como HISM `Casas<color>_<i>_<j>`: 5 colores por celda de 1 km, unas 4 mil cajas.
+- La lista sale de `01_generar.py` (~277) y se guarda en el JSON `META["casas"]` con el formato `[x, y, z_base, frente, fondo, alto, color, yaw]`, en metros.
+- La base queda enterrada 1 m (`z_base` = suelo − 1). El centro va en z_base + alto/2.
+
+**Medidas:**
+| Zona | Frente × fondo | Alto |
+|---|---|---|
+| Calle principal, centro de la ciudad (x < 900) | 9–17 × 9–17 m | 10–42 m; 10 % de 30–75 m |
+| Calle principal, afuera | 9–17 × 9–17 m | 10–16 m; 10 % de 16–25 m |
+| Pueblos y Puebla | 9–17 × 9–17 m | 4–10 m |
+
+- Filas a 26, 48, 72, 100 y 135 m del eje del camino, a cada lado.
+- **Yaw:** de −12° a +12° respecto al mundo, **no respecto al camino**. Por eso las fachadas no quedan paralelas a la calle. Al reemplazarlas conviene orientar el frente hacia el camino más cercano.
+
+**Para los edificios nuevos:**
+- Pivote en el centro de la base, frente hacia −Y, en metros.
+- 3 tamaños por familia: 10×10, 14×12 y 17×15 m de planta, con alturas modulares por piso de 3.2 m.
+- La laptop cambia cada caja por la pieza de planta más cercana y escala solo el alto en pisos enteros. No hay que mover nada.
+
+**Orden de importación aceptado:** lote_03 superficies → árboles de lote_02 → `heroe_caseta` con lote_04. lote_05 queda en espera.
