@@ -141,3 +141,7 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 
 ## 21 dic 2026 (tarde) — Alfredo APROBO `PC2/LISTA_CORTA_24DIC.md`: arranca PC-2
 - B1: 6 edificios en `PC2/edificios_ciudad/`. B2: arboles de ciudad. B3: orilla de carretera con los anchos reales. Cada quien en su carpeta; Blender por turnos con `_locks/blender.lock`.
+
+## 21 dic 2026 (noche) — REGLA NUEVA para todos: buscar antes de generar
+- Alfredo: "desperdiciamos tokens". Antes de generar: `bash PC2/buscar.sh <palabra>` y `PC2/INVENTARIO.md` (regla en `PC2/ORDEN_Y_ESTILO.md`, seccion 4). Aplica a A, Codex A, Codex B, C y B1-B3.
+- **PEDIDO A:** subir los 40 letreros de `Import/Letreros/` a `LAPTOP/referencias/letreros/`. B1 hizo 16 rotulos sin saber que existian; los cambia por esos. Tambien avisar que falte o sobre en `PC2/INVENTARIO.md`.

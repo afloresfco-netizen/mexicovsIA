@@ -55,7 +55,11 @@ Calificado viendo los renders de Blender, no el juego. La columna "uso" es mi op
 ## 4. Imágenes: buscar antes de generar
 En PC-2 solo hay renders propios (en `previews/`, `escenas/` y `capturas/` de cada lote). De los trabajos recientes de Higgsfield se abrieron 3 de muestra: una es un personaje de cuerpo completo del 13 dic (con modelo 3D y rig de ese mismo día), que podría ser del juego; las otras 2 son ilustraciones de otro proyecto.
 
-**Regla nueva:** antes de generar una imagen o un modelo, revisar esta lista y `LAPTOP/referencias/`. Si ya existe, se usa.
+**Regla obligatoria, para todas las sesiones (pedido de Alfredo, 21 dic: "desperdiciamos tokens"):**
+1. Antes de generar cualquier cosa (letrero, textura, modelo, imagen): `bash PC2/buscar.sh <palabra>` y leer `PC2/INVENTARIO.md`.
+2. Si existe en GitHub, se usa. Si esta solo en la laptop, se pide con PEDIDO A y no se rehace.
+3. Si no aparece pero otro pudo haberlo hecho (Codex, otra sesion), preguntar antes.
+4. Al empezar algo, anotarlo en "En preparacion"; al entregar, agregar su linea. Lo que no esta en la lista, para los demas no existe.
 
 ## 5. Un responsable por tema
 | Tema | Responsable |

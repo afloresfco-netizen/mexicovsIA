@@ -1,0 +1,39 @@
+# Lo que ya existe — revisar ANTES de generar
+
+Una linea por cosa. Quien haga algo nuevo agrega su linea en el mismo commit. Buscar: `bash PC2/buscar.sh <palabra>`.
+
+## Solo en la laptop (`mexico-magico/Import/`, no esta en GitHub: se pide, no se rehace)
+Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
+
+| Que | Donde | En el juego |
+|---|---|---|
+| 40 letreros ficticios de Centro y Polanco (PNG) | `Letreros/` | si, 20 y 20 |
+| Fachada: balcon, puerta y ventana coloniales, cortina metalica, cantina, minisplit, farol-poste, puesto de periodicos (Meshy) | `FacadeKit/` | si, Centro |
+| 13 props: puestos de tacos, quesadillas, jugos, tamales y elotes, kiosco, garrafon, gas, bote, tianguis (Meshy) | `PropsMX/` | importados |
+| 11 personajes NPC rigueados y animados (Meshy) | `Characters/` | si |
+| Humanoide asistente y perro robot | `Robots/` | sin confirmar |
+| Pistola y AK | `Armas/` | si |
+| Asfalto, concreto, grava, pasto seco, muro de cantera (Quixel) | `Fab/` | si |
+| Coches: City Sample Vehicles. No hacer coches | Fab | si |
+
+## En GitHub
+| Que | Donde |
+|---|---|
+| Referencias IA: 12 coches y 10 de Puebla | `LAPTOP/referencias/` |
+| Capturas del juego | `LAPTOP/capturas/` |
+| Senales verdes, postes, bardas, espectaculares, topes; texturas pasto, talavera, ladrillo, cantera, aplanado | `PC2/lote_01/` |
+| Arboles (ahuehuete, jacaranda, ficus, pirul, nopal, maguey), pinos, texturas CC0 | `PC2/lote_02/` |
+| 9 muros y 6 decals de desgaste | `PC2/lote_03/fachadas_superficies/` |
+| Muestra de balcon, puerta y ventana (Codex B) | `PC2/lote_03/fachadas_piezas/` |
+| Puestos de comida, sillas, mesas, sombrillas, cajones; 20 letreros de puesto | `PC2/lote_04/` |
+| Acotamiento, camellon, guarnicion, delineadores; asfalto, grava, lineas, decals | `PC2/lote_05/` |
+| Caseta de cobro, pluma, comal, lona, foquitos, conos; layout | `PC2/heroe_caseta/` |
+
+## En preparacion (no duplicar)
+| Que | Quien |
+|---|---|
+| Edificios modulares de ciudad, ventanas, cortina metalica, 16 rotulos provisionales | B1 |
+| Arboles de ciudad, ajuste | B2 |
+| Orilla de carretera y camellon | B3 |
+| Puebla colonial | Codex B |
+| Trailers, gasolinera, llantera, topes (borrador sin publicar) | B1 |
