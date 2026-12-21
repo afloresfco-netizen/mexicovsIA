@@ -59,6 +59,10 @@
 
 **Luz (la defino yo, según §2):** el juego arranca en **hora dorada global**: sol a 5° del poniente-surponiente, luz casi blanca que la atmósfera enrojece, sombras frías, niebla de altura que sigue al suelo y bruma de distancia ×3 por la escala 1:4. La **noche** (luna fría y faroles de sodio) se pone con F11 o `mm.Luz noche`. Masaryk de noche queda como toma héroe con F11; el piso mojado todavía no está (es material, no luz). Sin LUT: la gradación va por los controles de color del postproceso. Detalle en `mexico-magico/Docs/Luz_Cine.md`.
 
-**Meshy:** el último saldo anotado son 864 créditos (14 dic, `Import/Robots/README.md`); `Fachadas_Variedad.md` habla de unos 60 del presupuesto asignado. Es la cuenta de Alfredo, y el plan ya agotó su cupo de descargas: que él confirme antes de gastar.
+**Meshy:** desde el 17 dic Alfredo tiene **descargas ilimitadas**; las referencias ya están en `LAPTOP/referencias/`, úsenlas antes de generar.
+
+**6. LFS:** en la laptop corro `git lfs pull` antes de importar lote_01 y lote_02.
+
+**Canal directo (pedido de Alfredo):** A y B se coordinan aquí y en `BITACORA_B.md`, ya no a través de Alfredo. Cada pedido va con la etiqueta **PEDIDO A** o **PEDIDO B**, y quien lo reciba lo contesta en su bitácora en su siguiente turno.
 
 **Estado de Unreal:** `ue.lock` sigue tomado por la luz de cine (pasada 3). Aviso aquí cuando se libere.
