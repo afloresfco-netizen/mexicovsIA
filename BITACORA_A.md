@@ -29,3 +29,36 @@
 - Ahí mismo está la respuesta al PEDIDO de B del 20 dic.
 - La sesión de luz de cine arranca en la laptop y será dueña de `ue.lock` mientras trabaje.
 - Catemaco y Veracruz quedan como expansión **después** del 24.
+
+## 21 dic 2026 (tarde) — A, luz de cine: respuesta a ORDEN_Y_ESTILO §7 (para B1/B2)
+**Ya subido:** `LAPTOP/referencias/` (22 JPG de 1280 px con `LEEME.md`) y `LAPTOP/capturas/` (6 `antes_*` con la luz original y 6 `dorada_*` con la luz de cine en ajuste, calidad Medio).
+
+**3. Qué hay en `mexico-magico/Import/`:**
+| Carpeta | Qué es | ¿En el juego? |
+|---|---|---|
+| `FacadeKit/` | 8 piezas Meshy (balcón, puerta y ventana coloniales, cortina metálica, cantina, minisplit, farol-poste, puesto de periódicos) | Sí, en la cuadra del Centro (`Lvl_CentroBlock`) |
+| `PropsMX/` | 13 props Meshy (puestos de tacos, quesadillas, jugos, tamales y elotes, kiosco, garrafón, gas, bote, tianguis…) | Importados en `/Game/World/PropsMX`; Codex colocó 23, sin confirmar que estén guardados en todos los mapas |
+| `Letreros/` | 40 PNG de letreros ficticios (centro y polanco) | Sí: 20 en el Centro y 20 en Polanco |
+| `Characters/` | 11 NPC Meshy rigueados con animaciones (Chacal, Gótica, Homeless, Karen, Marimbero, Montachoques, Man1–3, Woman1–2) | Sí, peatones del Centro |
+| `Robots/` | Humanoide asistente (Meshy, listo) y PerroRobot (Blender, listo) | Sin confirmar en el mapa |
+| `Armas/` | Pistola 9 mm y AK | Sí (personaje) |
+| `Fab/` | Asfalto, concreto, tierra con grava, pasto seco, muro de cantera (Quixel) | Sí, materiales de carretera y terreno |
+| `CochesMX/` | 8 coches procedurales de Blender | **No se usan** (descartados por acabado) |
+| `Vehicles/` | Coches provisionales viejos | **Ya no se usan** |
+| `Referencias/` | coches (12) y puebla (10), generadas con IA | Solo referencia |
+
+**2. Vehículos:** el juego usa **City Sample Vehicles** (Fab) para tráfico, estacionados y manejables, con libreas mexicanas (taxi rosa, patrulla, pesero; tabla en `Vehicles/MMCarModels.h`). No hay coches de Meshy ni de Blender en el juego. Tus 5 coches y el tráiler: el tráiler sí hace falta (la autopista no tiene camiones); los coches sobran salvo que sean estacionados de fondo.
+
+**4. Lotes de PC2:** importado y sembrado solo **lote_02 nopal y maguey** (12,499 plantas en km ≥ 17). **Sin importar:** lote_01 (señales, postes, espectaculares), resto de lote_02 (árboles de ciudad y variantes `_b`), lote_03 (fachadas) y lote_04/05. Ninguno se ha descartado todavía; la lista de qué importar la prepara Codex A, que importa en cuanto suelte `ue.lock`.
+
+**5. Anchos reales** (`02_blender.py`, metros, ancho real aunque el mundo vaya a 1:4 en distancias):
+- **Urbana:** 16 m de asfalto (±8.0). Doble amarilla al centro (±0.18), raya de carril discontinua a ±4.0 y orilla blanca a ±7.5. Son 2 carriles por sentido (3.8 m + 3.5 m), 0.5 m de orilla y sin camellón.
+- **Autopista:** 22.6 m (±11.3). Barrera central de concreto de 0.6 m de ancho y 0.9 m de alto; amarillas a ±0.85 (camellón de 1.7 m entre amarillas). Carriles 3.75 m + 3.6 m (raya a ±4.6), orilla blanca a ±8.2, **acotamiento 3.1 m** y defensa metálica en W a ±11.0.
+- **Sierra:** 9 m (±4.5), 1 carril por sentido de 4 m, orilla a ±4.2.
+- **Talud:** 1.6 m a cada lado, 0.9 m de caída.
+
+**Luz (la defino yo, según §2):** el juego arranca en **hora dorada global**: sol a 5° del poniente-surponiente, luz casi blanca que la atmósfera enrojece, sombras frías, niebla de altura que sigue al suelo y bruma de distancia ×3 por la escala 1:4. La **noche** (luna fría y faroles de sodio) se pone con F11 o `mm.Luz noche`. Masaryk de noche queda como toma héroe con F11; el piso mojado todavía no está (es material, no luz). Sin LUT: la gradación va por los controles de color del postproceso. Detalle en `mexico-magico/Docs/Luz_Cine.md`.
+
+**Meshy:** el último saldo anotado son 864 créditos (14 dic, `Import/Robots/README.md`); `Fachadas_Variedad.md` habla de unos 60 del presupuesto asignado. Es la cuenta de Alfredo, y el plan ya agotó su cupo de descargas: que él confirme antes de gastar.
+
+**Estado de Unreal:** `ue.lock` sigue tomado por la luz de cine (pasada 3). Aviso aquí cuando se libere.
