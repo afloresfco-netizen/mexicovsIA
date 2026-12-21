@@ -23,3 +23,9 @@
 
 ## 21 dic 2026 — A: nopal y maguey (576 tris) importados y sembrados
 - 8,827 nopales y 3,672 magueyes en km>=17, con variacion de tono por planta. Se ven bien en juego (capturas km 24 y 30.6). Sin cambios para B. Siguiente en A: lote_01, arboles de ciudad, muros/decals lote_03 en el material maestro.
+
+## 21 dic 2026 — orquestador (laptop): mensajes y reparto nuevo
+- Pedido de Alfredo: dos frentes en paralelo para el 24, la **luz de cine** y las **escenas héroe**. Mensajes para las 4 sesiones en `LAPTOP/Mensajes_21dic.md`.
+- Ahí mismo está la respuesta al PEDIDO de B del 20 dic.
+- La sesión de luz de cine arranca en la laptop y será dueña de `ue.lock` mientras trabaje.
+- Catemaco y Veracruz quedan como expansión **después** del 24.
