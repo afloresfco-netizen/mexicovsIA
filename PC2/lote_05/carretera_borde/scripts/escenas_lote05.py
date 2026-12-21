@@ -19,7 +19,7 @@ from mathutils import Vector
 import mats_lote05 as M5L
 M5L.set_paths(T5, CONC, PASTO, PAL)
 LIB = {}
-K5 = {"M_MA_Acotamiento", "M_MA_Linea_Blanca", "M_MA_Linea_Amarilla", "M_MA_Grava", "M_MA_Concreto", "M_MA_Pasto", "M_MA_Pantalla"}
+K5 = {"M_MA_Acotamiento", "M_MA_Linea_Blanca", "M_MA_Linea_Amarilla", "M_MA_Grava", "M_MA_Concreto", "M_MA_Pasto", "M_MA_Pantalla", "M_MA_Talud"}
 
 
 def plant_mat(name, png):
@@ -106,24 +106,33 @@ def new_scene():
 
 # ------------------------------------------------------------------ autopista dividida con barrera central
 def highway(rng, x0=-130, x1=150):
-    t = E.make_terrain(); t.location.z = -0.62
+    # anchos reales (BITACORA_A, seccion 5): amarillas a +-0.85, carriles hasta +-8.2, acotamiento 3.1 m (hasta +-11.3), defensa a +-11.0, talud 1.6 m / 0.9 m
+    t = E.make_terrain(); t.location.z = -0.925
     asf = E.make_asphalt()
-    for y0, y1 in ((1.3, 8.3), (-8.3, -1.3)):
+    for y0, y1 in ((0.775, 8.275), (-8.275, -0.775)):
         E.plane("calzada", x0 - 20, x1 + 20, y0, y1, 0.0, asf)
+    E.plane("bajo_barrera", x0 - 20, x1 + 20, -0.6, 0.6, -0.004, asf)
     rayas = E.mk_mat("raya_carril", (0.78, 0.78, 0.75), 0.6)
-    for yy in (4.8, -4.8):
+    for yy in (4.6, -4.6):
         for x in range(int(x0), int(x1), 12):
             E.plane("raya", x, x + 4, yy - 0.06, yy + 0.06, 0.004, rayas)
     for k in range(int(x0 / 4), int(x1 / 4)):
         x = 4 * k
         inst("SM_Camellon_Barrera_Concreto_4m", (x, 0, 0), -90)
-        inst("SM_Acotamiento_Int_4m", (x, 1.3, 0), -90)
-        inst("SM_Acotamiento_Int_4m", (x + 4, -1.3, 0), 90)
-        inst("SM_Acotamiento_Ext_4m", (x + 4, 8.3, 0), 90)
-        inst("SM_Acotamiento_Ext_4m", (x, -8.3, 0), -90)
+        inst("SM_Acotamiento_Int_4m", (x, 0.85, 0), -90)
+        inst("SM_Acotamiento_Int_4m", (x + 4, -0.85, 0), 90)
+        inst("SM_Acotamiento_Ext_4m", (x + 4, 8.2, 0), 90)
+        inst("SM_Acotamiento_Ext_4m", (x, -8.2, 0), -90)
+    # defensa metalica en W (de A: aqui un proxy simple de prueba, no se entrega)
+    gr = E.mk_mat("defensa_proxy", (0.62, 0.64, 0.64), 0.35)
+    for sy in (11.0, -11.0):
+        E.plane("viga", x0 - 20, x1 + 20, sy - 0.15, sy + 0.15, 0.62, gr)
+        for x in range(int(x0), int(x1), 4):
+            bpy.ops.mesh.primitive_cube_add(size=1, location=(x, sy, 0.38)); p = bpy.context.active_object
+            p.scale = (0.1, 0.18, 0.78); p.data.materials.append(gr)
     for x in range(int(x0), int(x1), 25):
-        inst("SM_Poste_Delineador_Blanco", (x, 10.8, 0), -90)
-        inst("SM_Poste_Delineador_Blanco", (x + 4, -10.8, 0), 90)
+        inst("SM_Poste_Delineador_Blanco", (x, 10.45, 0), -90)
+        inst("SM_Poste_Delineador_Blanco", (x + 4, -10.45, 0), 90)
     E.load_pines()
     E.scatter_pines(rng, 150, ymin=19, ymax=170, xr=(-150, 200), clear=())
     E.scatter_pines(rng, 40, ymin=19, ymax=60, xr=(-150, 200), clear=())
@@ -139,15 +148,16 @@ def desgaste(rng):
         decal(f"D_grietas_asfalto_{p}.png", (x, y), (2.4, 2.4), rng.uniform(0, 360))
     decal("D_parche_asfalto_A.png", (46, 3.9), (2.4, 1.2), 0)
     # maleza y grava a lo largo del borde exterior norte (base del decal pegada al borde del pavimento, creciendo hacia la carretera)
+    # pie del talud (x=4.7..5.25 del acotamiento): pasto y grava que mezclan el talud con el terreno
     for k, x in enumerate(range(-120, 150, 4)):
         r = rng.random()
-        if r < 0.55:
-            decal(f"D_pasto_borde_{'AB'[k % 2]}.png", (x + 2, 10.55), (4.0, 1.0), 180, z=-0.065)
+        yy = 8.2 + 5.0
+        if r < 0.6:
+            decal(f"D_pasto_borde_{'AB'[k % 2]}.png", (x + 2, yy + 0.3), (4.0, 1.0), 180, z=-0.935)
         elif r < 0.85:
-            decal(f"D_grava_borde_{'AB'[k % 2]}.png", (x + 2, 10.55), (4.0, 1.0), 180, z=-0.064)
-    for k, x in enumerate(range(-120, 150, 4)):
+            decal(f"D_grava_borde_{'AB'[k % 2]}.png", (x + 2, yy + 0.3), (4.0, 1.0), 180, z=-0.935)
         if rng.random() < 0.6:
-            decal(f"D_pasto_borde_{'AB'[(k + 1) % 2]}.png", (x + 2, -10.55), (4.0, 1.0), 0, z=-0.065)
+            decal(f"D_pasto_borde_{'AB'[(k + 1) % 2]}.png", (x + 2, -yy - 0.3), (4.0, 1.0), 0, z=-0.935)
 
 
 def scene_autopista(rng):
@@ -164,45 +174,52 @@ def scene_acotamiento(rng):
     highway(rng); desgaste(rng)
     o, bg = E.sun_dir(sc, 16, 20, 9.0, (1.0, 0.7, 0.42), sky_rot=215)
     bg.inputs['Strength'].default_value = 0.4
-    E.camera((-3.0, 7.75, 0.62), (26, 9.6, -0.12), 30, fstop=4.5)
+    E.camera((-3.0, 7.2, 0.85), (28, 11.4, -0.45), 28, fstop=5.0)
     E.render("escena_02_acotamiento_cerca", 1600, 900, SAMPLES, exposure=-0.6)
 
 
 def scene_urbano(rng):
     new_scene(); sc = bpy.context.scene
+    # Masaryk: camellon de 6 m entre dos calzadas de 8 m (3..11), banquetas hasta 16 m. Guarnicion en las 4 orillas.
     t = E.make_terrain(); t.location.z = -0.62
     asf = E.make_asphalt()
-    acera = E.mk_mat("acera", (0.30, 0.28, 0.26), 0.9)
-    E.plane("calle_n", -40, 140, 1.0, 8.0, 0.0, asf); E.plane("calle_s", -40, 140, -8.0, -1.0, 0.0, asf)
-    E.plane("calle_centro", -40, -3.0, -1.0, 1.0, 0.0, asf)                  # la calle sigue donde termina el camellon
-    E.plane("acera_ext_n", -40, -20, 8.2, 13.0, 0.0, acera); E.plane("acera_ext_s", -40, -20, -13.0, -8.2, 0.0, acera)
-    E.plane("acera_n", -20, 140, 8.2, 13.0, 0.0, acera); E.plane("acera_s", -20, 140, -13.0, -8.2, 0.0, acera)
+    acera = E.mk_mat("acera", (0.52, 0.50, 0.47), 0.9)
+    E.plane("calle_n", -60, 140, 3.0, 11.0, 0.0, asf); E.plane("calle_s", -60, 140, -11.0, -3.0, 0.0, asf)
+    E.plane("calle_centro", -60, -4.0, -3.0, 3.0, 0.0, asf)
+    E.plane("acera_n", -60, 140, 11.17, 16.0, 0.17, acera); E.plane("acera_s", -60, 140, -16.0, -11.17, 0.17, acera)
     rayas = E.mk_mat("raya_urb", (0.8, 0.8, 0.78), 0.6)
     for x in range(-20, 140, 10):
-        E.plane("raya", x, x + 3, 4.44, 4.56, 0.004, rayas); E.plane("raya", x, x + 3, -4.56, -4.44, 0.004, rayas)
+        E.plane("raya", x, x + 3, 6.94, 7.06, 0.004, rayas); E.plane("raya", x, x + 3, -7.06, -6.94, 0.004, rayas)
     for k in range(0, 36):
         x = -4 + 4 * k
-        inst("SM_Camellon_Jardinera_4m", (x, 0, 0), -90)
-        inst("SM_Guarnicion_4m", (x, 8.0, 0), -90)                 # guarnicion: x local = hacia +y (afuera) -> rot -90 manda x a -y; usar espejo
-        inst("SM_Guarnicion_4m", (x + 4, -8.0, 0), 90)
-    inst("SM_Camellon_Jardinera_Remate", (-4, 0, 0), 90)
-    for k in range(0, 34):                                          # plantas del camellon
-        x = -2.2 + k * 1.75
-        if k % 3 == 0:
-            s = rng.uniform(0.8, 1.25); inst("SM_maguey", (x, rng.uniform(-0.35, 0.35), 0.22), rng.uniform(0, 360), (s, s, s))
-        else:
-            s = rng.uniform(0.9, 1.4); inst("SM_nopal", (x, rng.uniform(-0.4, 0.4), 0.22), rng.uniform(0, 360), (s, s, s))
-    inst("SM_Puesto_Fruta", (14, 11.5, 0), 0); inst("SM_Puesto_Elotes", (3, 10.6, 0), -6)
-    inst("SM_Puesto_Tacos", (30, 11.6, 0), 3); inst("SM_Puesto_Aguas", (45, 11.0, 0), 0)
+        inst("SM_Camellon_Jardinera_6m_4m", (x, 0, 0), -90)
+        inst("SM_Guarnicion_4m", (x, 11.2, 0), -90)                # guarnicion de banqueta: ocupa y 11.0..11.2
+        inst("SM_Guarnicion_4m", (x + 4, -11.2, 0), 90)
+    inst("SM_Camellon_Jardinera_Remate", (-4, 0, 0), 90, (3.0, 3.0, 1.0))
+    for x, y, p in ((10, 5.0, "A"), (38, 9.0, "B"), (70, 6.0, "A")):
+        decal(f"D_grietas_asfalto_{p}.png", (x, y), (2.4, 2.4), rng.uniform(0, 360))
+    decal("D_mancha_aceite_A.png", (22, 8.4), (1.3, 1.3), 30); decal("D_mancha_aceite_B.png", (54, 4.6), (1.3, 1.3), 80)
+    decal("D_marcas_frenado_A.png", (30, 5.5), (1.0, 4.0), 90, intensity=0.8)
+    inst("SM_Puesto_Fruta", (16, 13.6, 0), 0); inst("SM_Puesto_Elotes", (4, 13.0, 0), -6)
+    inst("SM_Puesto_Tacos", (36, 13.8, 0), 3)
     E.load_pines()
     E.scatter_pines(rng, 70, ymin=30, ymax=140, xr=(-60, 160), clear=())
-    o, bg = E.sun_dir(sc, 17, -35, 9.0, (1.0, 0.66, 0.38), sky_rot=215)
+    o, bg = E.sun_dir(sc, 14, -25, 9.0, (1.0, 0.66, 0.38), sky_rot=215)
     bg.inputs['Strength'].default_value = 0.4
-    E.camera((-12.5, 3.6, 1.15), (22, 0.0, 0.5), 26, fstop=None)
+    E.camera((-10.0, 7.0, 1.2), (24, 1.5, 0.15), 26, fstop=None)
     E.render("escena_03_camellon_urbano", 1600, 900, SAMPLES, exposure=-0.6)
 
 
-SC = dict(autopista=scene_autopista, acotamiento=scene_acotamiento, urbano=scene_urbano)
+def scene_talud(rng):
+    new_scene(); sc = bpy.context.scene
+    highway(rng); desgaste(rng)
+    o, bg = E.sun_dir(sc, 18, 30, 9.0, (1.0, 0.7, 0.42), sky_rot=215)
+    bg.inputs['Strength'].default_value = 0.4
+    E.camera((6.0, 19.0, 1.5), (10.0, 9.8, -0.35), 32, fstop=None)
+    E.render("escena_04_talud_corte", 1600, 900, SAMPLES, exposure=-0.6)
+
+
+SC = dict(autopista=scene_autopista, acotamiento=scene_acotamiento, urbano=scene_urbano, talud=scene_talud)
 for k, f in SC.items():
     if WHICH in ("todas", k):
         f(random.Random(11))

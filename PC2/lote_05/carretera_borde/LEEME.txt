@@ -1,46 +1,56 @@
-LOTE 05 / ACOTAMIENTO Y CAMELLON NUEVOS - Claude B (PC-2) - 21 dic 2026
-=======================================================================
-Pedido de Alfredo: "no me gusta el acotamiento y el centro que divide la pista". Son piezas MODULARES nuevas (4.0 m a lo largo)
-+ texturas + decals. NO se que ancho tiene la carretera de Unreal: los perfiles estan documentados abajo; A decide el espaciado.
-No probado en Unreal (solo en Blender/Cycles).
+LOTE 05 / ORILLA DE CARRETERA Y CAMELLON - Claude B3 (PC-2) - 21 dic 2026 (v2: anchos reales de A)
+===================================================================================================
+Pedido de Alfredo: "no me gusta el acotamiento y el centro que divide la pista". v2 = ajustado a los ANCHOS REALES de BITACORA_A.md (seccion 5)
+y a lo que se veia mal en dorada_3, dorada_4, dorada_6 (talud liso cafe, corte recto con el pasto) y dorada_1 (pasto neon en Masaryk).
+No probado en Unreal (solo Blender/Cycles).
 
-MALLAS (mallas/, FBX en metros, +Z arriba, modulos de 4.0 m a lo largo de +Y)
-  SM_Acotamiento_Ext_4m        x 0..4.6 (0..2.5 pavimento con banda sonora + 2.1 de grava/bordo, cae a z=-0.75)   212 tris
-        x=0 es el BORDE DEL CARRIL y x crece hacia AFUERA. Linea blanca de orilla (0..0.15), banda sonora (0.30..0.90, 16 surcos de 12 mm),
-        pendiente -3%. Para el lado opuesto: rotar 180 en Z (o escala X=-1, ojo con las normales).
-  SM_Acotamiento_Int_4m        x 0..1.0, linea AMARILLA de orilla, sin banda sonora ni bordo (termina contra la barrera)   6 tris
-  SM_Camellon_Barrera_Concreto_4m          New Jersey, base 0.60, alto 0.84, centrada en x=0              76 tris
-  SM_Camellon_Barrera_Antideslumbrante_4m  la misma + pantalla antideslumbrante verde (aspas a 42 grados), alto 1.57   280 tris
-  SM_Camellon_Jardinera_4m                 2.0 m de ancho, guarnicion 0.18 x 0.22 + tierra con pasto, alto 0.27        32 tris
-  SM_Camellon_Jardinera_Ancho_4m           igual, 4.0 m de ancho                                                          32 tris
-  SM_Camellon_Jardinera_Remate             nariz redonda para inicio/fin (2.0 m de ancho, 1.0 de largo)                  240 tris
-  SM_Guarnicion_4m                         guarnicion de 0.20 x 0.17, x 0..0.20                                           12 tris
-  SM_Poste_Delineador_Blanco / _Ambar      poste de 1.10 m con reflejante hacia -Y, 96 tris. Ponerlos cada ~25 m
-Cada modulo empieza en y=0 y termina en y=4.0: colocar uno tras otro con paso 4.0 m (los bordes empatan).
-Medidas exactas y tris en mallas/_medidas_carretera.json.
+FBX QUE SE REEMPLAZAN (mismos nombres, reimportar encima) en mallas/
+  SM_Acotamiento_Ext_4m   REEMPLAZA a la v1. 584 tris. ranuras: Linea_Blanca, Acotamiento, Grava, Talud
+  SM_Acotamiento_Int_4m   REEMPLAZA a la v1. 4 tris.   ranuras: Linea_Amarilla, Acotamiento
+  SM_Camellon_Barrera_Concreto_4m          REEMPLAZA (altura 0.84 -> 0.90 m)
+  SM_Camellon_Barrera_Antideslumbrante_4m  REEMPLAZA (0.90 m + pantalla hasta 1.63 m)
+  SM_Camellon_Jardinera_4m, _Ancho_4m      REEMPLAZAN (pasto nuevo, tierra abombada)
+FBX NUEVO: SM_Camellon_Jardinera_6m_4m (6 m de ancho, como el camellon de Masaryk de dorada_1; si Masaryk mide otra cosa, dime el ancho)
+Sin cambios: SM_Camellon_Jardinera_Remate, SM_Guarnicion_4m, SM_Poste_Delineador_Blanco/_Ambar.
 
-RANURAS DE MATERIAL (solo nombres, sin shader)
-  M_MA_Acotamiento     T_asfalto_acotamiento_BC/_N(DirectX)/_R   2048, tilea, 4 m por tile (UV = metros/4). Asfalto gastado, mas claro que el carril
-                       (T_asfalto_acotamiento_mojado_BC/_R = variante mojada). Son texturas PROCEDURALES de respaldo: si A prefiere su asfalto Quixel
-                       con estas UV, mejor (aclarado/desgastado).
-  M_MA_Linea_Blanca    T_linea_blanca_A_BC / _B_BC (RGBA, 4.0 x 0.156 m, alpha: Masked). UV: u = y/4, v a lo ancho. B = variante desgastada.
-  M_MA_Linea_Amarilla  T_linea_amarilla_A_BC / _B_BC (igual)
+COMO COLOCARLOS (modulos de 4.0 m a lo largo de +Y, paso 4.0; metros, +Z arriba; el eje del camino va en X en las escenas de prueba)
+  AUTOPISTA (anchos de A: amarillas a +-0.85, carriles hasta +-8.2, acotamiento 3.1 m, defensa a +-11.0, talud 1.6 m con 0.9 m de caida)
+  - SM_Acotamiento_Ext_4m: x=0 es el CENTRO de la linea blanca de orilla (a +-8.2). Pavimento hasta x=3.10 (=+-11.3), banda sonora en x 0.30..0.90,
+    la defensa de A cae en x=2.80. Luego hombro de grava y TALUD de x=3.10 a 4.70 con caida a z=-0.90 (el pie llega a -0.955 en x~5.25 y se mete bajo el
+    terreno; el borde del pie es irregular y periodico, empata de modulo a modulo). El lado opuesto: rotar 180 grados en Z (el modulo no es simetrico).
+    Colocacion probada: lado +Y = origen (x+4, 8.2) con rotacion Z +90; lado -Y = origen (x, -8.2) con rotacion Z -90.
+  - SM_Acotamiento_Int_4m: x=0 es el centro de la linea amarilla (a +-0.85 del eje), x crece HACIA la barrera y llega a x=0.60 (bajo la barrera, que tiene
+    0.60 m de ancho y su cara en x=0.55). Probado: lado +Y = origen (x, 0.85) rot -90; lado -Y = origen (x+4, -0.85) rot +90.
+  - SM_Camellon_Barrera_*: centrada en x=0, base 0.60 m, alto 0.90 m (sin pantalla). Probado: origen (x, 0), rot -90. Bajo ella debe haber asfalto.
+  - La linea blanca/amarilla de estos modulos duplica la de A (A ya pinta las suyas a +-8.2 y +-0.85): oculta esa ranura (M_MA_Linea_*) si ya la tienes.
+    Las lineas van 6 mm sobre el pavimento del acotamiento; el pavimento queda 4 mm bajo z=0 en el borde del carril para no pelear con tu asfalto.
+  URBANO / MASARYK
+  - SM_Camellon_Jardinera_{4m,Ancho_4m,6m_4m}: centrado en x=0, guarnicion de 0.18 x 0.20 m, tierra abombada con pasto hasta z=0.24-0.28.
+    El pie de los arboles va en z~0.2. Colocacion: origen (x, 0) rot -90. SM_Camellon_Jardinera_Remate: nariz redonda de 2 m de ancho (escalar XY para 6 m).
+  - SM_Guarnicion_4m: guarnicion de banqueta 0.20 x 0.17. Lado +Y: origen (x, y_borde+0.2) rot -90; lado -Y: (x+4, -(y_borde+0.2)) rot +90.
+
+RANURAS DE MATERIAL (solo nombres, sin shader). Texturas en texturas/ (mapa DirectX en _N)
+  M_MA_Acotamiento     T_asfalto_acotamiento_BC/_N/_R  2048, 4 m por tile (UV = metros/4). Mas claro y desgastado que el carril; _mojado_BC/_R opcional.
+                       Procedural: si prefieres tu asfalto Quixel con estas UV, usalo mas claro.
+  M_MA_Linea_Blanca    T_linea_blanca_A_BC / _B_BC (RGBA, Masked; 4.0 x 0.15 m; u = y/4)    M_MA_Linea_Amarilla: T_linea_amarilla_A/B_BC igual
   M_MA_Grava           T_grava_borde_BC/_N/_R  1024, 2 m por tile
-  M_MA_Concreto        la de lote_03: T_muro_aplanado_cal_sucio_cc0_BC/_N/_R (UV = metros/2)
-  M_MA_Pasto           lote_02/texturas_cc0: T_pasto_cc0_BC/_N/_R (UV = metros/2)
-  M_MA_Pantalla        color liso verde oscuro (sin textura)
-  M_MA_Paleta          T_paleta_puestos_BC del lote_04 (sin mipmaps)
-Las lineas van 2 mm sobre el asfalto; si tu material de carretera ya trae rayas, oculta esa ranura.
+  M_MA_Talud   NUEVO   T_talud_BC/_N/_R  2048, 3 m por tile: pasto seco ralo sobre tierra, con piedras sueltas. NO es verde: es lo que sustituye el talud liso cafe.
+  M_MA_Pasto   NUEVO   T_pasto_camellon_BC (2048, 2 m por tile): verde olivo apagado con manchas secas; usa N y R de lote_02/texturas_cc0/T_pasto_cc0. Reemplaza el verde neon.
+                       En Unreal: roughness alto (~0.95) y especular bajo; a pleno sol de hora dorada el pasto liso se ve metalico si no.
+  M_MA_Concreto        lote_03: T_muro_aplanado_cal_sucio_cc0_BC/_N/_R (UV = metros/2). La barrera naranja de dorada_4 era un color liso: aqui lleva textura fotografica.
+  M_MA_Pantalla        verde oscuro liso.    M_MA_Paleta  T_paleta_puestos_BC (lote_04), sin mipmaps.
 
-DECALS (decals/, RGBA, para DBuffer decals o planos Masked/Translucent apenas sobre la superficie)
+DECALS (decals/, RGBA, DBuffer decals o planos Masked apenas sobre la superficie)
   D_grietas_asfalto_A/B, D_mancha_aceite_A/B, D_parche_asfalto_A, D_marcas_frenado_A
-  D_pasto_borde_A/B y D_grava_borde_A/B (2048x512): franja para romper el borde recto entre acotamiento y terreno (base pegada al pavimento).
+  D_pasto_borde_A/B y D_grava_borde_A/B (2048x512, 4 m x 1 m): en el PIE del talud (x 4.7..5.7 del acotamiento) para mezclar el borde con el terreno de A.
+  En Masaryk: grietas, manchas y marcas de frenado sobre el asfalto de A.
 
-ESCENAS (escenas/, 1600x900, Cycles 160 spp, re-importando los FBX entregados): autopista con barrera y acotamientos, acotamiento de cerca,
-camellon urbano con nopal y maguey y puestos del lote_04. Terreno/pinos/carretera de las escenas NO se entregan.
+ESCENAS (escenas/, 1600x900, Cycles 128 spp, re-importando los FBX): 01 autopista con barrera y acotamientos, 02 acotamiento de cerca, 03 camellon de Masaryk
+(6 m, con puestos de lote_04), 04 corte del talud. Terreno, pinos, defensa (proxy) y carretera de las escenas NO se entregan.
 
 LIMITES HONESTOS
-- Alturas y radios son de referencia (NJ de 0.84 m es estandar; A puede escalar Z).
-- Los modulos son rectos: en curvas A los coloca con spline mesh o por tramos.
-- Asfalto procedural (no foto): bien de lejos; de cerca lo mas fiel es la grava y el borde.
-- Sin colision: usar cajas simples.
+- El ancho del camellon de Masaryk es supuesto (6 m); no hay arboles en mi escena (los de B2/lote_02 van encima del pasto).
+- Modulos rectos: en curvas, colocar por tramos o con spline mesh. Sin colision.
+- Asfalto y talud son texturas procedurales derivadas de CC0: se ven bien a 3-5 m; de pie sobre el talud faltaria detalle fotografico.
+- El pie del talud queda a z=-0.955; si tu terreno cae mas abajo de -0.95 respecto al asfalto, sube el terreno o baja el pie (dime y lo ajusto).
+- No he visto estas piezas en Unreal.

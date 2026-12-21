@@ -17,7 +17,7 @@ def _img(path, nc=False):
     return im
 
 
-def _mat(name, bc, n=None, r=None, rough=0.8, alpha=False, color=None, metal=0.0):
+def _mat(name, bc, n=None, r=None, rough=0.8, alpha=False, color=None, metal=0.0, matte=False):
     m = bpy.data.materials.new(name); m.use_nodes = True
     nt = m.node_tree; nt.nodes.clear()
     out = nt.nodes.new("ShaderNodeOutputMaterial"); bs = nt.nodes.new("ShaderNodeBsdfPrincipled")
@@ -46,6 +46,11 @@ def _mat(name, bc, n=None, r=None, rough=0.8, alpha=False, color=None, metal=0.0
         nt.links.new(inv.outputs['Value'], comb.inputs['Green']); nt.links.new(sep.outputs['Blue'], comb.inputs['Blue'])
         nt.links.new(comb.outputs['Color'], nm.inputs['Color']); nt.links.new(nm.outputs['Normal'], bs.inputs['Normal'])
     m.use_backface_culling = False
+    if matte:
+        try:
+            bs.inputs['Specular IOR Level'].default_value = 0.05
+        except Exception:
+            pass
     return m
 
 
@@ -66,7 +71,9 @@ def get_mat(name):
         b = f"{c}/T_muro_aplanado_cal_sucio_cc0"
         return _mat(name, f"{b}_BC.png", f"{b}_N.png", f"{b}_R.png")
     if name == "M_MA_Pasto":
-        return _mat(name, f"{g}/T_pasto_cc0_BC.png", f"{g}/T_pasto_cc0_N.png", f"{g}/T_pasto_cc0_R.png")
+        return _mat(name, f"{t}/T_pasto_camellon_BC.png", f"{g}/T_pasto_cc0_N.png", None, rough=0.95, matte=True)
+    if name == "M_MA_Talud":
+        return _mat(name, f"{t}/T_talud_BC.png", f"{t}/T_talud_N.png", f"{t}/T_talud_R.png", matte=True)
     if name == "M_MA_Pantalla":
         return _mat(name, None, color=(0.03, 0.22, 0.10), rough=0.45)
     if name == "M_MA_Paleta":

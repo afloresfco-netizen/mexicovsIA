@@ -26,7 +26,7 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 | 9 muros y 6 decals de desgaste | `PC2/lote_03/fachadas_superficies/` |
 | Muestra de balcon, puerta y ventana (Codex B) | `PC2/lote_03/fachadas_piezas/` |
 | Puestos de comida, sillas, mesas, sombrillas, cajones; 20 letreros de puesto | `PC2/lote_04/` |
-| Acotamiento, camellon, guarnicion, delineadores; asfalto, grava, lineas, decals | `PC2/lote_05/` |
+| Acotamiento (3.1 m, talud), camellon (barrera 0.9 m, jardinera 2/4/6 m), guarnicion, delineadores; asfalto, grava, talud, pasto de camellon, lineas, decals (v2 con anchos reales, B3) | `PC2/lote_05/` |
 | Caseta de cobro, pluma, comal, lona, foquitos, conos; layout | `PC2/heroe_caseta/` |
 
 ## En preparacion (no duplicar)

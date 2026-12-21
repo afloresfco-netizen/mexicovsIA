@@ -16,7 +16,7 @@ ML.set_paths(TEX, CONC, PASTO, PAL)
 L = 4.0
 INFO = {}
 # modos de UV: id -> (tipo, parametros)
-MODES = {0: ('box', 2.0), 1: ('xy', 4.0), 2: ('xy', 2.0), 3: ('line', 0.0, 0.15), 4: ('box', 1.0)}
+MODES = {0: ('box', 2.0), 1: ('xy', 4.0), 2: ('xy', 2.0), 3: ('line', -0.075, 0.075), 4: ('box', 1.0), 5: ('box', 3.0)}
 PALCELL = 100   # 100+celda = paleta
 
 
@@ -109,7 +109,7 @@ class G:
 
 
 # ------------------------------------------------------------------ piezas
-def acot_ext():
+def acot_ext_old():
     g = G("SM_Acotamiento_Ext_4m"); sl = 0.03
     z = lambda x: -sl * x
     A_, LB, GR = "M_MA_Acotamiento", "M_MA_Linea_Blanca", "M_MA_Grava"
@@ -142,7 +142,7 @@ def acot_ext():
     return g
 
 
-def acot_int():
+def acot_int_old():
     g = G("SM_Acotamiento_Int_4m"); sl = 0.02
     z = lambda x: -sl * x
     up = (0, 0, 1)
@@ -152,12 +152,13 @@ def acot_int():
     return g
 
 
-NJ = [(-0.30, 0), (0.30, 0), (0.30, 0.08), (0.215, 0.33), (0.095, 0.80), (0.05, 0.84), (-0.05, 0.84), (-0.095, 0.80), (-0.215, 0.33), (-0.30, 0.08)]
+_K = 0.90 / 0.84                                  # altura real de la barrera: 0.90 m (BITACORA_A, anchos reales)
+NJ = [(x, z * _K) for x, z in [(-0.30, 0), (0.30, 0), (0.30, 0.08), (0.215, 0.33), (0.095, 0.80), (0.05, 0.84), (-0.05, 0.84), (-0.095, 0.80), (-0.215, 0.33), (-0.30, 0.08)]]
 
 
 def barrera(name, pantalla=False):
     g = G(name)
-    cz = 0.42
+    cz = 0.45
     hint = lambda xm, zm: (xm, 0, zm - cz)
     inset = lambda k: [(x * k, cz + (z - cz) * k) for x, z in NJ]
     rings = [(0.0, inset(0.975)), (0.012, NJ), (L - 0.012, NJ), (L, inset(0.975))]
@@ -171,11 +172,11 @@ def barrera(name, pantalla=False):
     if pantalla:
         for i in range(12):
             y = (i + 0.5) * L / 12
-            g.box((0, y, 1.22), (0.30, 0.012, 0.66), rot=(0, 0, 42))
-        for zz in (0.9, 1.56):
+            g.box((0, y, 1.28), (0.30, 0.012, 0.66), rot=(0, 0, 42))
+        for zz in (0.96, 1.62):
             g.box((0, L / 2, zz), (0.035, L, 0.03))
         for y in (0.5, 2.0, 3.5):
-            g.box((0, y, 1.20), (0.05, 0.05, 0.72))
+            g.box((0, y, 1.26), (0.05, 0.05, 0.72))
     return g
 
 
@@ -191,7 +192,7 @@ def jardinera(name, W, crown):
         c = (sgn * (W / 2 - 0.09), 0.11)
         g.sweep(prof, "M_MA_Concreto", 0, L, 0, lambda xm, zm, c=c: (xm - c[0], 0, zm - c[1]), closed=True)
     iw = W / 2 - 0.18
-    soil = [(-iw, 0.17), (-iw / 2, 0.17 + (crown - 0.17) * 0.75), (0, crown), (iw / 2, 0.17 + (crown - 0.17) * 0.75), (iw, 0.17)]
+    soil = [(-iw, 0.19), (-iw * 0.65, 0.19 + (crown - 0.19) * 0.45), (-iw * 0.3, 0.19 + (crown - 0.19) * 0.85), (0, crown), (iw * 0.3, 0.19 + (crown - 0.19) * 0.85), (iw * 0.65, 0.19 + (crown - 0.19) * 0.45), (iw, 0.19)]
     g.sweep(soil, "M_MA_Pasto", 0, L, 2, (0, 0, 1))
     return g
 
@@ -236,12 +237,78 @@ def delineador(name, refl):
     return g
 
 
+def wob(y, k, ph):
+    """Ruido periodico en y (periodo 4.0 m): los modulos empatan sin costura."""
+    return (math.sin(2 * math.pi * (2 * y / L) + ph) * 0.5 + math.sin(2 * math.pi * (3 * y / L) + ph * 2.3) * 0.3
+            + math.sin(2 * math.pi * (5 * y / L) + ph * 0.7) * 0.2) * k
+
+
+def acot_ext():
+    """x=0: CENTRO de la linea blanca de orilla (A: a +-8.2). Pavimento hasta x=3.1 (acotamiento 3.1 m), talud 1.6 m con 0.9 m de caida."""
+    g = G("SM_Acotamiento_Ext_4m")
+    z = lambda x: -0.004 - 0.03 * x
+    A_, LB, GR, TL = "M_MA_Acotamiento", "M_MA_Linea_Blanca", "M_MA_Grava", "M_MA_Talud"
+    up = (0, 0, 1)
+    g.face([(-0.075, 0, z(0) + .002), (0.075, 0, z(0) + .002), (0.075, L, z(0) + .002), (-0.075, L, z(0) + .002)], LB, 3, up)
+    xs = [(-0.075, 0.30)]
+    g.face([(-0.075, 0, z(-.075)), (0.30, 0, z(.3)), (0.30, L, z(.3)), (-0.075, L, z(-.075))], A_, 1, up)
+    g.face([(0.90, 0, z(.9)), (3.10, 0, z(3.1)), (3.10, L, z(3.1)), (0.90, L, z(.9))], A_, 1, up)
+    x0, x1, dep = 0.30, 0.90, 0.012                                   # banda sonora
+    edges = [0.0]
+    for i in range(16):
+        edges += [i * 0.25 + 0.06, i * 0.25 + 0.19]
+    edges.append(L)
+    for k in range(0, len(edges) - 1, 2):
+        a, b = edges[k], edges[k + 1]
+        if b - a > 1e-6:
+            g.face([(x0, a, z(x0)), (x1, a, z(x1)), (x1, b, z(x1)), (x0, b, z(x0))], A_, 1, up)
+    for i in range(16):
+        a, b = i * 0.25 + 0.06, i * 0.25 + 0.19
+        g.face([(x0, a, z(x0) - dep), (x1, a, z(x1) - dep), (x1, b, z(x1) - dep), (x0, b, z(x0) - dep)], A_, 1, up)
+        g.face([(x0, a, z(x0)), (x1, a, z(x1)), (x1, a, z(x1) - dep), (x0, a, z(x0) - dep)], A_, 1, (0, 1, 0))
+        g.face([(x0, b, z(x0)), (x1, b, z(x1)), (x1, b, z(x1) - dep), (x0, b, z(x0) - dep)], A_, 1, (0, -1, 0))
+        g.face([(x0, a, z(x0)), (x0, b, z(x0)), (x0, b, z(x0) - dep), (x0, a, z(x0) - dep)], A_, 1, (-1, 0, 0))
+        g.face([(x1, a, z(x1)), (x1, b, z(x1)), (x1, b, z(x1) - dep), (x1, a, z(x1) - dep)], A_, 1, (1, 0, 0))
+    # talud: perfil con hombro redondeado y borde de pie irregular (ruido periodico), grava arriba y pasto seco abajo
+    prof = [(3.10, z(3.1), 0.0), (3.17, -0.145, 0.0), (3.55, -0.21, 0.010), (3.95, -0.44, 0.030), (4.35, -0.70, 0.060), (4.70, -0.90, 0.090), (5.25, -0.955, 0.12)]
+    NY = 32
+    rows = []
+    for j in range(NY + 1):
+        y = L * j / NY
+        r = []
+        for k, (x, zz, amp) in enumerate(prof):
+            if j == NY:
+                y_ = 0.0
+            else:
+                y_ = y
+            r.append((x + wob(y_, amp, 0.9 * k) * 1.8, zz + wob(y_, amp * 0.5, 1.7 * k + 0.4) * 0.6 if k > 1 else zz))
+        rows.append(r)
+    for j in range(NY):
+        ya, yb = L * j / NY, L * (j + 1) / NY
+        for k in range(len(prof) - 1):
+            (xa, za), (xb, zb) = rows[j][k], rows[j][k + 1]
+            (xc, zc), (xd, zd) = rows[j + 1][k + 1], rows[j + 1][k]
+            slot, mode = (GR, 0) if k < 2 else (TL, 5)
+            g.face([(xa, ya, za), (xb, ya, zb), (xc, yb, zc), (xd, yb, zd)], slot, mode, up)
+    return g
+
+
+def acot_int():
+    """x=0: centro de la linea amarilla (A: a +-0.85 del eje). x crece HACIA la barrera. La barrera (0.6 m) queda con su cara en x=0.55."""
+    g = G("SM_Acotamiento_Int_4m")
+    up = (0, 0, 1)
+    g.face([(-0.075, 0, -0.002 + .003), (0.075, 0, -0.002 + .003), (0.075, L, -0.002 + .003), (-0.075, L, -0.002 + .003)], "M_MA_Linea_Amarilla", 3, up)
+    g.face([(-0.075, 0, -0.004), (0.60, 0, -0.004), (0.60, L, -0.004), (-0.075, L, -0.004)], "M_MA_Acotamiento", 1, up)
+    return g
+
+
 JOBS = [
     (acot_ext, 3, 'y'), (acot_int, 3, 'y'),
     (lambda: barrera("SM_Camellon_Barrera_Concreto_4m"), 3, 'y'),
     (lambda: barrera("SM_Camellon_Barrera_Antideslumbrante_4m", True), 3, 'y'),
-    (lambda: jardinera("SM_Camellon_Jardinera_4m", 2.0, 0.27), 3, 'y'),
-    (lambda: jardinera("SM_Camellon_Jardinera_Ancho_4m", 4.0, 0.34), 3, 'y'),
+    (lambda: jardinera("SM_Camellon_Jardinera_4m", 2.0, 0.24), 3, 'y'),
+    (lambda: jardinera("SM_Camellon_Jardinera_Ancho_4m", 4.0, 0.26), 3, 'y'),
+    (lambda: jardinera("SM_Camellon_Jardinera_6m_4m", 6.0, 0.28), 3, 'y'),
     (jardinera_remate, 1, 'y'),
     (guarnicion, 3, 'y'),
     (lambda: delineador("SM_Poste_Delineador_Blanco", 10), 1, 'y'),

@@ -145,3 +145,13 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 ## 21 dic 2026 (noche) — REGLA NUEVA para todos: buscar antes de generar
 - Alfredo: "desperdiciamos tokens". Antes de generar: `bash PC2/buscar.sh <palabra>` y `PC2/INVENTARIO.md` (regla en `PC2/ORDEN_Y_ESTILO.md`, seccion 4). Aplica a A, Codex A, Codex B, C y B1-B3.
 - **PEDIDO A:** subir los 40 letreros de `Import/Letreros/` a `LAPTOP/referencias/letreros/`. B1 hizo 16 rotulos sin saber que existian; los cambia por esos. Tambien avisar que falte o sobre en `PC2/INVENTARIO.md`.
+
+## 21 dic 2026 — Claude B3: lote_05 v2, orilla de carretera y camellon con los anchos reales (puntos 3 y 4 de LISTA_CORTA_24DIC)
+- **Ajustado a `BITACORA_A.md` seccion 5:** acotamiento de 3.1 m con banda sonora, defensa de A en x=2.80 del modulo, talud de 1.6 m con 0.9 m de caida; amarillas a +-0.85 y barrera de 0.6 x 0.9 m. Cada pieza documenta en el LEEME donde va su x=0 y como colocarla (origen y rotacion probados).
+- **Talud:** ya no es liso: textura nueva `T_talud` (pasto seco con tierra y piedras), hombro de grava y pie irregular que empata modulo a modulo; decals `D_pasto_borde`/`D_grava_borde` para mezclarlo con el terreno. Quita el corte recto con el pasto.
+- **Barrera:** altura 0.90 m con el concreto fotografico de lote_03 (la naranja de dorada_4 era color liso: en `M_MA_Concreto` usa la textura).
+- **Camellon de Masaryk:** jardinera de 6 m (`SM_Camellon_Jardinera_6m_4m`, nueva) con guarnicion y tierra abombada; pasto nuevo `T_pasto_camellon` (olivo apagado con manchas secas) en vez del verde neon.
+- **FBX que se REEMPLAZAN en `PC2/lote_05/carretera_borde/mallas/`:** `SM_Acotamiento_Ext_4m`, `SM_Acotamiento_Int_4m`, `SM_Camellon_Barrera_Concreto_4m`, `SM_Camellon_Barrera_Antideslumbrante_4m`, `SM_Camellon_Jardinera_4m`, `SM_Camellon_Jardinera_Ancho_4m`. **Nuevo:** `SM_Camellon_Jardinera_6m_4m`. Sin cambios: Remate, Guarnicion, Postes. Ranuras nuevas: `M_MA_Talud` (el acotamiento ahora trae 4 ranuras) y `M_MA_Pasto` con textura nueva.
+- Escenas de prueba actualizadas (4, incluida una del corte del talud) en `escenas/`. Sin probar en Unreal.
+- **PEDIDO A:** (1) importar los 7 FBX y probar un tramo en la autopista; oculta las ranuras de linea si tus lineas ya cubren +-8.2 y +-0.85. (2) Dime el ancho real del camellon de Masaryk y a que altura queda tu terreno bajo el pie del talud (hoy z=-0.955 respecto al asfalto). (3) Pasto: roughness ~0.95 y especular bajo, o se ve metalico a contraluz.
+- Siguiente (B3): corregir lo que veas en las capturas con las piezas puestas; no hago piezas nuevas. Candado de Blender liberado.
