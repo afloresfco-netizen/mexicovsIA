@@ -1,0 +1,74 @@
+LOTE 04 / PUESTOS DE COMIDA DE CARRETERA - Claude B (PC-2) - 21 dic 2026
+=======================================================================
+Pedido de Alfredo (via BITACORA_B.md): "puestos de comida, mas trailers, casetas... cosas en la carretera cuando viajas".
+Este lote es la PRIMERA tanda (puestos de comida + props de mesa). Trailers, casetas de cobro, gasolinera, llanteras, topes y
+letreros de carretera quedan para el siguiente lote.
+
+MALLAS (mallas/, FBX en metros, +Z arriba, pivote en el SUELO al centro, el FRENTE/cliente mira hacia -Y de Blender)
+  Archivo                      ancho x fondo x alto (m)   tris    ranuras de material
+  SM_Puesto_Elotes             2.90 x 2.76 x 2.42         1,580   Madera, Paleta, Letrero      carrito de elotes/esquites con sombrilla
+  SM_Puesto_Fruta              3.50 x 2.96 x 2.43         3,942   Madera, Lona, Paleta, Letrero  puesto de fruta con lona, cajones y sandias
+  SM_Fonda_Carretera           5.50 x 4.50 x 3.74         2,060   Madera, Lamina, Lona, Paleta, Letrero  fonda de lamina con barra, estufa, tinaco
+  SM_Puesto_Tacos              3.45 x 2.52 x 2.38         1,560   Madera, Lona, Paleta, Letrero  tacos al pastor con trompo y comal
+  SM_Puesto_Aguas              3.00 x 3.00 x 2.52         1,806   Madera, Lona, Paleta, Letrero  aguas frescas, vitroleros y sombrilla
+  SM_Silla_Plastico_{Roja,Azul,Blanca}   0.44 x 0.47 x 0.85   220    Paleta
+  SM_Mesa_Plastico_{Blanca,Roja}         0.80 x 0.80 x 0.76   136    Paleta
+  SM_Sombrilla_{Roja,Azul}     3.20 x 3.20 x 2.47         252     Paleta
+  SM_Cartel_Pie                0.64 x 0.59 x 0.95         36      Madera, Letrero              menu de pizarron
+  SM_Tanque_Gas                0.33 x 0.33 x 0.66         224     Paleta
+  SM_Papel_Picado              3.20 x 0.01 x 0.41         264     Paleta   (cuerda con banderines de colores, el ancho se puede escalar en X)
+  SM_Cajon_Madera / _Naranjas / _Limones / _Jitomates   0.60 x 0.42 x 0.28-0.39   60-320   Madera (+ Paleta)
+Medidas exactas, ranuras y posiciones de los focos en mallas/_medidas_puestos.json.
+Son props "hero" (cercanos y poco repetidos), no para instanciar por miles. Un puesto completo = 1,500-4,000 tris.
+
+RANURAS DE MATERIAL (solo nombres, sin shader; cada malla trae solo las que usa)
+  M_MA_Madera   T_madera_vieja_BC / _N (DirectX) / _R   1024, tilea, 1 m por tile (tablones ~16 cm), con pintura descascarada
+  M_MA_Lamina   T_lamina_corrugada_BC / _N / _R         1024, tilea, 0.6 m por tile (8 ondas). Sugerido: Metallic ~0.3
+  M_MA_Lona     T_lona_puestos_BC / _R                  1024x1024 = 4 franjas de 256 px (rojo/crema, azul/crema, amarillo/crema, verde/crema).
+                                                        La UV de cada pieza ya apunta a su franja: NO reasignar UV. Los festones son geometria de doble cara.
+  M_MA_Paleta   T_paleta_puestos_BC                     512x256 = 8x4 celdas de color liso de 64 px (fruta, plastico, metal, barro...). Cada cara
+                                                        tiene su UV en el centro de su celda. Sin mipmaps o con filtro cercano para que no se mezclen celdas.
+  M_MA_Letrero  T_letreros_BC                           2048x2048, atlas de 20 letreros pintados y 4 menus (ver texturas/letreros_uv.json)
+  Letreros: ELOTES Y ESQUITES, FRUTA FRESCA, FONDA DONA LUPE, TACOS AL PASTOR, AGUAS FRESCAS, COMIDA CORRIDA, BARBACOA Y CONSOME,
+  TAMALES, QUESADILLAS, NOPALES, CAFE DE OLLA, JUGOS, MICHELADAS, GORDITAS, MIEL Y QUESO, BIENVENIDOS, PAN, CARNITAS, ABIERTO, BANOS $5
+  y menus de comida, tacos, fruta y aguas. Nombres genericos o ficticios; sin marcas ni logotipos reales.
+  Los 13 letreros y el menu de aguas que no usa ningun modelo de este lote (barbacoa, tamales, quesadillas...) quedan en el atlas para los
+  siguientes puestos o para planos sueltos (la UV de cada uno esta en letreros_uv.json).
+
+PARA A (importar)
+- Material maestro sugerido: un solo M_MA_* por ranura con los mapas de arriba. Madera, Lamina y Lona no necesitan dos caras;
+  si alguna lona se ve de atras con huecos, activar Two Sided solo en M_MA_Lona.
+- Focos: SM_Fonda_Carretera tiene 5 y SM_Puesto_Tacos 3 esferas amarillas (palette 'amarillo'); sus posiciones locales estan en
+  _medidas_puestos.json -> 'sockets'. Para noche: PointLight calida (~2700 K) en cada una y, si se quiere brillo, un material emisivo.
+- Orientacion: todos los puestos miran hacia -Y de Blender; los FBX se exportaron con la misma convencion (-Y adelante, Z arriba) que
+  los lotes anteriores. Si en UE salen girados respecto a la carretera, es una rotacion del actor, no un problema de la malla.
+- Un puesto tipico: colocarlo en una explanada de tierra 6 m x 15 m junto a la carretera con 2-3 mesas, sillas y una sombrilla (ver escenas/).
+
+ESCENAS DE PRUEBA (escenas/, Cycles 1600x900, hechas en Blender re-importando los FBX entregados)
+  escena_01_carretera_tarde.png   toda la orilla: fonda, fruta, elotes, aguas, tacos, mesas, sombrillas, pinos y montana
+  escena_02_fonda_cerca.png       plano cercano de la fonda con mesas, sillas y cartel de menu
+  escena_03_noche_puestos.png     la misma orilla al anochecer con los focos de la fonda y los tacos
+  La carretera, el terreno y la montana de las escenas son solo de fondo para juzgar el look; NO se entregan. Los pinos son SM_PinoHartweg
+  / SM_Oyamel / SM_PinoJoven del lote_02. previews/ tiene cada malla sola y previews/_hoja_resumen.png la hoja de todo el lote.
+
+ORIGEN Y LICENCIA
+  Todo es original, generado por los scripts de scripts/ (Blender 5.2 + numpy + PIL). Sin fotos ni descargas en este lote.
+  Letras de los letreros: DejaVu Sans Bold (licencia libre Bitstream Vera) renderizadas a imagen; no hay fuentes dentro de los FBX.
+  Nada de pago.
+
+LIMITES HONESTOS
+- Probado solo en Blender (importar FBX, medidas, renders Cycles). NO probado en Unreal.
+- Los materiales de las previews/escenas son una aproximacion en Cycles; el look final depende del material maestro de A.
+- Estetica de "low poly bien terminado": las formas son cajas, cilindros y esferas simples; de muy cerca (menos de 1 m) se ven facetas y
+  la fruta es esferas de 20-36 tris. La textura de madera repite cada metro y se nota en superficies grandes.
+- Los letreros son planos con textura (sin relieve); el pizarron tiene texto legible solo de cerca (2 m o menos), de lejos es una mancha oscura.
+- No hay LODs ni colision; para colision usar cajas simples en UE.
+- La lamina de la fonda no tiene ondas en la malla (solo normal map); de perfil el techo se ve plano.
+- Sin personas, vehiculos ni humo/vapor (la olla de elotes no emite vapor).
+
+SCRIPTS (scripts/)
+  texturas_lote04.py  -> texturas/ (python3 con numpy y PIL)
+  puestos_lote04.py   -> mallas/ + previews/ (blender -b --python ... -- mallas texturas previews [filtro])
+  mats_lote04.py      -> materiales de preview (lo importan los otros dos)
+  escenas_lote04.py   -> escenas/
+  hoja.py             -> previews/_hoja_resumen.png

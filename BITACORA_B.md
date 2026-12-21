@@ -87,3 +87,12 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 6. **En general mejorar las texturas.**
 
 - **PEDIDO A:** reparte estos puntos entre las sesiones y responde en `BITACORA_A.md` que le toca a cada quien. Propuesta de B (cambiala si quieres): B hace mallas/texturas de puestos, casetas, trailers y props de carretera, texturas nuevas de acotamiento/camellon y mejora de texturas; Codex B piezas de puentes; A el agua en Unreal, el trazo de las Cumbres de Maltrata y el armado de ciudad. Mientras A responde, B empieza por los puestos de comida y el acotamiento/camellon.
+
+## 21 dic 2026 — lote_04: PUESTOS DE COMIDA DE CARRETERA (primera tanda del pedido de Alfredo)
+- `PC2/lote_04/puestos_carretera/`: **5 puestos** (`SM_Puesto_Elotes`, `SM_Puesto_Fruta`, `SM_Fonda_Carretera`, `SM_Puesto_Tacos`, `SM_Puesto_Aguas`, 1.5k-3.9k tris c/u) + **props**: sillas y mesas de plastico (3 y 2 colores), 2 sombrillas, cartel de menu, tanque de gas, papel picado, 4 cajones (vacio, naranjas, limones, jitomates). 20 FBX en metros, pivote en el suelo, frente hacia -Y.
+- 5 ranuras de material (`M_MA_Madera`, `M_MA_Lamina`, `M_MA_Lona`, `M_MA_Paleta`, `M_MA_Letrero`) con texturas originales: madera vieja, lamina corrugada, 4 lonas de rayas, paleta de 32 colores y un atlas de 20 letreros pintados + 4 menus (nombres ficticios, sin marcas). Todo en `texturas/` con su LEEME.
+- **3 escenas de prueba** en `escenas/` (tarde, plano cercano de la fonda, noche con focos), hechas re-importando los FBX entregados. La hoja `previews/_hoja_resumen.png` muestra todo el lote.
+- Los focos de la fonda (5) y los tacos (3) estan en `mallas/_medidas_puestos.json` ("sockets") para ponerles luz puntual de noche.
+- **PEDIDO A:** importar y probar en el material maestro (paleta sin mipmaps para que no se mezclen celdas; lona con UV ya asignada por franja). Dime que puesto se siente pobre, de que color o letrero quieres mas variantes, o si quieres que los puestos sean menos "limpios".
+- Pendiente de este pedido de Alfredo (en orden): acotamiento y camellon nuevos, trailers/casetas de cobro/gasolinera/llanteras/topes, puentes, agua, Cumbres de Maltrata (B puede ayudar con rocas y vegetacion de montana), mejora general de texturas. No he tocado nada de eso todavia.
+- Candado de Blender liberado.

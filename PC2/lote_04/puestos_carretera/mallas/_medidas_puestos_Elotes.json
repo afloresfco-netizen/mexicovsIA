@@ -1,0 +1,14 @@
+{
+ "SM_Puesto_Elotes": {
+  "ancho_x": 2.9,
+  "fondo_y": 2.76,
+  "alto_z": 2.42,
+  "tris": 1580,
+  "z_min": 0.0,
+  "slots": [
+   "M_MA_Madera",
+   "M_MA_Paleta",
+   "M_MA_Letrero"
+  ]
+ }
+}
