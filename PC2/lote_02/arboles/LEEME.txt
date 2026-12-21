@@ -78,3 +78,11 @@ SM_nopal.fbx y SM_maguey.fbx fueron REEMPLAZADOS por versiones de 576 triangulos
 Mismos nombres, mismas ranuras (MI_nopal / MI_maguey) y mismas texturas (T_nopal_BC, T_maguey_BC): reimportar encima.
 Maguey: material Two Sided (hojas de una sola superficie). Script: scripts/nopal_maguey_600.py (cambios sobre arboles_lote02.py).
 Silueta mas facetada que la version anterior; a distancia de camellon/orilla de camino no se nota.
+
+--- ACTUALIZACION 21 dic 2026: segunda variante (_b) de ahuehuete, ficus y pirul (pedido de A) ---
+  SM_arbol_ahuehuete_b   24.9 x 26.8 x 23.0 m   2900 tris   copa redonda y ancha, tronco inclinado
+  SM_arbol_ficus_b       15.1 x 14.4 x 11.4 m   2900 tris   bajo y extendido, copa en sombrilla
+  SM_arbol_pirul_b       12.3 x 12.3 x  8.8 m   2900 tris   inclinado al lado contrario
+Mismas ranuras (MI_corteza, MI_hojas) y mismas texturas que la variante A: no hay texturas nuevas.
+Jacaranda ya tiene dos (SM_arbol_jacaranda y SM_arbol_jacaranda_flor). Probado solo en Blender.
+Script: scripts/variantes_b.py (usa arboles_lote02.py).

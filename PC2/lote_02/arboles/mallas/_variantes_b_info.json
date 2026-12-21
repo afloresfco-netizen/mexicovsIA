@@ -1,0 +1,50 @@
+{
+ "SM_arbol_ahuehuete_b": {
+  "ancho_x": 24.85,
+  "fondo_y": 26.76,
+  "alto_z": 22.97,
+  "tris": 2900,
+  "z_min": -0.22,
+  "slots": [
+   "MI_corteza",
+   "MI_hojas"
+  ],
+  "texturas": {
+   "corteza": "T_corteza_surcada_parda_BC.png",
+   "hojas": "T_hojas_ahuehuete_BC.png"
+  },
+  "notas": "Ahuehuete variante B: mas bajo y ancho, copa redonda, tronco inclinado."
+ },
+ "SM_arbol_ficus_b": {
+  "ancho_x": 15.12,
+  "fondo_y": 14.44,
+  "alto_z": 11.43,
+  "tris": 2900,
+  "z_min": -0.21,
+  "slots": [
+   "MI_corteza",
+   "MI_hojas"
+  ],
+  "texturas": {
+   "corteza": "T_corteza_lisa_gris_BC.png",
+   "hojas": "T_hojas_ficus_BC.png"
+  },
+  "notas": "Ficus variante B: bajo y extendido, copa en sombrilla."
+ },
+ "SM_arbol_pirul_b": {
+  "ancho_x": 12.27,
+  "fondo_y": 12.3,
+  "alto_z": 8.84,
+  "tris": 2900,
+  "z_min": -0.16,
+  "slots": [
+   "MI_corteza",
+   "MI_hojas"
+  ],
+  "texturas": {
+   "corteza": "T_corteza_surcada_parda_BC.png",
+   "hojas": "T_hojas_pirul_BC.png"
+  },
+  "notas": "Pirul variante B: inclinado al lado contrario, mas bajo y ancho."
+ }
+}
