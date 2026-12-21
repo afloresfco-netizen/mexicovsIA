@@ -1,0 +1,129 @@
+{
+ "SM_Acotamiento_Ext_4m": {
+  "x_min": 0.0,
+  "x_max": 4.6,
+  "y_min": 0.0,
+  "y_max": 4.0,
+  "z_min": -0.75,
+  "z_max": 0.002,
+  "tris": 212,
+  "slots": [
+   "M_MA_Linea_Blanca",
+   "M_MA_Acotamiento",
+   "M_MA_Grava"
+  ]
+ },
+ "SM_Acotamiento_Int_4m": {
+  "x_min": 0.0,
+  "x_max": 1.0,
+  "y_min": 0.0,
+  "y_max": 4.0,
+  "z_min": -0.06,
+  "z_max": 0.002,
+  "tris": 6,
+  "slots": [
+   "M_MA_Linea_Amarilla",
+   "M_MA_Acotamiento"
+  ]
+ },
+ "SM_Camellon_Barrera_Concreto_4m": {
+  "x_min": -0.3,
+  "x_max": 0.3,
+  "y_min": 0.0,
+  "y_max": 4.0,
+  "z_min": 0.0,
+  "z_max": 0.84,
+  "tris": 76,
+  "slots": [
+   "M_MA_Concreto"
+  ]
+ },
+ "SM_Camellon_Barrera_Antideslumbrante_4m": {
+  "x_min": -0.3,
+  "x_max": 0.3,
+  "y_min": 0.0,
+  "y_max": 4.0,
+  "z_min": 0.0,
+  "z_max": 1.575,
+  "tris": 280,
+  "slots": [
+   "M_MA_Concreto",
+   "M_MA_Pantalla"
+  ]
+ },
+ "SM_Camellon_Jardinera_4m": {
+  "x_min": -1.0,
+  "x_max": 1.0,
+  "y_min": 0.0,
+  "y_max": 4.0,
+  "z_min": 0.0,
+  "z_max": 0.27,
+  "tris": 32,
+  "slots": [
+   "M_MA_Concreto",
+   "M_MA_Pasto"
+  ]
+ },
+ "SM_Camellon_Jardinera_Ancho_4m": {
+  "x_min": -2.0,
+  "x_max": 2.0,
+  "y_min": 0.0,
+  "y_max": 4.0,
+  "z_min": 0.0,
+  "z_max": 0.34,
+  "tris": 32,
+  "slots": [
+   "M_MA_Concreto",
+   "M_MA_Pasto"
+  ]
+ },
+ "SM_Camellon_Jardinera_Remate": {
+  "x_min": -1.0,
+  "x_max": 1.0,
+  "y_min": 0.0,
+  "y_max": 1.0,
+  "z_min": 0.0,
+  "z_max": 0.27,
+  "tris": 240,
+  "slots": [
+   "M_MA_Concreto",
+   "M_MA_Pasto"
+  ]
+ },
+ "SM_Guarnicion_4m": {
+  "x_min": 0.0,
+  "x_max": 0.2,
+  "y_min": 0.0,
+  "y_max": 4.0,
+  "z_min": 0.0,
+  "z_max": 0.17,
+  "tris": 12,
+  "slots": [
+   "M_MA_Concreto"
+  ]
+ },
+ "SM_Poste_Delineador_Blanco": {
+  "x_min": -0.048,
+  "x_max": 0.048,
+  "y_min": -0.055,
+  "y_max": 0.048,
+  "z_min": 0.0,
+  "z_max": 1.1,
+  "tris": 96,
+  "slots": [
+   "M_MA_Paleta"
+  ]
+ },
+ "SM_Poste_Delineador_Ambar": {
+  "x_min": -0.048,
+  "x_max": 0.048,
+  "y_min": -0.055,
+  "y_max": 0.048,
+  "z_min": 0.0,
+  "z_max": 1.1,
+  "tris": 96,
+  "slots": [
+   "M_MA_Paleta"
+  ]
+ }
+}

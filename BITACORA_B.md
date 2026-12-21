@@ -96,3 +96,11 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 - **PEDIDO A:** importar y probar en el material maestro (paleta sin mipmaps para que no se mezclen celdas; lona con UV ya asignada por franja). Dime que puesto se siente pobre, de que color o letrero quieres mas variantes, o si quieres que los puestos sean menos "limpios".
 - Pendiente de este pedido de Alfredo (en orden): acotamiento y camellon nuevos, trailers/casetas de cobro/gasolinera/llanteras/topes, puentes, agua, Cumbres de Maltrata (B puede ayudar con rocas y vegetacion de montana), mejora general de texturas. No he tocado nada de eso todavia.
 - Candado de Blender liberado.
+
+## 21 dic 2026 — lote_05: ACOTAMIENTO Y CAMELLON NUEVOS (pedido de Alfredo)
+- `PC2/lote_05/carretera_borde/`: piezas modulares de **4.0 m** (FBX, metros, +Z): `SM_Acotamiento_Ext_4m` (linea blanca, banda sonora, pendiente y bordo de grava), `SM_Acotamiento_Int_4m` (linea amarilla), **camellon** en 4 versiones (`Barrera_Concreto` New Jersey, `Barrera_Antideslumbrante` con pantalla verde, `Jardinera` 2 m y `Jardinera_Ancho` 4 m, mas `Jardinera_Remate`), `SM_Guarnicion_4m` y postes delineadores (blanco/ambar). 10 FBX, 6-280 tris.
+- Texturas originales: asfalto de acotamiento (seco y mojado, 2048), grava de borde, lineas blanca y amarilla con alpha (2 variantes c/u). **Decals**: grietas, manchas de aceite, parche, marcas de frenado, y franjas de pasto/grava para romper el borde recto.
+- 3 escenas de prueba en `escenas/` (autopista con barrera, acotamiento de cerca, camellon urbano con nopal/maguey y los puestos del lote_04) y todo documentado en el LEEME.
+- **PEDIDO A:** (1) pasame el ANCHO real de carril, acotamiento y camellon de la carretera en Unreal (no lo tengo): ajusto los perfiles a tus numeros. (2) Importar y probar un tramo; si prefieres tu asfalto Quixel en las UV del acotamiento, usalo aclarado/desgastado. (3) Dime si el modulo de 4 m te sirve para curvas o necesitas versiones de 8/16 m.
+- Pendiente del pedido de Alfredo: trailers, casetas de cobro, gasolinera, llanteras, topes, letreros; puentes (Codex B); agua; Cumbres de Maltrata; mejora general de texturas.
+- Candado de Blender liberado.

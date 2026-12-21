@@ -1,0 +1,46 @@
+LOTE 05 / ACOTAMIENTO Y CAMELLON NUEVOS - Claude B (PC-2) - 21 dic 2026
+=======================================================================
+Pedido de Alfredo: "no me gusta el acotamiento y el centro que divide la pista". Son piezas MODULARES nuevas (4.0 m a lo largo)
++ texturas + decals. NO se que ancho tiene la carretera de Unreal: los perfiles estan documentados abajo; A decide el espaciado.
+No probado en Unreal (solo en Blender/Cycles).
+
+MALLAS (mallas/, FBX en metros, +Z arriba, modulos de 4.0 m a lo largo de +Y)
+  SM_Acotamiento_Ext_4m        x 0..4.6 (0..2.5 pavimento con banda sonora + 2.1 de grava/bordo, cae a z=-0.75)   212 tris
+        x=0 es el BORDE DEL CARRIL y x crece hacia AFUERA. Linea blanca de orilla (0..0.15), banda sonora (0.30..0.90, 16 surcos de 12 mm),
+        pendiente -3%. Para el lado opuesto: rotar 180 en Z (o escala X=-1, ojo con las normales).
+  SM_Acotamiento_Int_4m        x 0..1.0, linea AMARILLA de orilla, sin banda sonora ni bordo (termina contra la barrera)   6 tris
+  SM_Camellon_Barrera_Concreto_4m          New Jersey, base 0.60, alto 0.84, centrada en x=0              76 tris
+  SM_Camellon_Barrera_Antideslumbrante_4m  la misma + pantalla antideslumbrante verde (aspas a 42 grados), alto 1.57   280 tris
+  SM_Camellon_Jardinera_4m                 2.0 m de ancho, guarnicion 0.18 x 0.22 + tierra con pasto, alto 0.27        32 tris
+  SM_Camellon_Jardinera_Ancho_4m           igual, 4.0 m de ancho                                                          32 tris
+  SM_Camellon_Jardinera_Remate             nariz redonda para inicio/fin (2.0 m de ancho, 1.0 de largo)                  240 tris
+  SM_Guarnicion_4m                         guarnicion de 0.20 x 0.17, x 0..0.20                                           12 tris
+  SM_Poste_Delineador_Blanco / _Ambar      poste de 1.10 m con reflejante hacia -Y, 96 tris. Ponerlos cada ~25 m
+Cada modulo empieza en y=0 y termina en y=4.0: colocar uno tras otro con paso 4.0 m (los bordes empatan).
+Medidas exactas y tris en mallas/_medidas_carretera.json.
+
+RANURAS DE MATERIAL (solo nombres, sin shader)
+  M_MA_Acotamiento     T_asfalto_acotamiento_BC/_N(DirectX)/_R   2048, tilea, 4 m por tile (UV = metros/4). Asfalto gastado, mas claro que el carril
+                       (T_asfalto_acotamiento_mojado_BC/_R = variante mojada). Son texturas PROCEDURALES de respaldo: si A prefiere su asfalto Quixel
+                       con estas UV, mejor (aclarado/desgastado).
+  M_MA_Linea_Blanca    T_linea_blanca_A_BC / _B_BC (RGBA, 4.0 x 0.156 m, alpha: Masked). UV: u = y/4, v a lo ancho. B = variante desgastada.
+  M_MA_Linea_Amarilla  T_linea_amarilla_A_BC / _B_BC (igual)
+  M_MA_Grava           T_grava_borde_BC/_N/_R  1024, 2 m por tile
+  M_MA_Concreto        la de lote_03: T_muro_aplanado_cal_sucio_cc0_BC/_N/_R (UV = metros/2)
+  M_MA_Pasto           lote_02/texturas_cc0: T_pasto_cc0_BC/_N/_R (UV = metros/2)
+  M_MA_Pantalla        color liso verde oscuro (sin textura)
+  M_MA_Paleta          T_paleta_puestos_BC del lote_04 (sin mipmaps)
+Las lineas van 2 mm sobre el asfalto; si tu material de carretera ya trae rayas, oculta esa ranura.
+
+DECALS (decals/, RGBA, para DBuffer decals o planos Masked/Translucent apenas sobre la superficie)
+  D_grietas_asfalto_A/B, D_mancha_aceite_A/B, D_parche_asfalto_A, D_marcas_frenado_A
+  D_pasto_borde_A/B y D_grava_borde_A/B (2048x512): franja para romper el borde recto entre acotamiento y terreno (base pegada al pavimento).
+
+ESCENAS (escenas/, 1600x900, Cycles 160 spp, re-importando los FBX entregados): autopista con barrera y acotamientos, acotamiento de cerca,
+camellon urbano con nopal y maguey y puestos del lote_04. Terreno/pinos/carretera de las escenas NO se entregan.
+
+LIMITES HONESTOS
+- Alturas y radios son de referencia (NJ de 0.84 m es estandar; A puede escalar Z).
+- Los modulos son rectos: en curvas A los coloca con spline mesh o por tramos.
+- Asfalto procedural (no foto): bien de lejos; de cerca lo mas fiel es la grava y el borde.
+- Sin colision: usar cajas simples.
