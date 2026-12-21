@@ -28,11 +28,12 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 | Puestos de comida, sillas, mesas, sombrillas, cajones; 20 letreros de puesto | `PC2/lote_04/` |
 | Acotamiento (3.1 m, talud), camellon (barrera 0.9 m, jardinera 2/4/6 m), guarnicion, delineadores; asfalto, grava, talud, pasto de camellon, lineas, decals (v2 con anchos reales, B3) | `PC2/lote_05/` |
 | Caseta de cobro, pluma, comal, lona, foquitos, conos; layout | `PC2/heroe_caseta/` |
+| 6 edificios de ciudad modulares x 3 plantas (72 FBX), ventanas con interior, cortina metalica; usan los 40 letreros | `PC2/edificios_ciudad/` |
+| 40 letreros en JPG | `LAPTOP/referencias/letreros/` |
 
 ## En preparacion (no duplicar)
 | Que | Quien |
 |---|---|
-| Edificios modulares de ciudad, ventanas, cortina metalica, 16 rotulos provisionales | B1 |
 | Arboles de ciudad, ajuste | B2 |
 | Orilla de carretera y camellon | B3 |
 | Puebla colonial | Codex B |

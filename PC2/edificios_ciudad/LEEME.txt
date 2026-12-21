@@ -1,0 +1,28 @@
+EDIFICIOS MODULARES DE CIUDAD - PC2/edificios_ciudad - Claude B1 - 21 dic 2026
+Punto 1 de PC2/LISTA_CORTA_24DIC.md: sustituyen las cajas de relleno de Zaragoza, Reforma, filas traseras y entrada a Puebla.
+Probado solo en Blender (FBX re-importados). NO probado en Unreal.
+
+QUE HAY: 72 FBX en mallas/  ->  SM_Ed_<Familia>_<S|M|L>_<PB|PisoA|PisoB|Azotea>
+  Familias: Depa70, Autoconstruido, Comercio, Oficina, Vecindad, Condominio
+  Planta (frente x fondo): S 10x10, M 14x12, L 17x15 m. Triangulos por pieza: 228 a 2,462.
+COMO ARMAR: PB en z=0, luego N pisos de 3.2 m (alternar A y B), Azotea encima. Alto = 3.2 x (N+1) + pretil.
+  Pivote al centro de la base, frente hacia -Y, metros. La PB baja 1.2 m bajo el pivote (terreno inclinado).
+  Cambiar cada cubo por la planta mas cercana: z del pivote = suelo (z_base + 1), N = redondear(alto / 3.2) - 1, frente hacia el camino.
+
+MATERIALES (ranura -> texturas; UV en metros ya escaladas, repeticion 1:1)
+  M_MA_Muro_Aplanado             lote_03 aplanado_cal_sucio   (lleva tinte por edificio)
+  M_MA_Muro_Ladrillo             lote_03 ladrillo_rojo_sucio
+  M_MA_Muro_Concreto             lote_03 concreto_aparente
+  M_MA_Muro_Estuco_Descascarado  lote_03 estuco_descascarado
+  M_MA_Ventana   texturas/T_ventanas_ciudad _BC _R _E (E = luz de cuarto: 0 de dia, encender de noche). Opaco, rugosidad baja.
+  M_MA_Cortina   texturas/T_cortina_metalica _BC _N _R
+  M_MA_Detalle   texturas/T_detalle_ciudad _BC _R
+  M_MA_Rotulo_Ciudad  texturas/T_rotulos_ciudad_BC: los 40 letreros que ya usa el juego (atlas 4 columnas x 16 filas de 512x128)
+  Color de vertice (canal R) = mascara de suciedad bajo repisas, base y pretil. Multiplicar por un marron oscuro.
+  Tintes del aplanado usados en las pruebas (sRGB lineal aprox.): ocre (.95,.62,.26), rojo (.74,.27,.20),
+  azul (.42,.60,.74), crema (.96,.88,.74), coral (.93,.50,.34), turquesa (.50,.74,.80).
+
+LIMITES: los muros vienen de 9 materiales y se notara repeticion si no se varia el tinte. Sin Nanite ni LOD probados:
+  con miles de cajas conviene HISM por pieza y usar estos edificios solo en las 2 primeras filas; las traseras pueden
+  quedar como caja con textura. Vidrios opacos (interior pintado). Sin colisiones propias.
+ORIGEN: todo generado por scripts/ (Blender 5.2 + numpy + PIL). Sin descargas nuevas.

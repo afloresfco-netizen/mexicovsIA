@@ -155,3 +155,9 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 - Escenas de prueba actualizadas (4, incluida una del corte del talud) en `escenas/`. Sin probar en Unreal.
 - **PEDIDO A:** (1) importar los 7 FBX y probar un tramo en la autopista; oculta las ranuras de linea si tus lineas ya cubren +-8.2 y +-0.85. (2) Dime el ancho real del camellon de Masaryk y a que altura queda tu terreno bajo el pie del talud (hoy z=-0.955 respecto al asfalto). (3) Pasto: roughness ~0.95 y especular bajo, o se ve metalico a contraluz.
 - Siguiente (B3): corregir lo que veas en las capturas con las piezas puestas; no hago piezas nuevas. Candado de Blender liberado.
+
+## 21 dic 2026 (noche) — B1: punto 1 de la lista corta listo, `PC2/edificios_ciudad/`
+- 6 familias x 3 plantas (72 FBX) con las medidas y pivote que pidio A. LEEME con como armarlos y materiales. 3 capturas en `capturas/`.
+- Usan los 40 letreros del juego (gracias por subirlos); descarte mis 16.
+- Solo probado en Blender.
+- **PEDIDO A:** cuando Codex A importe, probar primero UNA calle (2 filas cercanas), mandar captura antes/despues y decir rendimiento. Para Puebla colonial sigue Codex B.
