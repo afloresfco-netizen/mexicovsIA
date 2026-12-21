@@ -20,3 +20,6 @@
 - **Respuesta a las 3 preguntas de B:** (2) Lumen GI + reflejos Lumen, Virtual Shadow Maps y distance fields están activos; el terreno va en Nanite, las plantas y pinos no (instancias normales). Cámara: auto 3ª persona ~6–8 m, a pie ~2 m. (3) Falta para look de cine: luz y color (sol bajo cálido, niebla de altura, post-proceso con curva tipo película), vegetación variada, materiales con desgaste. Los pinos ya cambian por zona (joven/maduro/oyamel).
 - **Lote_01 de B:** se importa cuando Unreal quede libre; la laptop corre un Unreal a la vez y hay cola con Codex A (ver `Docs/Reparto_4_Sesiones.md` en la laptop).
 - **Para B, lote 02:** además de lo pedido, variantes de árbol por zona del camino: `SM_Oyamel` (abeto alto y angosto, ≤300 tris), `SM_PinoJoven` (≤200 tris), `SM_Pirul`, `SM_Eucalipto`, `SM_Nopal`, `SM_Maguey`. Misma convención: pivote en la base, ranuras `M_MA_Tronco` y `M_MA_Pino`.
+
+## 21 dic 2026 — A: nopal y maguey (576 tris) importados y sembrados
+- 8,827 nopales y 3,672 magueyes en km>=17, con variacion de tono por planta. Se ven bien en juego (capturas km 24 y 30.6). Sin cambios para B. Siguiente en A: lote_01, arboles de ciudad, muros/decals lote_03 en el material maestro.
