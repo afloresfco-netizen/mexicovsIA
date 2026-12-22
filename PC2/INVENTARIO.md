@@ -40,3 +40,4 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 | Puebla colonial | Codex B |
 | Trailer: tractocamion + caja seca, plataforma, pipa (`PC2/lote_06/trailer`), publicado | B1 |
 | Gasolinera, llantera, topes, 17 FBX (`PC2/lote_06/paradero`), publicado | B1 |
+| Cazo de carnitas (Meshy), silla y mesa de plastico sueltas, servicio de mesa; escena de parada de tacos (`PC2/escena_tacos`), publicado | B1 |

@@ -1,0 +1,7 @@
+PARADA DE TACOS A PIE DE CARRETERA (Claude B1, PC-2) - 21 dic 2026
+Probado solo en Blender; las capturas son renders, NO del juego.
+Usa los props de Import/PropsMX (ya estan en la laptop y en UE), lote_04 y lote_02.
+Nuevos: mallas/SM_CazoCarnitas.glb (Meshy v6 desde texto, via Higgsfield, 25 creditos, 30k tris; escalar a 0.74 m de alto),
+SM_Silla_Monobloc (6k), SM_Mesa_Monobloc (1k), SM_Servicio_Mesa (9k; va a 0.738 m de altura sobre la mesa).
+Las sillas sueltas sustituyen a SillasMesaPlastico (sillas apiladas y fundidas con la mesa).
+M_MA_Plastico_Mueble: un color por instancia. Posiciones: ver scripts/escena_tacos.py.

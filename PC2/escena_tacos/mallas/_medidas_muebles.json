@@ -1,0 +1,31 @@
+{
+ "SM_Silla_Monobloc": {
+  "tris": 6252,
+  "ranuras": [
+   "M_MA_Plastico_Mueble"
+  ]
+ },
+ "SM_Mesa_Monobloc": {
+  "tris": 1260,
+  "ranuras": [
+   "M_MA_Plastico_Mueble"
+  ]
+ },
+ "SM_Servicio_Mesa": {
+  "tris": 9348,
+  "ranuras": [
+   "M_MA_Barro",
+   "M_MA_Salsa_Roja",
+   "M_MA_Salsa_Verde",
+   "M_MA_Limon",
+   "M_MA_Refresco",
+   "M_MA_Tapa",
+   "M_MA_Salsa_Botella",
+   "M_MA_Acero",
+   "M_MA_Papel",
+   "M_MA_Plato",
+   "M_MA_Tortilla",
+   "M_MA_Carne"
+  ]
+ }
+}

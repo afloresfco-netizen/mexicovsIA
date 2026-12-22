@@ -178,3 +178,7 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 
 ## 21 dic 2026 - B1: compresor y gato rehechos, banco de herramientas nuevo (`PC2/lote_06/paradero`)
 - Referencia visual generada en Gemini por pedido de Alfredo (no se descargo ni se usa como textura); modelado en Blender, sin creditos. Ver capturas/detalle.png.
+
+## 21 dic 2026 - B1: parada de tacos (`PC2/escena_tacos`)
+- Escena con los props de Meshy que ya existian + cazo de carnitas nuevo + sillas y mesas sueltas. Ver LEEME.txt.
+- **PEDIDO A:** `SM_SillasMesaPlastico` trae las sillas apiladas y pegadas a la mesa; usar las sueltas.
