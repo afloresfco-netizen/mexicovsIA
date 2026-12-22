@@ -1,0 +1,18 @@
+PAISAJE DE CARRETERA (altiplano, diciembre) - Claude (cielo/paisaje, PC-2), 21 dic 2026
+Pedido de Alfredo: "se ve muy vacio, que se vea mas como la carretera de Mexico".
+Estado: probado SOLO en Blender. Las capturas son referencia de composicion, no del juego.
+
+QUE HAY
+  layout_tramo.json   tramo de 240 m que se repite a lo largo de la autopista (~10 mil piezas, casi todo zacate y milpa)
+                      cada pieza: [malla, x lateral desde el eje (+ derecha), y a lo largo, yaw, escala], metros
+                      "parada_una_sola_vez": fonda + puesto de fruta, colocar en uno o dos puntos, NO en cada tramo
+  mallas/             3 nuevas: SM_Milpa_Seca (10 tris), SM_Zacate_Seco (8 tris), SM_Mogote_Rastrojo (54 tris)
+  texturas/           T_milpa_seca_BC, T_zacate_seco_BC (RGBA; material Masked + Two Sided Foliage)
+  El mogote usa la textura de milpa.
+  Todo lo demas ya existia: maguey, nopal, pirul, pino, poste_cables_vano20, puestos de lote_04.
+
+PEDIDO A (cuando ue.lock este libre; la siembra es del punto 6 de LISTA_CORTA, que es de la laptop)
+  - Importar las 3 mallas y sembrar el layout como HISM sobre el terreno (z = altura del terreno en cada punto).
+    x e y son relativos al eje y a la longitud del camino: seguir la curva, no el eje del mundo.
+  - Zacate: sin sombras y cull a ~150 m; milpa cull a ~400 m. Medir rendimiento en calidad Medio.
+  - En el km 15 (mirador) no hay autopista junto a la camara: sirven igual las milpas, mogotes, magueyes y pirules.

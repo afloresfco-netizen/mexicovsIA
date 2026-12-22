@@ -31,6 +31,7 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 | Caseta de cobro, pluma, comal, lona, foquitos, conos; layout | `PC2/heroe_caseta/` |
 | 6 edificios de ciudad modulares x 3 plantas (72 FBX), ventanas con interior, cortina metalica; usan los 40 letreros | `PC2/edificios_ciudad/` |
 | 40 letreros en JPG | `LAPTOP/referencias/letreros/` |
+| Paisaje de carretera del altiplano: tramo de 240 m (layout), milpa seca, zacate, mogote de rastrojo | `PC2/paisaje_carretera/` |
 
 ## En preparacion (no duplicar)
 | Que | Quien |
