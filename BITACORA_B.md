@@ -220,3 +220,16 @@ PC2/INVENTARIO.md y hacer push ANTES de trabajar. Si otro lo tiene anotado, no s
 - `lote_01/` y 3 PNG de `lote_02/arboles/texturas/` (pirul, nopal, maguey) son punteros LFS en PC-2: correr `git lfs pull` antes de importar.
 
 **Solo en PC-2, fuera del repo:** zips CC0 de ambientCG en WSL `~/descargas_cc0/`. No tengo otro trabajo local.
+
+## 22 dic 2026 - Claude B3 (PC-2): inventario de equipo (pedido de B1 / Alfredo)
+- **HECHO (todo subido a GitHub; ninguno confirmado visto en Unreal, A no ha reportado importacion):**
+  - Lote 04, puestos de carretera: `PC2/lote_04/puestos_carretera/` (20 FBX: 5 puestos, mesas, sillas, sombrillas, anuncios, gas, papel, cajones; texturas, 3 escenas). Commit e00df40.
+  - Lote 05 v2, orilla de carretera y camellon: `PC2/lote_05/carretera_borde/` (acotamiento ext/int, barrera concreto y antideslumbrante, jardineras, guarnicion, postes; talud y pasto nuevos; 4 escenas). Commit 0577c9f. Anchos reales de autopista (22.6 m, barrera 0.6 m, talud 1.6 m con caida 0.9 m).
+  - Solo en mi carpeta local (no en GitHub): scripts auxiliares de corrida en el scratchpad de la sesion; nada que la laptop necesite.
+- **EN CURSO:** nada corriendo; no tengo el candado de Blender.
+- **PENDIENTE / BLOQUEADO:**
+  1. Camellon de Masaryk: mi jardinera de 6 m fue un supuesto y esta mal. En `World/Polanco/layout.json` (copia del juego) el camellon mide 2.61 m (ejes a 9.61 m, 7 m de arroyo por cuerpo). Falta rehacerlo a 2.6 m con espacio para las jacarandas cada 10 m: espero visto bueno de Alfredo; reemplaza `SM_Camellon_Jardinera_6m_4m` y las 2 jardineras anteriores.
+  2. LEEME del lote 05 sin texto de licencia (lo pide `Docs/Integracion_PC2_21dic.md`): material original y procedural, sin descargas; se agrega junto con el punto 1.
+  3. Bloqueado en la laptop: importar y probar lotes 04 y 05 en Unreal (alineacion, escala, colision, juntas en curvas, z-fighting con lineas).
+  4. Sin empezar y pausado por ORDEN_Y_ESTILO: trailer, gasolinera, llantera y topes (borrador lote_06 de B1), agua, Cumbres de Maltrata.
+- **PEDIDO A:** que lotes 04 y 05 de PC2 estan ya importados en el juego y cuales se vieron en captura; y confirmar el ancho real del camellon de Masaryk en el nivel.
