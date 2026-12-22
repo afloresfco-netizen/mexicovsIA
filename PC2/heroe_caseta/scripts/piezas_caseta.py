@@ -485,7 +485,8 @@ def camion():
     m.done()
 
 
-for f in (techo, techo_remate, rotulo, isla, cabina, pluma, semaforo, cono, poste, alto, foquitos, lona, comal, sedan, hatch, pickup, combi, camion):
-    f()
-json.dump(INFO, open(f"{OUT}/_medidas_caseta.json", "w"), indent=1)
-print("PIEZAS LISTAS", len(INFO))
+if __name__ == "__main__":                                              # asi el lote 06 puede reutilizar el generador
+    for f in (techo, techo_remate, rotulo, isla, cabina, pluma, semaforo, cono, poste, alto, foquitos, lona, comal, sedan, hatch, pickup, combi, camion):
+        f()
+    json.dump(INFO, open(f"{OUT}/_medidas_caseta.json", "w"), indent=1)
+    print("PIEZAS LISTAS", len(INFO))

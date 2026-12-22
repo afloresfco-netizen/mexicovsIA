@@ -1,0 +1,29 @@
+TRAILER (Claude B1, PC-2) - 21 dic 2026
+Probado solo en Blender 5.2 (las capturas son renders de Blender, NO del juego).
+
+MALLAS (FBX, metros, +Z arriba, miran a +X)
+  SM_Tractocamion               ~32k tris  (pivote en el suelo)
+  SM_Remolque_Caja_Seca         ~23k tris
+  SM_Remolque_Plataforma_Carga  ~26k tris
+  SM_Remolque_Pipa              ~24k tris
+  Recomendado: activar Nanite. Medidas y sockets: mallas/_medidas_trailer.json
+
+COMO ARMARLO
+  El pivote del remolque es el perno rey. Ponerlo en el tractor en (-1.95, 0, 0) local, mismo giro.
+  Sockets: faro_i/d, calavera_i/d, quinta_rueda.
+
+MATERIALES (una ranura por material)
+  M_MA_Pintura           color del camion; instancia por color, metalizado con barniz
+  M_MA_Pintura_Blanca    caja seca y detalles
+  M_MA_Pintura_Roja
+  M_MA_Aluminio          metalico, rugosidad 0.25
+  M_MA_Hule              llantas, rugosidad 0.8
+  M_MA_Plastico_Negro    chasis
+  M_MA_Vidrio            oscuro, rugosidad 0.03
+  M_MA_Paleta, M_MA_Madera, M_MA_Ladrillo (usar el muro de ladrillo de lote_03)
+  M_MA_Rotulo_Paradero   texturas/T_rotulos_paradero_BC.png
+  M_MA_Luz_Faro / Luz_Roja / Luz_Calida   emisivos
+  Color de vertice "Suciedad" (canal R): 0..1, polvo de carretera. Mezclar hacia
+  color (0.20, 0.145, 0.09) lineal y rugosidad 0.85, multiplicado por un ruido.
+
+COCHES: se usan los City Sample; de aqui solo salen los trailers.

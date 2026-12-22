@@ -1,0 +1,158 @@
+{
+ "SM_Tractocamion": {
+  "min": [
+   -3.5,
+   -1.5,
+   0.0
+  ],
+  "max": [
+   4.205,
+   1.5,
+   3.505
+  ],
+  "tris": 32292,
+  "ranuras": [
+   "M_MA_Pintura",
+   "M_MA_Vidrio",
+   "M_MA_Plastico_Negro",
+   "M_MA_Luz_Calida",
+   "M_MA_Aluminio",
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Luz_Faro",
+   "M_MA_Luz_Roja",
+   "M_MA_Hule"
+  ],
+  "sockets": {
+   "faro_d": [
+    4.05,
+    -0.98,
+    1.0
+   ],
+   "calavera_d": [
+    -3.55,
+    -0.82,
+    0.82
+   ],
+   "faro_i": [
+    4.05,
+    0.98,
+    1.0
+   ],
+   "calavera_i": [
+    -3.55,
+    0.82,
+    0.82
+   ],
+   "quinta_rueda": [
+    -1.95,
+    0,
+    0
+   ]
+  }
+ },
+ "SM_Remolque_Caja_Seca": {
+  "min": [
+   -13.77,
+   -1.325,
+   0.0
+  ],
+  "max": [
+   0.9,
+   1.325,
+   3.94
+  ],
+  "tris": 22962,
+  "ranuras": [
+   "M_MA_Pintura_Blanca",
+   "M_MA_Aluminio",
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Plastico_Negro",
+   "M_MA_Luz_Roja",
+   "M_MA_Luz_Calida",
+   "M_MA_Hule"
+  ],
+  "sockets": {
+   "calavera_d": [
+    -13.819999999999999,
+    -1.02,
+    0.9600000000000001
+   ],
+   "calavera_i": [
+    -13.819999999999999,
+    1.02,
+    0.9600000000000001
+   ]
+  }
+ },
+ "SM_Remolque_Plataforma_Carga": {
+  "min": [
+   -12.725,
+   -1.345,
+   0.0
+  ],
+  "max": [
+   0.9,
+   1.345,
+   2.52
+  ],
+  "tris": 25724,
+  "ranuras": [
+   "M_MA_Madera",
+   "M_MA_Aluminio",
+   "M_MA_Pintura_Roja",
+   "M_MA_Ladrillo",
+   "M_MA_Paleta",
+   "M_MA_Plastico_Negro",
+   "M_MA_Luz_Roja",
+   "M_MA_Luz_Calida",
+   "M_MA_Hule",
+   "M_MA_Rotulo_Paradero"
+  ],
+  "sockets": {
+   "calavera_d": [
+    -12.819999999999999,
+    -1.02,
+    0.9600000000000001
+   ],
+   "calavera_i": [
+    -12.819999999999999,
+    1.02,
+    0.9600000000000001
+   ]
+  }
+ },
+ "SM_Remolque_Pipa": {
+  "min": [
+   -11.84,
+   -1.312,
+   0.0
+  ],
+  "max": [
+   0.88,
+   1.312,
+   3.66
+  ],
+  "tris": 24346,
+  "ranuras": [
+   "M_MA_Aluminio",
+   "M_MA_Pintura_Blanca",
+   "M_MA_Plastico_Negro",
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Luz_Roja",
+   "M_MA_Luz_Calida",
+   "M_MA_Hule"
+  ],
+  "sockets": {
+   "calavera_d": [
+    -11.819999999999999,
+    -1.02,
+    0.9600000000000001
+   ],
+   "calavera_i": [
+    -11.819999999999999,
+    1.02,
+    0.9600000000000001
+   ]
+  }
+ }
+}

@@ -38,4 +38,5 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 | Arboles de ciudad, ajuste (ficus y jacaranda entregados 21 dic; falta verlos en Unreal) | B2 |
 | Orilla de carretera y camellon | B3 |
 | Puebla colonial | Codex B |
-| Trailers, gasolinera, llantera, topes (borrador sin publicar) | B1 |
+| Trailer: tractocamion + caja seca, plataforma, pipa (`PC2/lote_06/trailer`), publicado | B1 |
+| Gasolinera, llantera, topes (borrador sin publicar) | B1 |

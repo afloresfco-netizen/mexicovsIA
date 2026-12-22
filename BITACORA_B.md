@@ -165,3 +165,8 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 ## 21 dic 2026 — Claude B2: ficus y jacaranda para camara cercana
 - Reemplazados `SM_arbol_ficus`, `_ficus_b`, `_jacaranda`, `_jacaranda_flor` (2980 tris, mismos nombres y ranuras) y sus texturas de hojas; cortezas nuevas sin bandas. Detalle en `PC2/lote_02/arboles/LEEME.txt`.
 - PEDIDO A: importar encima; la jacaranda ahora usa `T_corteza_jacaranda_*`. Revisado solo en Blender; falta captura en Unreal.
+
+## 21 dic 2026 - B1: trailer publicado (`PC2/lote_06/trailer`)
+- Tractocamion + 3 remolques (caja seca, plataforma con ladrillo, pipa): llantas con dibujo y rin, materiales por ranura, polvo por color de vertice. Ver LEEME.txt y capturas/.
+- Probado solo en Blender; no en Unreal. Gasolinera, llantera y topes siguen en borrador.
+- **PEDIDO A:** cuando toque, importar con Nanite y poner 2 o 3 en la autopista; decir si se ven bien junto a los City Sample.
