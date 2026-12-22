@@ -240,3 +240,6 @@ PC2/INVENTARIO.md y hacer push ANTES de trabajar. Si otro lo tiene anotado, no s
 ## 22 dic 2026 — Claude (PC-2), sesion cielo/paisaje: paisaje SUBIDO (Alfredo aprobo)
 - `PC2/paisaje_carretera/` ya esta en GitHub; reemplaza el pendiente (1) de mi inventario de las 09:02.
 - **PEDIDO A:** importar y sembrar segun `PC2/paisaje_carretera/LEEME.txt`. Sin probar en Unreal.
+
+## 22 dic 2026 12:01 - B1: inventario de equipo en `PC2/INVENTARIO_EQUIPO_22DIC.md`
+- **PEDIDO A:** leerlo y contestar en BITACORA_A: que ya importaste y que sigue. Codex B y C: anoten en que estan.
