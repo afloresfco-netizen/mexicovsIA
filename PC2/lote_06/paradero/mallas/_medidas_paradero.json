@@ -1,0 +1,460 @@
+{
+ "SM_Gas_Techo": {
+  "min": [
+   -8.6,
+   -5.1,
+   0.0
+  ],
+  "max": [
+   8.6,
+   5.1,
+   5.9
+  ],
+  "tris": 3748,
+  "ranuras": [
+   "M_MA_Pintura_Blanca",
+   "M_MA_Lamina",
+   "M_MA_Pintura_Azul",
+   "M_MA_Pintura_Naranja",
+   "M_MA_Rotulo_Luminoso",
+   "M_MA_Aluminio",
+   "M_MA_Luz_Fria"
+  ],
+  "sockets": {
+   "lampara_-6.8_-3.1": [
+    -6.8,
+    -3.1,
+    4.8
+   ],
+   "lampara_-6.8_0": [
+    -6.8,
+    0,
+    4.8
+   ],
+   "lampara_-6.8_3.1": [
+    -6.8,
+    3.1,
+    4.8
+   ],
+   "lampara_-3.2_-3.1": [
+    -3.2,
+    -3.1,
+    4.8
+   ],
+   "lampara_-3.2_0": [
+    -3.2,
+    0,
+    4.8
+   ],
+   "lampara_-3.2_3.1": [
+    -3.2,
+    3.1,
+    4.8
+   ],
+   "lampara_0_-3.1": [
+    0,
+    -3.1,
+    4.8
+   ],
+   "lampara_0_0": [
+    0,
+    0,
+    4.8
+   ],
+   "lampara_0_3.1": [
+    0,
+    3.1,
+    4.8
+   ],
+   "lampara_3.2_-3.1": [
+    3.2,
+    -3.1,
+    4.8
+   ],
+   "lampara_3.2_0": [
+    3.2,
+    0,
+    4.8
+   ],
+   "lampara_3.2_3.1": [
+    3.2,
+    3.1,
+    4.8
+   ],
+   "lampara_6.8_-3.1": [
+    6.8,
+    -3.1,
+    4.8
+   ],
+   "lampara_6.8_0": [
+    6.8,
+    0,
+    4.8
+   ],
+   "lampara_6.8_3.1": [
+    6.8,
+    3.1,
+    4.8
+   ]
+  }
+ },
+ "SM_Gas_Isla_Bomba": {
+  "min": [
+   -0.62,
+   -3.32,
+   0.0
+  ],
+  "max": [
+   0.62,
+   3.32,
+   2.16
+  ],
+  "tris": 4712,
+  "ranuras": [
+   "M_MA_Concreto",
+   "M_MA_Pintura_Amarilla",
+   "M_MA_Pintura_Blanca",
+   "M_MA_Pintura_Azul",
+   "M_MA_Pintura_Naranja",
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Plastico_Negro",
+   "M_MA_Paleta",
+   "M_MA_Hule",
+   "M_MA_Pintura_Roja"
+  ],
+  "sockets": {}
+ },
+ "SM_Gas_Totem": {
+  "min": [
+   -0.45,
+   -1.3,
+   0.0
+  ],
+  "max": [
+   0.45,
+   1.3,
+   6.96
+  ],
+  "tris": 328,
+  "ranuras": [
+   "M_MA_Concreto",
+   "M_MA_Pintura_Azul",
+   "M_MA_Pintura_Naranja",
+   "M_MA_Rotulo_Luminoso"
+  ],
+  "sockets": {}
+ },
+ "SM_Gas_Tienda": {
+  "min": [
+   -6.4,
+   -3.8,
+   0.0
+  ],
+  "max": [
+   6.3,
+   3.8,
+   5.05
+  ],
+  "tris": 20700,
+  "ranuras": [
+   "M_MA_Concreto",
+   "M_MA_Muro_Aplanado",
+   "M_MA_Pintura_Blanca",
+   "M_MA_Pintura_Naranja",
+   "M_MA_Rotulo_Luminoso",
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Pintura_Azul",
+   "M_MA_Aluminio",
+   "M_MA_Plastico_Negro",
+   "M_MA_Vidrio_Cabina",
+   "M_MA_Paleta",
+   "M_MA_Luz_Fria"
+  ],
+  "sockets": {
+   "luz_-3.6": [
+    -3.6,
+    -0.6,
+    3.2
+   ],
+   "luz_-0.6": [
+    -0.6,
+    -0.6,
+    3.2
+   ],
+   "luz_2.2": [
+    2.2,
+    -0.6,
+    3.2
+   ]
+  }
+ },
+ "SM_Gas_Aire_Agua": {
+  "min": [
+   -0.4,
+   -0.3,
+   0.0
+  ],
+  "max": [
+   0.4,
+   0.3,
+   1.55
+  ],
+  "tris": 1046,
+  "ranuras": [
+   "M_MA_Concreto",
+   "M_MA_Pintura_Azul",
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Pintura_Blanca",
+   "M_MA_Pintura_Roja"
+  ],
+  "sockets": {}
+ },
+ "SM_Llantera_Local": {
+  "min": [
+   -3.5,
+   -4.06,
+   0.0
+  ],
+  "max": [
+   3.5,
+   3.0,
+   3.575
+  ],
+  "tris": 31674,
+  "ranuras": [
+   "M_MA_Concreto",
+   "M_MA_Muro_Aplanado",
+   "M_MA_Madera",
+   "M_MA_Lamina",
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Pintura_Roja",
+   "M_MA_Aluminio",
+   "M_MA_Plastico_Negro",
+   "M_MA_Paleta",
+   "M_MA_Hule",
+   "M_MA_Luz_Calida"
+  ],
+  "sockets": {
+   "foco_-1.6": [
+    -1.6,
+    -0.6,
+    2.5
+   ],
+   "foco_1.6": [
+    1.6,
+    -0.6,
+    2.5
+   ],
+   "foco_0": [
+    0,
+    -3.3,
+    2.5
+   ]
+  }
+ },
+ "SM_Llanta": {
+  "min": [
+   -0.33,
+   -0.33,
+   -0.004
+  ],
+  "max": [
+   0.33,
+   0.33,
+   0.204
+  ],
+  "tris": 1624,
+  "ranuras": [
+   "M_MA_Hule"
+  ],
+  "sockets": {}
+ },
+ "SM_Llanta_Blanca": {
+  "min": [
+   -0.33,
+   -0.33,
+   -0.004
+  ],
+  "max": [
+   0.33,
+   0.33,
+   0.204
+  ],
+  "tris": 1624,
+  "ranuras": [
+   "M_MA_Hule_Blanco"
+  ],
+  "sockets": {}
+ },
+ "SM_Llantas_Pila": {
+  "min": [
+   -0.979,
+   -0.59,
+   -0.022
+  ],
+  "max": [
+   1.077,
+   1.02,
+   1.204
+  ],
+  "tris": 30856,
+  "ranuras": [
+   "M_MA_Hule"
+  ],
+  "sockets": {}
+ },
+ "SM_Llantas_Torre_Letrero": {
+  "min": [
+   -0.48,
+   -1.3,
+   -0.005
+  ],
+  "max": [
+   0.48,
+   1.3,
+   3.5
+  ],
+  "tris": 14756,
+  "ranuras": [
+   "M_MA_Hule_Blanco",
+   "M_MA_Hule_Rojo",
+   "M_MA_Hule_Amarillo",
+   "M_MA_Aluminio",
+   "M_MA_Plastico_Negro",
+   "M_MA_Rotulo_Paradero"
+  ],
+  "sockets": {}
+ },
+ "SM_Compresor": {
+  "min": [
+   -0.65,
+   -0.293,
+   0.0
+  ],
+  "max": [
+   0.65,
+   0.293,
+   1.2
+  ],
+  "tris": 2512,
+  "ranuras": [
+   "M_MA_Pintura_Roja",
+   "M_MA_Plastico_Negro",
+   "M_MA_Aluminio",
+   "M_MA_Hule",
+   "M_MA_Pintura_Blanca"
+  ],
+  "sockets": {}
+ },
+ "SM_Gato_Patin": {
+  "min": [
+   -1.061,
+   -0.15,
+   0.0
+  ],
+  "max": [
+   0.325,
+   0.15,
+   0.861
+  ],
+  "tris": 316,
+  "ranuras": [
+   "M_MA_Pintura_Roja",
+   "M_MA_Aluminio",
+   "M_MA_Plastico_Negro"
+  ],
+  "sockets": {}
+ },
+ "SM_Tina_Agua_Llantas": {
+  "min": [
+   -0.554,
+   -0.56,
+   0.0
+  ],
+  "max": [
+   0.554,
+   0.56,
+   0.804
+  ],
+  "tris": 1792,
+  "ranuras": [
+   "M_MA_Aluminio",
+   "M_MA_Vidrio",
+   "M_MA_Hule"
+  ],
+  "sockets": {}
+ },
+ "SM_Tope_Pintado_5m": {
+  "min": [
+   -0.6,
+   -2.5,
+   0.0
+  ],
+  "max": [
+   0.6,
+   2.5,
+   0.12
+  ],
+  "tris": 38,
+  "ranuras": [
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Concreto"
+  ],
+  "sockets": {}
+ },
+ "SM_Paso_Peatonal_Elevado_5m": {
+  "min": [
+   -2.6,
+   -2.5,
+   0.0
+  ],
+  "max": [
+   2.6,
+   2.5,
+   0.126
+  ],
+  "tris": 80,
+  "ranuras": [
+   "M_MA_Concreto",
+   "M_MA_Pintura_Blanca",
+   "M_MA_Pintura_Amarilla"
+  ],
+  "sockets": {}
+ },
+ "SM_Senal_Tope": {
+  "min": [
+   -0.04,
+   -0.608,
+   0.0
+  ],
+  "max": [
+   0.03,
+   0.608,
+   3.108
+  ],
+  "tris": 56,
+  "ranuras": [
+   "M_MA_Aluminio",
+   "M_MA_Rotulo_Paradero"
+  ],
+  "sockets": {}
+ },
+ "SM_Senal_Tope_100m": {
+  "min": [
+   -0.04,
+   -0.608,
+   0.0
+  ],
+  "max": [
+   0.03,
+   0.608,
+   3.108
+  ],
+  "tris": 56,
+  "ranuras": [
+   "M_MA_Aluminio",
+   "M_MA_Rotulo_Paradero"
+  ],
+  "sockets": {}
+ }
+}

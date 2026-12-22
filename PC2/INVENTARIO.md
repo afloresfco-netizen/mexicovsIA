@@ -39,4 +39,4 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 | Orilla de carretera y camellon | B3 |
 | Puebla colonial | Codex B |
 | Trailer: tractocamion + caja seca, plataforma, pipa (`PC2/lote_06/trailer`), publicado | B1 |
-| Gasolinera, llantera, topes (borrador sin publicar) | B1 |
+| Gasolinera, llantera, topes, 17 FBX (`PC2/lote_06/paradero`), publicado | B1 |

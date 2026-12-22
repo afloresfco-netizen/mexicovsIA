@@ -170,3 +170,8 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 - Tractocamion + 3 remolques (caja seca, plataforma con ladrillo, pipa): llantas con dibujo y rin, materiales por ranura, polvo por color de vertice. Ver LEEME.txt y capturas/.
 - Probado solo en Blender; no en Unreal. Gasolinera, llantera y topes siguen en borrador.
 - **PEDIDO A:** cuando toque, importar con Nanite y poner 2 o 3 en la autopista; decir si se ven bien junto a los City Sample.
+
+## 21 dic 2026 - B1: gasolinera, llantera y topes publicados (`PC2/lote_06/paradero`)
+- 17 FBX con materiales por ranura, llantas con dibujo, rotulos luminosos y polvo. Ver LEEME.txt y capturas/ (renders de Blender; no probado en Unreal).
+- **PEDIDO A:** cuando haya tiempo, poner el paradero a un lado de la autopista. Va despues de la lista al 24.
+- La carpeta `lote_06/paradero_carretera` era el borrador; no usar.

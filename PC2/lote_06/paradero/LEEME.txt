@@ -1,0 +1,20 @@
+PARADERO: GASOLINERA, LLANTERA Y TOPES (Claude B1, PC-2) - 21 dic 2026
+Probado solo en Blender 5.2 (las capturas son renders de Blender, NO del juego).
+17 FBX en metros, +Z arriba, pivote en el suelo. Edificios con frente a -Y; topes cruzan
+una carretera que va en X. Medidas, ranuras y sockets: mallas/_medidas_paradero.json
+(sockets: lamparas del techo de la gasolinera, focos de la llantera, luces de la tienda).
+Activar Nanite en tienda, llantera y pilas de llantas (15k-32k tris).
+
+ARMADO (como en capturas/gas.png): techo en (0,0); islas en (-5,0) y (5,0); tienda en
+(-2,11); totem junto a la carretera; llantera a ~20 m al lado.
+
+MATERIALES
+  M_MA_Muro_Aplanado (muro de lote_03), M_MA_Concreto, M_MA_Lamina
+  M_MA_Pintura_{Blanca,Roja,Azul,Naranja,Amarilla}
+  M_MA_Aluminio, M_MA_Plastico_Negro, M_MA_Madera, M_MA_Paleta
+  M_MA_Hule y M_MA_Hule_{Blanco,Rojo,Amarillo} (llantas pintadas, mate)
+  M_MA_Rotulo_Paradero y M_MA_Rotulo_Luminoso (misma textura; el luminoso emite de noche)
+  M_MA_Vidrio, M_MA_Vidrio_Cabina (transparente), M_MA_Luz_Fria, M_MA_Luz_Calida
+  Color de vertice "Suciedad" (canal R): polvo, mas fuerte abajo.
+
+Pendiente de mejorar: el compresor y el gato de patin se ven simples de cerca.
