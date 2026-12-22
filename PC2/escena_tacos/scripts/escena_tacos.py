@@ -146,7 +146,7 @@ def amueblar():
     pon("PuestoTianguis", -10.6, 3.4, 30)
     for nombre, clip, cuadro, x, y, giro in (("Man1", "Idle", 10, -.35, -.62, 180), ("Man3", "Call", 25, -4.3, -.05, 172), ("Woman1", "Idle", 18, 4.15, -.2, 185),
                                               ("Woman2", "Phone", 30, -1.25, -1.2, 215), ("Karen", "Walk", 9, 1.55, -2.35, 70), ("Man2", "Walk", 16, 6.0, -1.35, -100),
-                                              ("Gotica", "Phone", 20, 5.0, -3.7, 150), ("Marimbero", "Idle", 12, 8.1, -1.5, -55), ("Chacal", "Idle", 30, -7.5, -.7, 40)):
+                                              ("Gotica", "Phone", 20, 5.0, -3.7, 150), ("Chacal", "Idle", 30, -7.5, -.7, 40)):
         persona(nombre, clip, cuadro, x, y, giro)
     for n, x, y, g, z in (("Cajon_Naranjas", 5.6, -.5, 12, 0), ("Cajon_Limones", 5.55, -.48, -6, .3), ("Cajon_Jitomates", 6.15, -.85, 30, 0), ("Cajon_Madera", -5.95, -.15, -20, 0), ("Cartel_Pie", 1.2, -1.9, -25, 0), ("Cartel_Pie", -6.7, -1.0, 30, 0)):
         fbx(f"{M4}/SM_{n}.fbx", x, y, g, z=z)

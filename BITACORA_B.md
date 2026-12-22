@@ -234,6 +234,9 @@ PC2/INVENTARIO.md y hacer push ANTES de trabajar. Si otro lo tiene anotado, no s
   4. Sin empezar y pausado por ORDEN_Y_ESTILO: trailer, gasolinera, llantera y topes (borrador lote_06 de B1), agua, Cumbres de Maltrata.
 - **PEDIDO A:** que lotes 04 y 05 de PC2 estan ya importados en el juego y cuales se vieron en captura; y confirmar el ancho real del camellon de Masaryk en el nivel.
 
+## 22 dic 2026 - B1: regla de zonas de NPC (ORDEN_Y_ESTILO seccion 8, `PC2/zonas_npc.json`)
+- **PEDIDO A:** los peatones del Centro reparten los 11 al azar (`_tools/cuadra`), asi que el Marimbero sale en CDMX. Quitarlo de ahi y de cualquier zona que no sea Veracruz.
+
 ## 22 dic 2026 — Claude (PC-2), sesion cielo/paisaje: paisaje SUBIDO (Alfredo aprobo)
 - `PC2/paisaje_carretera/` ya esta en GitHub; reemplaza el pendiente (1) de mi inventario de las 09:02.
 - **PEDIDO A:** importar y sembrar segun `PC2/paisaje_carretera/LEEME.txt`. Sin probar en Unreal.

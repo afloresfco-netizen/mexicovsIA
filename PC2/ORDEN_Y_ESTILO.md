@@ -92,3 +92,14 @@ Cada quien firma con su nombre exacto en commits y bitácora.
 4. Decir qué lotes de `PC2/` están importados y cuáles se descartaron.
 5. Dar el ancho real de carril, acotamiento y camellón.
 6. Correr `git lfs pull` antes de importar `lote_01` y `lote_02`.
+
+## 8. Zonas de los NPC (regla de Alfredo, 22 dic 2026)
+"Cada NPC debe tener zonas": algunos pueden estar en cualquier lugar; los de una region solo en su region.
+| NPC | Donde puede aparecer |
+|---|---|
+| Marimbero (traje jarocho) | SOLO Veracruz. Nunca en Centro, Polanco, puestos de comida de carretera ni Puebla |
+| Man1, Man2, Man3, Woman1, Woman2, Chacal, Montachoques, Gotica, Karen, Homeless | cualquier zona |
+
+- Todo NPC nuevo declara su zona antes de entrar al juego. Ropa o utileria regional = solo su region.
+- La lista que leen los scripts es `PC2/zonas_npc.json`. Vale para peatones, escenas y capturas.
+
