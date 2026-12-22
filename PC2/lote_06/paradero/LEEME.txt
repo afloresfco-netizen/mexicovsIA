@@ -17,4 +17,8 @@ MATERIALES
   M_MA_Vidrio, M_MA_Vidrio_Cabina (transparente), M_MA_Luz_Fria, M_MA_Luz_Calida
   Color de vertice "Suciedad" (canal R): polvo, mas fuerte abajo.
 
-Pendiente de mejorar: el compresor y el gato de patin se ven simples de cerca.
+TALLER (rehecho): SM_Compresor (12k tris), SM_Gato_Patin (5k) y el nuevo SM_Banco_Herramientas (5k),
+medidas en mallas/_medidas_taller.json. Ranuras extra: M_MA_Pintura_Roja_Vieja y M_MA_Acero_Oxidado
+(mezclar manchas de oxido color 0.10,0.038,0.012 lineal, rugosidad 0.8), M_MA_Madera_Vieja
+(T_madera_vieja de heroe/lote_04), M_MA_Laton. scripts/props_taller.py los regenera
+(correr DESPUES de paradero.py, que escribe las versiones simples).

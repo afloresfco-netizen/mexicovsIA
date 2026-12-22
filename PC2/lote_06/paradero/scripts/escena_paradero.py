@@ -20,6 +20,27 @@ if NOCHE:
     nt.links.new(col, b.inputs['Emission Color']); b.inputs['Emission Strength'].default_value = 1.6
 MAT["M_MA_Rotulo_Luminoso"] = rl
 MAT["M_MA_Rotulo_Paradero"] = base_mat("ropa", tex=f"{TX}/T_rotulos_paradero_BC.png", rough=.75, polvo=.2)
+def oxido(m, cantidad, escala):
+    """Mezcla manchas de oxido sobre el color y quita brillo donde hay."""
+    nt = m.node_tree; N, Lk = nt.nodes.new, nt.links.new; b = nt.nodes["Principled BSDF"]
+    g = N("ShaderNodeNewGeometry"); n = N("ShaderNodeTexNoise"); n.inputs['Scale'].default_value = escala; n.inputs['Detail'].default_value = 12; n.inputs['Roughness'].default_value = .72; Lk(g.outputs['Position'], n.inputs[0])
+    r = N("ShaderNodeMapRange"); r.inputs[1].default_value = .62 - cantidad * .16; r.inputs[2].default_value = .66; Lk(n.outputs[0], r.inputs[0])
+    for nombre, valor, tipo in (('Base Color', (.10, .038, .012, 1), 'RGBA'), ('Roughness', .8, 'FLOAT'), ('Metallic', .1, 'FLOAT')):
+        e = b.inputs[nombre]; x = N("ShaderNodeMix"); x.data_type = tipo; i = 6 if tipo == 'RGBA' else 2
+        Lk(r.outputs[0], x.inputs[0])
+        if e.links:
+            Lk(e.links[0].from_socket, x.inputs[i])
+        else:
+            x.inputs[i].default_value = e.default_value
+        x.inputs[i + 1].default_value = valor; Lk(x.outputs[2 if tipo == 'RGBA' else 0], e)
+    return m
+
+
+mv = sorted(glob.glob(f"{PC2}/**/T_madera_vieja_BC.png", recursive=True))
+MAT["M_MA_Pintura_Roja_Vieja"] = oxido(base_mat("rv", (.27, .016, .01), rough=.38, coat=.25, polvo=.6, bump=.15), .35, 9)
+MAT["M_MA_Acero_Oxidado"] = oxido(base_mat("ao", (.12, .115, .11), metal=.85, rough=.42, polvo=.35, bump=.2), .45, 14)
+MAT["M_MA_Madera_Vieja"] = base_mat("mv", (.11, .065, .03), tex=mv[0] if mv else None, rough=.68, polvo=.45, bump=.6)
+MAT["M_MA_Laton"] = base_mat("lt", (.42, .27, .07), metal=1, rough=.33, polvo=.45)
 vc = bpy.data.materials.new("vidrio_tienda"); vc.use_nodes = True; nt = vc.node_tree; N = nt.nodes.new
 tr = N("ShaderNodeBsdfTransparent"); gl = N("ShaderNodeBsdfGlossy"); gl.inputs['Roughness'].default_value = .03; mx = N("ShaderNodeMixShader"); mx.inputs[0].default_value = .1
 nt.links.new(tr.outputs[0], mx.inputs[1]); nt.links.new(gl.outputs[0], mx.inputs[2]); nt.links.new(mx.outputs[0], nt.nodes["Material Output"].inputs[0]); MAT["M_MA_Vidrio_Cabina"] = vc
@@ -35,8 +56,8 @@ for x in (-5, 5):
     pon("SM_Gas_Isla_Bomba", (x, 0, 0))
 pon("SM_Gas_Tienda", (-2, 11, 0)); pon("SM_Gas_Totem", (-13, -7, 0)); pon("SM_Gas_Aire_Agua", (8.6, 6.5, 0))
 pon("SM_Llantera_Local", (20, 5, 0)); pon("SM_Llantas_Torre_Letrero", (15.2, -5.5, 0)); pon("SM_Llantas_Pila", (23.8, .6, 0))
-pon("SM_Compresor", (18.2, .2, 0), 25); pon("SM_Gato_Patin", (20.6, -.4, 0), -40); pon("SM_Tina_Agua_Llantas", (22.2, -1.2, 0))
-pon("SM_Llanta", (19.4, -1.3, 0), 0); pon("SM_Llanta_Blanca", (16.6, .4, 0))
+pon("SM_Compresor", (18.9, -.2, 0), 14); pon("SM_Gato_Patin", (20.35, -.45, 0), -28); pon("SM_Banco_Herramientas", (18.1, 1.7, 0), 10); pon("SM_Tina_Agua_Llantas", (22.2, -1.2, 0))
+pon("SM_Llanta", (22.9, -2.3, 0), 0); pon("SM_Llanta_Blanca", (16.6, .4, 0))
 pon("SM_Tope_Pintado_5m", (-22, -15.8, 0)); pon("SM_Tope_Pintado_5m", (-22, -11.2, 0)); pon("SM_Senal_Tope", (-23.5, -8.6, 0))
 pon("SM_Paso_Peatonal_Elevado_5m", (38, -15.8, 0)); pon("SM_Paso_Peatonal_Elevado_5m", (38, -11.2, 0))
 
@@ -65,6 +86,8 @@ if NOCHE:
 cam = bpy.data.cameras.new("c"); co = bpy.data.objects.new("c", cam); COL.objects.link(co); sc.camera = co
 if MODO == "llantera":
     p, q, mm = (24.6, -8.4, 2.1), (19.4, 2.4, 1.3), 30
+elif MODO == "detalle":
+    p, q, mm = (19.7, -5.0, 2.0), (19.05, .4, .45), 44
 else:
     p, q, mm = (-21, -15.5, 3.2), (1, 2, 2.4), 28
 co.location = p; co.rotation_euler = (Vector(q) - Vector(p)).to_track_quat('-Z', 'Y').to_euler(); cam.lens = mm

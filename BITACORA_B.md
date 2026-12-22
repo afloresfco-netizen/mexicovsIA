@@ -175,3 +175,6 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 - 17 FBX con materiales por ranura, llantas con dibujo, rotulos luminosos y polvo. Ver LEEME.txt y capturas/ (renders de Blender; no probado en Unreal).
 - **PEDIDO A:** cuando haya tiempo, poner el paradero a un lado de la autopista. Va despues de la lista al 24.
 - La carpeta `lote_06/paradero_carretera` era el borrador; no usar.
+
+## 21 dic 2026 - B1: compresor y gato rehechos, banco de herramientas nuevo (`PC2/lote_06/paradero`)
+- Referencia visual generada en Gemini por pedido de Alfredo (no se descargo ni se usa como textura); modelado en Blender, sin creditos. Ver capturas/detalle.png.

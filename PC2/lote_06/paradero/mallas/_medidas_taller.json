@@ -1,0 +1,70 @@
+{
+ "SM_Compresor": {
+  "min": [
+   -0.68,
+   -0.3,
+   0.0
+  ],
+  "max": [
+   0.66,
+   0.3,
+   1.05
+  ],
+  "tris": 12484,
+  "ranuras": [
+   "M_MA_Pintura_Roja_Vieja",
+   "M_MA_Acero_Oxidado",
+   "M_MA_Hule",
+   "M_MA_Aluminio",
+   "M_MA_Plastico_Negro",
+   "M_MA_Laton",
+   "M_MA_Pintura_Blanca"
+  ],
+  "sockets": {}
+ },
+ "SM_Gato_Patin": {
+  "min": [
+   -0.687,
+   -0.199,
+   0.0
+  ],
+  "max": [
+   0.43,
+   0.199,
+   1.003
+  ],
+  "tris": 5088,
+  "ranuras": [
+   "M_MA_Pintura_Roja_Vieja",
+   "M_MA_Hule",
+   "M_MA_Aluminio",
+   "M_MA_Acero_Oxidado",
+   "M_MA_Plastico_Negro"
+  ],
+  "sockets": {}
+ },
+ "SM_Banco_Herramientas": {
+  "min": [
+   -0.756,
+   -0.507,
+   0.0
+  ],
+  "max": [
+   0.755,
+   0.357,
+   1.052
+  ],
+  "tris": 5384,
+  "ranuras": [
+   "M_MA_Madera_Vieja",
+   "M_MA_Acero_Oxidado",
+   "M_MA_Aluminio",
+   "M_MA_Plastico_Negro",
+   "M_MA_Hule",
+   "M_MA_Pintura_Roja_Vieja",
+   "M_MA_Laton",
+   "M_MA_Pintura_Blanca"
+  ],
+  "sockets": {}
+ }
+}
