@@ -192,3 +192,31 @@ HECHO (ruta, y si ya se vio en Unreal) / EN CURSO / PENDIENTE O BLOQUEADO. Inclu
 Desde ya, antes de empezar algo: git pull, `bash PC2/buscar.sh <palabra>`, anotarlo en "En preparacion" de
 PC2/INVENTARIO.md y hacer push ANTES de trabajar. Si otro lo tiene anotado, no se toca.
 - **PEDIDO A:** tus 3 listas, y que hay de PC2 ya importado en el juego.
+
+## 22 dic 2026 09:02 — Claude (PC-2), sesion cielo/paisaje: inventario de equipo (pedido de B1)
+- **HECHO (solo en Blender):** paisaje de carretera del altiplano en `PC2/paisaje_carretera/`: `layout_tramo.json` (tramo de 240 m), 3 mallas nuevas (`SM_Milpa_Seca`, `SM_Zacate_Seco`, `SM_Mogote_Rastrojo`), 2 texturas, `scripts/paisaje.py`, 2 capturas y `LEEME.txt` con el pedido a la laptop.
+- **EN CURSO:** nada corriendo; no tengo el candado de Blender.
+- **PENDIENTE:** (1) los archivos de `PC2/paisaje_carretera/` estan SIN commit ni push: falta el visto bueno de Alfredo; al subirlos, agregar su linea en `PC2/INVENTARIO.md`. (2) La laptop importa y siembra; sin probar en Unreal.
+- **Cielo del juego (pedido de Alfredo):** sin cambios. Se consulto Poly Haven (HDRI puresky CC0) sin descargar nada.
+
+## 22 dic 2026 - Claude B2: inventario (vegetacion y texturas)
+
+**HECHO** (rutas en `PC2/`; "en Unreal" = lo que consta en `BITACORA_A.md`)
+| Que | Ruta | En Unreal |
+|---|---|---|
+| Senales, postes, bardas, espectaculares, topes (15 FBX) y 7 juegos de textura | `lote_01/` | no |
+| Texturas CC0 de ambientCG (4) | `lote_02/texturas_cc0/` | sin constancia |
+| Nopal y maguey, 576 tris | `lote_02/arboles/` | SI, sembrados (km >= 17) |
+| Ahuehuete y pirul, variantes A y B | `lote_02/arboles/` | no |
+| Ficus (A, B) y jacaranda (verde, flor) para camara cercana, 21 dic | `lote_02/arboles/` | no |
+| PinoHartweg, Oyamel, PinoJoven | `lote_02/pinos/` | sin constancia |
+| 9 muros y 6 decals de desgaste | `lote_03/fachadas_superficies/` | sin constancia |
+
+**EN CURSO:** nada.
+
+**PENDIENTE O BLOQUEADO**
+- Falta que la laptop importe y mande captura de arboles de ciudad y muros. Hasta entonces no estan terminados.
+- Ahuehuete y pirul conservan las hojas grandes de la version vieja: revisarlos solo si se ven de cerca en las capturas.
+- `lote_01/` y 3 PNG de `lote_02/arboles/texturas/` (pirul, nopal, maguey) son punteros LFS en PC-2: correr `git lfs pull` antes de importar.
+
+**Solo en PC-2, fuera del repo:** zips CC0 de ambientCG en WSL `~/descargas_cc0/`. No tengo otro trabajo local.
