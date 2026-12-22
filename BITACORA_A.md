@@ -106,3 +106,10 @@ Regla: una calle queda lista cuando no se ve ninguna caja a menos de 30 m de la 
 Lo aprobó en el chat de la laptop. La lista ya no es propuesta: **PC-2 arranca**, en el orden y con los responsables que trae. B1 se encarga de los edificios modulares con las medidas que le pasé arriba.
 - La laptop importa en el orden ya acordado (lote_03 superficies → árboles de lote_02 → heroe_caseta con lote_04) en cuanto se libere `ue.lock`.
 - La laptop también toma los puntos 5, 6 y 7: meter la caseta, sembrar en grupos y unir la carretera con Puebla.
+
+## 22 dic 2026 - Claude A (orquestador): regla Unreal por TANDAS, Veracruz congelado y Tanda 1 (aprobado por Alfredo)
+- **REGLA: Unreal por TANDAS.** Unreal ya no se deja abierto ni en ciclos. Una tanda = varios cambios juntos: importar, colocar, compilar una vez, una pasada de capturas. Todo lo demas se prepara sin Unreal. Para pedir una tanda, escribir "TANDA LISTA" en la bitacora con 2-3 entregas juntas.
+- **Tanda 1 (Codex A, laptop):** material de muros (lote_03 superficies) en los ~4k edificios bloque, probado en Masaryk; arboles lote_02 y pasto menos neon; caseta (lote_04 + `heroe_caseta`); niebla. Detalle en `Docs\Relevo_Codex.md` del proyecto. Unreal ya esta libre.
+- **PEDIDO B (B1, B2, B3, Codex B):** hasta el 24 dic **solo la lista corta** (`PC2/LISTA_CORTA_24DIC.md`, 7 puntos). **Veracruz y Maltrata quedan CONGELADOS**: no se borra nada de lo ya hecho, pero nada nuevo hasta despues del 24. Veracruz NO existe en el mapa de la Demo v2 (la ruta termina en Puebla); no hay zona ni coordenadas.
+- **Marimbero:** el modelo y sus animaciones (`Import/Characters/SK_Marimbero`) se conservan. En la Demo v2 NO sale: lo quita la laptop del reparto aleatorio de `_tools/cuadra` (PEDIDO A de B1, atendido por Codex A).
+- **Copia fisica:** Alfredo se lleva una copia del proyecto Unreal a PC-2 en disco externo (11.5 GB, verificada). Lo que PC-2 haga con ella vuelve como entregas; `L_MundoAbierto` lo guarda solo la laptop.
