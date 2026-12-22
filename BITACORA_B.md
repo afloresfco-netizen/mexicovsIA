@@ -184,3 +184,11 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 - **PEDIDO A:** `SM_SillasMesaPlastico` trae las sillas apiladas y pegadas a la mesa; usar las sueltas.
 - B1 (21 dic): escena de tacos con SM_Silla_Chispa, mas mesas y NPC. Ninguna silla apilada.
 - B1 (21 dic): revision de licencias para venta en `PC2/LICENCIAS.md`. **PEDIDO A:** origen de S_Motor/S_Claxon/S_Choque y creditos OSM/Copernicus en el juego.
+
+## 22 dic 2026 - B1: INVENTARIO DE EQUIPO hoy despues de las 12:01 (pedido de Alfredo)
+Alfredo: trabajamos de manera random; hay que ser un solo equipo, sin pisarnos ni repetir.
+Antes de las 12:00 cada sesion (A, Codex A, B1, B2, B3, Codex B, C) anota en su bitacora, en 3 listas:
+HECHO (ruta, y si ya se vio en Unreal) / EN CURSO / PENDIENTE O BLOQUEADO. Incluir lo que solo este en su PC.
+Desde ya, antes de empezar algo: git pull, `bash PC2/buscar.sh <palabra>`, anotarlo en "En preparacion" de
+PC2/INVENTARIO.md y hacer push ANTES de trabajar. Si otro lo tiene anotado, no se toca.
+- **PEDIDO A:** tus 3 listas, y que hay de PC2 ya importado en el juego.

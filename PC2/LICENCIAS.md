@@ -8,7 +8,7 @@ No encontré nada que claramente prohíba la venta. Faltan confirmar o corregir 
 ## Antes de vender
 | # | Qué | Riesgo | Qué hacer |
 |---|---|---|---|
-| 1 | Modelos de Meshy (props, personajes, fachadas, robots) | Si se generaron en plan gratis son CC BY 4.0: se pueden vender dando crédito. En plan de pago son tuyos (si no los publicaste en Meshy Community). | Confirmar el plan. Según Meshy, al suscribirte puedes cambiar a privados los que hiciste gratis. |
+| 1 | Modelos de Meshy (props, personajes, fachadas, robots) | RESUELTO: Alfredo confirmo (22 dic) plan de pago; son del equipo. | Solo no publicarlos en Meshy Community. |
 | 2 | OpenStreetMap (calles y manzanas del Centro) | Licencia ODbL: crédito obligatorio. Si se distribuyen los datos modificados, van con la misma licencia. | Crédito "© OpenStreetMap contributors, ODbL" en el juego. No incluir los .json de OSM en el paquete. |
 | 3 | Relieve Copernicus DEM (Paso de Cortés) | Pide aviso de atribución. No leí su texto vigente. | Añadir el aviso a los créditos. |
 | 4 | Audio: S_Motor, S_Claxon, S_Choque | No encontré de dónde salieron. | Que la laptop diga el origen o se reemplazan. |
