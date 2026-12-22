@@ -5,6 +5,13 @@
    "M_MA_Plastico_Mueble"
   ]
  },
+ "SM_Silla_Chispa": {
+  "tris": 3338,
+  "ranuras": [
+   "M_MA_Plastico_Mueble",
+   "M_MA_Letra_Silla"
+  ]
+ },
  "SM_Mesa_Monobloc": {
   "tris": 1260,
   "ranuras": [

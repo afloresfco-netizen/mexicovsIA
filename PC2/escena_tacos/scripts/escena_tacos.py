@@ -5,9 +5,9 @@ import bpy
 from mathutils import Vector, Matrix
 from mathutils import noise as mn
 PC2, PM, CAZO, MODO, SAM, PCT, OUT = sys.argv[sys.argv.index("--") + 1:][:7]
-L5 = f"{PC2}/lote_05/carretera_borde/texturas"
+L5 = f"{PC2}/lote_05/carretera_borde/texturas"; CH = PM.replace("PropsMX", "Characters")
 bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; COL = sc.collection; NOCHE = MODO == "noche"; LIB = {}; rng = random.Random(4)
-ALTO = dict(PuestoTacos=2.4, PuestoQuesadillas=2.7, PuestoJugos=2.3, CarritoElotes=2.2, CilindroGas=1.2, Garrafon=.6, BoteBasuraCDMX=1.2, CarritoTamales=2.2, CarritoCamotes=2.0, SillaBolero=2.1, Cazo=.74)
+ALTO = dict(PuestoTacos=2.4, PuestoQuesadillas=2.7, PuestoJugos=2.3, CarritoElotes=2.2, CilindroGas=1.2, Garrafon=.6, BoteBasuraCDMX=1.2, CarritoTamales=2.2, CarritoCamotes=2.0, SillaBolero=2.1, PuestoTianguis=2.6, Cazo=.74)
 
 
 def cargar(n):
@@ -92,7 +92,7 @@ def ranura(nombre):
     else:
         c, r, me, co = dict(Barro=((.22, .065, .025), .45, 0, .3), Salsa_Roja=((.35, .012, .005), .18, 0, 0), Salsa_Verde=((.09, .2, .01), .2, 0, 0), Limon=((.2, .38, .02), .35, 0, 0),
                             Refresco=((.12, .035, .008), .07, 0, 1), Tapa=((.5, .02, .02), .3, 1, 0), Salsa_Botella=((.4, .05, .006), .12, 0, 1), Acero=((.6, .6, .62), .25, 1, 0),
-                            Papel=((.75, .73, .68), .8, 0, 0), Plato=((.62, .5, .35), .3, 0, .4), Tortilla=((.55, .36, .14), .75, 0, 0), Carne=((.17, .045, .012), .35, 0, 0))[nombre[5:]]
+                            Letra_Silla=((.8, .8, .76), .4, 0, 0), Papel=((.75, .73, .68), .8, 0, 0), Plato=((.62, .5, .35), .3, 0, .4), Tortilla=((.55, .36, .14), .75, 0, 0), Carne=((.17, .045, .012), .35, 0, 0))[nombre[5:]]
         liso(c, r, me, co)
     SLOT[nombre] = m; return m
 
@@ -109,15 +109,46 @@ def fbx(ruta, x, y, giro=0, color=(1, 1, 1), z=0, escala=1.0, especie=""):
     o = bpy.data.objects.new("f", LIB[ruta]); COL.objects.link(o); o.location = (x, y, z); o.rotation_euler[2] = math.radians(giro); o.color = (*color, 1); o.scale = (escala,) * 3; return o
 
 
+def persona(nombre, clip, cuadro, x, y, giro):
+    """personaje del juego en una pose de su animacion, horneado a malla fija; mira hacia -Y con giro 0"""
+    antes = set(bpy.data.objects); acc = set(bpy.data.actions)
+    bpy.ops.import_scene.fbx(filepath=f"{CH}/SK_{nombre}.fbx"); cuerpo = [o for o in bpy.data.objects if o not in antes]
+    bpy.ops.import_scene.fbx(filepath=f"{CH}/A_{nombre}_{clip}.fbx"); extra = [o for o in bpy.data.objects if o not in antes and o not in cuerpo]
+    arm = [o for o in cuerpo if o.type == 'ARMATURE'][0]; nueva = [a for a in bpy.data.actions if a not in acc][-1]
+    arm.animation_data_create(); arm.animation_data.action = nueva
+    if nueva.slots:
+        arm.animation_data.action_slot = nueva.slots[0]
+    sc.frame_set(cuadro); bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get(); hechas = []
+    for o in [o for o in cuerpo if o.type == 'MESH']:
+        me = bpy.data.meshes.new_from_object(o.evaluated_get(dg)); me.transform(o.matrix_world); hechas.append(me)
+    for o in cuerpo + extra:
+        bpy.data.objects.remove(o)
+    zs = [v.co.z for me in hechas for v in me.vertices]; xs = [v.co.x for me in hechas for v in me.vertices]; ys = [v.co.y for me in hechas for v in me.vertices]
+    k = dict(Man1=1.72, Man2=1.76, Man3=1.70, Woman1=1.64, Woman2=1.66, Karen=1.67, Gotica=1.64, Marimbero=1.68, Chacal=1.70)[nombre] / (max(zs) - min(zs))
+    T = Matrix.Scale(k, 4) @ Matrix.Translation((-(min(xs) + max(xs)) / 2, -(min(ys) + max(ys)) / 2, -min(zs)))
+    m = bpy.data.materials.new("p_" + nombre); m.use_nodes = True; nt = m.node_tree; b = nt.nodes["Principled BSDF"]
+    t = nt.nodes.new("ShaderNodeTexImage"); t.image = bpy.data.images.load(f"{CH}/T_{nombre}_BaseColor.png"); nt.links.new(t.outputs[0], b.inputs['Base Color']); b.inputs['Roughness'].default_value = .7
+    for me in hechas:
+        me.transform(T); me.materials.clear(); me.materials.append(m); o = bpy.data.objects.new(nombre, me); COL.objects.link(o); o.location = (x, y, 0); o.rotation_euler[2] = math.radians(giro)
+
+
 def amueblar():
     M4 = f"{PC2}/lote_04/puestos_carretera/mallas"; A = f"{PC2}/lote_02/arboles/mallas"; MU_ = f"{D}/mallas"
     ROJO_, BLANCO_, AZUL_ = (.42, .012, .008), (.68, .68, .64), (.012, .07, .3)
-    # mesas con sillas sueltas: (x, y, color, [(angulo, distancia, desajuste)])
-    for x, y, c, sillas in ((-2.7, -2.5, ROJO_, ((195, .68, 6), (15, .66, -10), (95, .7, 4))), (3.7, -2.8, BLANCO_, ((175, .7, -14), (-5, .64, 8), (80, .68, 0), (262, .86, 35))), (-.5, -3.9, AZUL_, ((180, .66, 5), (10, .7, -18)))):
-        fbx(f"{MU_}/SM_Mesa_Monobloc.fbx", x, y, rng.uniform(-12, 12), c); fbx(f"{MU_}/SM_Servicio_Mesa.fbx", x, y, rng.uniform(-40, 40), z=.738)
-        for a, d, g in sillas:
-            fbx(f"{MU_}/SM_Silla_Monobloc.fbx", x + d * math.cos(math.radians(a)), y + d * math.sin(math.radians(a)), a - 90 + g, c)
-    for n, x, y, g, z in (("Cajon_Naranjas", 5.6, -.5, 12, 0), ("Cajon_Limones", 5.55, -.48, -6, .3), ("Cajon_Jitomates", 6.15, -.85, 30, 0), ("Cajon_Madera", -5.95, -.15, -20, 0), ("Cartel_Pie", 1.2, -1.9, -25, 0), ("Cartel_Pie", -6.1, -1.7, 30, 0)):
+    # mesas: sillas colocadas segun la vista (izquierda, derecha, fondo) para que ninguna tape a otra
+    for x, y, c, lados in ((-2.7, -2.5, ROJO_, "IDF"), (3.7, -2.8, BLANCO_, "IDF"), (-.5, -3.9, AZUL_, "ID"), (-5.1, -2.9, ROJO_, "IF"), (6.9, -3.0, ROJO_, "DF")):
+        fbx(f"{MU_}/SM_Mesa_Monobloc.fbx", x, y, rng.uniform(-8, 8), c); fbx(f"{MU_}/SM_Servicio_Mesa.fbx", x, y, rng.uniform(-40, 40), z=.738)
+        vista = math.degrees(math.atan2(y + 8.6, x + 6.9))               # de la camara hacia la mesa
+        modelo = "SM_Silla_Chispa" if c == ROJO_ else "SM_Silla_Monobloc"
+        for l in lados:
+            a = vista + dict(I=92, D=-92, F=0)[l]; d = .86 if l == "F" else .74
+            fbx(f"{MU_}/{modelo}.fbx", x + d * math.cos(math.radians(a)), y + d * math.sin(math.radians(a)), a - 90 + dict(I=-28, D=28, F=0)[l] + rng.uniform(-7, 7), c)
+    pon("PuestoTianguis", -10.6, 3.4, 30)
+    for nombre, clip, cuadro, x, y, giro in (("Man1", "Idle", 10, -.35, -.62, 180), ("Man3", "Call", 25, -4.3, -.05, 172), ("Woman1", "Idle", 18, 4.15, -.2, 185),
+                                              ("Woman2", "Phone", 30, -1.25, -1.2, 215), ("Karen", "Walk", 9, 1.55, -2.35, 70), ("Man2", "Walk", 16, 6.0, -1.35, -100),
+                                              ("Gotica", "Phone", 20, 5.0, -3.7, 150), ("Marimbero", "Idle", 12, 8.1, -1.5, -55), ("Chacal", "Idle", 30, -7.5, -.7, 40)):
+        persona(nombre, clip, cuadro, x, y, giro)
+    for n, x, y, g, z in (("Cajon_Naranjas", 5.6, -.5, 12, 0), ("Cajon_Limones", 5.55, -.48, -6, .3), ("Cajon_Jitomates", 6.15, -.85, 30, 0), ("Cajon_Madera", -5.95, -.15, -20, 0), ("Cartel_Pie", 1.2, -1.9, -25, 0), ("Cartel_Pie", -6.7, -1.0, 30, 0)):
         fbx(f"{M4}/SM_{n}.fbx", x, y, g, z=z)
     fbx(f"{M4}/SM_Sombrilla_Azul.fbx", 3.7, -2.8, 0)
     for x in (-5.6, -2.4, .8, 4.0, 7.2):

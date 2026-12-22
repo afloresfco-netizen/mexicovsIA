@@ -109,6 +109,27 @@ def servicio():
     m.fin()
 
 
-for f in (silla, mesa, servicio):
+def silla_chispa():                                                     # como la de Meshy (respaldo en arco), pero suelta; frente -Y
+    m = Malla("SM_Silla_Chispa"); P = "Plastico_Mueble"
+    m.puente([cuad(0, -.015, .418, .2, .195), cuad(0, -.015, .428, .222, .215), cuad(0, -.015, .452, .222, .215), cuad(0, -.015, .456, .205, .198), cuad(0, -.015, .443, .16, .155)], P)
+    for sx in (-1, 1):
+        m.tira([(sx * .235, -.255, 0), (sx * .205, -.215, .24), (sx * .188, -.185, .43)], .058, .04, P, (0, 1, 0))
+        m.tira([(sx * .23, .265, 0), (sx * .2, .21, .26), (sx * .19, .18, .45)], .058, .04, P, (0, 1, 0))
+    arco = [(-.19, .185, .45), (-.198, .215, .62), (-.19, .248, .77), (-.14, .268, .865), (0, .28, .905), (.14, .268, .865), (.19, .248, .77), (.198, .215, .62), (.19, .185, .45)]
+    m.tira(arco, .055, .03, P, (0, 1, 0))
+    yb = lambda z: .185 + (z - .45) * .21                                # el respaldo se inclina hacia atras
+    for x in (-.085, 0, .085):
+        m.tira([(x * .9, yb(.46), .46), (x, yb(.6) + .006, .6), (x * 1.05, yb(.74), .74)], .05, .012, P, (0, 1, 0))
+    m.puente([[Vector((x, yb(z) + d, z)) for x, z in ((-.168, .73), (.168, .73), (.168, .8), (.12, .852), (0, .882), (-.12, .852), (-.168, .8))] for d in (-.008, .008)], P)
+    for txt, tam, z in (("REFRESCOS", .03, .822), ("LA CHISPA", .052, .766)):       # marca ficticia, fuente libre de Blender
+        cu = bpy.data.curves.new("t", 'FONT'); cu.body = txt; cu.size = tam; cu.align_x = cu.align_y = 'CENTER'; cu.resolution_u = 3
+        o = bpy.data.objects.new("t", cu); bpy.context.scene.collection.objects.link(o); tmp = bpy.data.meshes.new_from_object(o.evaluated_get(bpy.context.evaluated_depsgraph_get()))
+        bpy.data.objects.remove(o)
+        vs = [m.bm.verts.new((v.co.x, yb(z + v.co.y) - .0095, z + v.co.y)) for v in tmp.vertices]
+        m.mat([m.bm.faces.new([vs[i] for i in pg.vertices]) for pg in tmp.polygons], "Letra_Silla", False)
+    m.fin()
+
+
+for f in (silla, silla_chispa, mesa, servicio):
     f()
 json.dump(INFO, open(f"{OUT}/_medidas_muebles.json", "w"), indent=1); print("MUEBLES LISTOS")

@@ -5,3 +5,6 @@ Nuevos: mallas/SM_CazoCarnitas.glb (Meshy v6 desde texto, via Higgsfield, 25 cre
 SM_Silla_Monobloc (6k), SM_Mesa_Monobloc (1k), SM_Servicio_Mesa (9k; va a 0.738 m de altura sobre la mesa).
 Las sillas sueltas sustituyen a SillasMesaPlastico (sillas apiladas y fundidas con la mesa).
 M_MA_Plastico_Mueble: un color por instancia. Posiciones: ver scripts/escena_tacos.py.
+
+Actualizacion (21 dic): SM_Silla_Chispa (3k; arco, marca ficticia "La Chispa"), 5 mesas con sillas sueltas y
+9 NPC de Import/Characters horneados en una pose (solo para la captura; en UE usar los NPC animados).

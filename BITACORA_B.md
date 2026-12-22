@@ -182,3 +182,4 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 ## 21 dic 2026 - B1: parada de tacos (`PC2/escena_tacos`)
 - Escena con los props de Meshy que ya existian + cazo de carnitas nuevo + sillas y mesas sueltas. Ver LEEME.txt.
 - **PEDIDO A:** `SM_SillasMesaPlastico` trae las sillas apiladas y pegadas a la mesa; usar las sueltas.
+- B1 (21 dic): escena de tacos con SM_Silla_Chispa, mas mesas y NPC. Ninguna silla apilada.
