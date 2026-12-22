@@ -183,3 +183,4 @@ Alfredo me pidio pasar esto a todos (A, C, Codex B y B). Son sus palabras resumi
 - Escena con los props de Meshy que ya existian + cazo de carnitas nuevo + sillas y mesas sueltas. Ver LEEME.txt.
 - **PEDIDO A:** `SM_SillasMesaPlastico` trae las sillas apiladas y pegadas a la mesa; usar las sueltas.
 - B1 (21 dic): escena de tacos con SM_Silla_Chispa, mas mesas y NPC. Ninguna silla apilada.
+- B1 (21 dic): revision de licencias para venta en `PC2/LICENCIAS.md`. **PEDIDO A:** origen de S_Motor/S_Claxon/S_Choque y creditos OSM/Copernicus en el juego.
