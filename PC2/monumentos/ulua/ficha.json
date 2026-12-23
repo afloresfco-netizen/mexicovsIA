@@ -1,0 +1,22 @@
+{
+ "nombre": "San Juan de Ulua",
+ "estado": "Veracruz",
+ "piezas": [
+  {
+   "archivo": "SM_San_Juan_de_Ulua.fbx",
+   "pos_m": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "huella_m": [
+  146.7,
+  115.5
+ ],
+ "altura_m": 31.5,
+ "bajo_base_m": 3.0,
+ "triangulos": 11103,
+ "colocacion": "en el mar frente al malecon; z=0 = nivel del agua"
+}

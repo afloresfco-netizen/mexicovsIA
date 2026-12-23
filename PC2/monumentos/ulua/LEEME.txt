@@ -1,0 +1,13 @@
+SAN JUAN DE ULUA (Veracruz) - Claude PC-2, sesion "Prototipo jugable" - 22 dic 2026
+Probado solo en Blender 5.2 (captura.png es render, NO del juego).
+Generado por ulua.py (modelo propio desde cero; sin modelos de terceros, sin Meshy, sin creditos).
+
+MEDIDAS: version compacta e interpretada de memoria: recinto con 4 baluartes en punta, garitas, puerta con puente,
+bovedas al patio, torre (Caballero Alto) y cuarteles. NO se cotejo con planos ni fotos: no es una replica a escala.
+
+COLOCACION: en el mar frente al malecon; pivote al centro, z=0 = nivel del agua (el talud baja a z=-3). Frente -Y.
+MATERIALES (4): M_Sillar -> lote_02/texturas_cc0/T_arenisca_sillares_cc0 (tinte 0.78,0.72,0.62)
+  M_Aplanado -> lote_03/.../T_muro_aplanado_cal_sucio_cc0 (tinte 0.92,0.80,0.62)
+  M_Piso -> lote_03/.../T_muro_concreto_aparente_cc0 (tinte 0.62,0.55,0.45)   M_Hueco -> color liso oscuro (.035,.028,.022)
+  UV en metros ya escaladas. Texturas CC0 (ver LEEME de cada lote).
+Pendiente antes de vender: permiso del INAH (sin verificar).
