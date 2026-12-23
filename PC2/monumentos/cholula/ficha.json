@@ -1,0 +1,20 @@
+{
+ "nombre": "Cholula: piramide y santuario de los Remedios",
+ "estado": "Puebla",
+ "piezas": [
+  {
+   "archivo": "SM_Cholula.fbx",
+   "pos": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "huella_m": [
+  225,
+  230
+ ],
+ "altura_m": 86.0,
+ "triangulos": 131454
+}

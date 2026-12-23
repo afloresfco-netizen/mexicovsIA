@@ -1,0 +1,566 @@
+{
+ "SM_Tractocamion": {
+  "min": [
+   -3.5,
+   -1.5,
+   0.0
+  ],
+  "max": [
+   4.205,
+   1.5,
+   3.505
+  ],
+  "tris": 7840,
+  "ranuras": [
+   "M_MA_Pintura",
+   "M_MA_Paleta",
+   "M_MA_Vidrio",
+   "M_MA_Luz_Calida",
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Luz_Faro",
+   "M_MA_Luz_Roja"
+  ],
+  "sockets": {
+   "faro_d": [
+    4.05,
+    -0.98,
+    1.0
+   ],
+   "calavera_d": [
+    -3.55,
+    -0.82,
+    0.82
+   ],
+   "faro_i": [
+    4.05,
+    0.98,
+    1.0
+   ],
+   "calavera_i": [
+    -3.55,
+    0.82,
+    0.82
+   ],
+   "quinta_rueda": [
+    -1.95,
+    0,
+    0
+   ]
+  }
+ },
+ "SM_Remolque_Caja_Seca": {
+  "min": [
+   -13.77,
+   -1.325,
+   0.0
+  ],
+  "max": [
+   0.9,
+   1.325,
+   3.94
+  ],
+  "tris": 5074,
+  "ranuras": [
+   "M_MA_Paleta",
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Luz_Roja",
+   "M_MA_Luz_Calida"
+  ],
+  "sockets": {
+   "calavera_d": [
+    -13.819999999999999,
+    -1.02,
+    0.9600000000000001
+   ],
+   "calavera_i": [
+    -13.819999999999999,
+    1.02,
+    0.9600000000000001
+   ]
+  }
+ },
+ "SM_Remolque_Plataforma_Carga": {
+  "min": [
+   -12.725,
+   -1.345,
+   0.0
+  ],
+  "max": [
+   0.9,
+   1.345,
+   2.52
+  ],
+  "tris": 6108,
+  "ranuras": [
+   "M_MA_Madera",
+   "M_MA_Paleta",
+   "M_MA_Luz_Roja",
+   "M_MA_Luz_Calida",
+   "M_MA_Rotulo_Paradero"
+  ],
+  "sockets": {
+   "calavera_d": [
+    -12.819999999999999,
+    -1.02,
+    0.9600000000000001
+   ],
+   "calavera_i": [
+    -12.819999999999999,
+    1.02,
+    0.9600000000000001
+   ]
+  }
+ },
+ "SM_Remolque_Pipa": {
+  "min": [
+   -11.84,
+   -1.312,
+   0.0
+  ],
+  "max": [
+   0.88,
+   1.312,
+   3.66
+  ],
+  "tris": 7226,
+  "ranuras": [
+   "M_MA_Paleta",
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Luz_Roja",
+   "M_MA_Luz_Calida"
+  ],
+  "sockets": {
+   "calavera_d": [
+    -11.819999999999999,
+    -1.02,
+    0.9600000000000001
+   ],
+   "calavera_i": [
+    -11.819999999999999,
+    1.02,
+    0.9600000000000001
+   ]
+  }
+ },
+ "SM_Gas_Techo": {
+  "min": [
+   -8.6,
+   -5.1,
+   0.0
+  ],
+  "max": [
+   8.6,
+   5.1,
+   5.9
+  ],
+  "tris": 1348,
+  "ranuras": [
+   "M_MA_Paleta",
+   "M_MA_Lamina",
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Luz_Fria"
+  ],
+  "sockets": {
+   "lampara_-6.8_-3.1": [
+    -6.8,
+    -3.1,
+    4.8
+   ],
+   "lampara_-6.8_0": [
+    -6.8,
+    0,
+    4.8
+   ],
+   "lampara_-6.8_3.1": [
+    -6.8,
+    3.1,
+    4.8
+   ],
+   "lampara_-3.2_-3.1": [
+    -3.2,
+    -3.1,
+    4.8
+   ],
+   "lampara_-3.2_0": [
+    -3.2,
+    0,
+    4.8
+   ],
+   "lampara_-3.2_3.1": [
+    -3.2,
+    3.1,
+    4.8
+   ],
+   "lampara_0_-3.1": [
+    0,
+    -3.1,
+    4.8
+   ],
+   "lampara_0_0": [
+    0,
+    0,
+    4.8
+   ],
+   "lampara_0_3.1": [
+    0,
+    3.1,
+    4.8
+   ],
+   "lampara_3.2_-3.1": [
+    3.2,
+    -3.1,
+    4.8
+   ],
+   "lampara_3.2_0": [
+    3.2,
+    0,
+    4.8
+   ],
+   "lampara_3.2_3.1": [
+    3.2,
+    3.1,
+    4.8
+   ],
+   "lampara_6.8_-3.1": [
+    6.8,
+    -3.1,
+    4.8
+   ],
+   "lampara_6.8_0": [
+    6.8,
+    0,
+    4.8
+   ],
+   "lampara_6.8_3.1": [
+    6.8,
+    3.1,
+    4.8
+   ]
+  }
+ },
+ "SM_Gas_Isla_Bomba": {
+  "min": [
+   -0.62,
+   -3.32,
+   0.0
+  ],
+  "max": [
+   0.62,
+   3.32,
+   2.16
+  ],
+  "tris": 4712,
+  "ranuras": [
+   "M_MA_Concreto",
+   "M_MA_Paleta",
+   "M_MA_Rotulo_Paradero"
+  ],
+  "sockets": {}
+ },
+ "SM_Gas_Totem": {
+  "min": [
+   -0.45,
+   -1.3,
+   0.0
+  ],
+  "max": [
+   0.45,
+   1.3,
+   6.96
+  ],
+  "tris": 328,
+  "ranuras": [
+   "M_MA_Concreto",
+   "M_MA_Paleta",
+   "M_MA_Rotulo_Paradero"
+  ],
+  "sockets": {}
+ },
+ "SM_Gas_Tienda": {
+  "min": [
+   -6.4,
+   -3.8,
+   0.0
+  ],
+  "max": [
+   6.3,
+   3.8,
+   5.05
+  ],
+  "tris": 2844,
+  "ranuras": [
+   "M_MA_Concreto",
+   "M_MA_Paleta",
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Vidrio_Cabina",
+   "M_MA_Luz_Fria"
+  ],
+  "sockets": {
+   "luz_-3.6": [
+    -3.6,
+    -0.6,
+    3.2
+   ],
+   "luz_-0.6": [
+    -0.6,
+    -0.6,
+    3.2
+   ],
+   "luz_2.2": [
+    2.2,
+    -0.6,
+    3.2
+   ]
+  }
+ },
+ "SM_Gas_Aire_Agua": {
+  "min": [
+   -0.4,
+   -0.3,
+   0.0
+  ],
+  "max": [
+   0.4,
+   0.3,
+   1.55
+  ],
+  "tris": 1046,
+  "ranuras": [
+   "M_MA_Concreto",
+   "M_MA_Paleta",
+   "M_MA_Rotulo_Paradero"
+  ],
+  "sockets": {}
+ },
+ "SM_Llantera_Local": {
+  "min": [
+   -3.5,
+   -4.06,
+   0.0
+  ],
+  "max": [
+   3.5,
+   3.0,
+   3.575
+  ],
+  "tris": 5346,
+  "ranuras": [
+   "M_MA_Concreto",
+   "M_MA_Madera",
+   "M_MA_Lamina",
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Paleta",
+   "M_MA_Luz_Calida"
+  ],
+  "sockets": {
+   "foco_-1.6": [
+    -1.6,
+    -0.6,
+    2.5
+   ],
+   "foco_1.6": [
+    1.6,
+    -0.6,
+    2.5
+   ],
+   "foco_0": [
+    0,
+    -3.3,
+    2.5
+   ]
+  }
+ },
+ "SM_Llanta": {
+  "min": [
+   -0.33,
+   -0.33,
+   0.0
+  ],
+  "max": [
+   0.33,
+   0.33,
+   0.2
+  ],
+  "tris": 360,
+  "ranuras": [
+   "M_MA_Paleta"
+  ],
+  "sockets": {}
+ },
+ "SM_Llanta_Blanca": {
+  "min": [
+   -0.33,
+   -0.33,
+   0.0
+  ],
+  "max": [
+   0.33,
+   0.33,
+   0.2
+  ],
+  "tris": 360,
+  "ranuras": [
+   "M_MA_Paleta"
+  ],
+  "sockets": {}
+ },
+ "SM_Llantas_Pila": {
+  "min": [
+   -0.969,
+   -0.58,
+   -0.012
+  ],
+  "max": [
+   1.077,
+   1.02,
+   1.2
+  ],
+  "tris": 5472,
+  "ranuras": [
+   "M_MA_Paleta"
+  ],
+  "sockets": {}
+ },
+ "SM_Llantas_Torre_Letrero": {
+  "min": [
+   -0.48,
+   -1.3,
+   0.0
+  ],
+  "max": [
+   0.48,
+   1.3,
+   3.5
+  ],
+  "tris": 2960,
+  "ranuras": [
+   "M_MA_Paleta",
+   "M_MA_Rotulo_Paradero"
+  ],
+  "sockets": {}
+ },
+ "SM_Compresor": {
+  "min": [
+   -0.65,
+   -0.293,
+   0.0
+  ],
+  "max": [
+   0.65,
+   0.293,
+   1.2
+  ],
+  "tris": 2320,
+  "ranuras": [
+   "M_MA_Paleta"
+  ],
+  "sockets": {}
+ },
+ "SM_Gato_Patin": {
+  "min": [
+   -1.061,
+   -0.15,
+   0.0
+  ],
+  "max": [
+   0.325,
+   0.15,
+   0.861
+  ],
+  "tris": 316,
+  "ranuras": [
+   "M_MA_Paleta"
+  ],
+  "sockets": {}
+ },
+ "SM_Tina_Agua_Llantas": {
+  "min": [
+   -0.554,
+   -0.56,
+   0.0
+  ],
+  "max": [
+   0.554,
+   0.56,
+   0.79
+  ],
+  "tris": 456,
+  "ranuras": [
+   "M_MA_Paleta",
+   "M_MA_Vidrio"
+  ],
+  "sockets": {}
+ },
+ "SM_Tope_Pintado_5m": {
+  "min": [
+   -0.6,
+   -2.5,
+   0.0
+  ],
+  "max": [
+   0.6,
+   2.5,
+   0.12
+  ],
+  "tris": 38,
+  "ranuras": [
+   "M_MA_Rotulo_Paradero",
+   "M_MA_Concreto"
+  ],
+  "sockets": {}
+ },
+ "SM_Paso_Peatonal_Elevado_5m": {
+  "min": [
+   -2.6,
+   -2.5,
+   0.0
+  ],
+  "max": [
+   2.6,
+   2.5,
+   0.126
+  ],
+  "tris": 80,
+  "ranuras": [
+   "M_MA_Concreto",
+   "M_MA_Paleta"
+  ],
+  "sockets": {}
+ },
+ "SM_Senal_Tope": {
+  "min": [
+   -0.04,
+   -0.608,
+   0.0
+  ],
+  "max": [
+   0.03,
+   0.608,
+   3.108
+  ],
+  "tris": 56,
+  "ranuras": [
+   "M_MA_Paleta",
+   "M_MA_Rotulo_Paradero"
+  ],
+  "sockets": {}
+ },
+ "SM_Senal_Tope_100m": {
+  "min": [
+   -0.04,
+   -0.608,
+   0.0
+  ],
+  "max": [
+   0.03,
+   0.608,
+   3.108
+  ],
+  "tris": 56,
+  "ranuras": [
+   "M_MA_Paleta",
+   "M_MA_Rotulo_Paradero"
+  ],
+  "sockets": {}
+ }
+}

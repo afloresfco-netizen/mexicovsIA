@@ -1,0 +1,4 @@
+Cholula: cerro-piramide (procedural, cholula.py) con el santuario de los Remedios (Meshy 7.5, cuenta de Alfredo, licencia Privado, 35 creditos; referencia Gemini).
+El FBX y las texturas de la iglesia NO estan aqui (repo publico): pasarlos a la laptop por USB desde
+PC-2 MexicoMagico_copia/World/Prototipo4/fuentes/monumentos/cholula/  (igual angel/ y teotihuacan/*Meshy*).
+Huella 225 x 230 m, 86 m, 131k tris. Texturas del cerro: lote_02 CC0. Medidas exageradas para leerse a distancia. Permiso INAH sin verificar.

@@ -38,7 +38,7 @@ def tex_hojas(nombre, base, punta, n, seed):
         ancho = rng.uniform(4, 11); tono = rng.uniform(.72, 1.15)
         for i in range(int(largo)):
             t = i / largo; y = int(i * (1 - .18 * t * abs(curva) / (.42 * W))); x = x0 + curva * t * t
-            a = max(1.0, ancho * (1 - t) ** .6); xa, xb = max(0, int(x - a / 2)), min(W, int(x + a / 2) + 1)
+            a = max(1.0, ancho * (1 - t) ** .6); xa, xb = max(0, int(x - a / 2)), max(0, min(W, int(x + a / 2) + 1))
             col = (np.array(base) * (1 - t) + np.array(punta) * t) * tono
             img[y, xa:xb, :3] = np.clip(col, 0, 1); img[y, xa:xb, 3] = 1
     return guardar(nombre, img)

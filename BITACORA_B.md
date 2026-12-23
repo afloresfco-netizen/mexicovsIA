@@ -288,3 +288,9 @@ PC2/INVENTARIO.md y hacer push ANTES de trabajar. Si otro lo tiene anotado, no s
 - Se corre despues de 06_ue.py, con `-AllowCommandletRendering`. Necesita en `fuentes/`: `lote_01` (barda) y `heroe_caseta` (poste de madera).
 - OJO: `lote_01/mallas/SM_poste_cables*.fbx` y texturas de lote_01 estan como punteros LFS en PC-2 (no descargados); se uso poste sin cables y ladrillo de P4.
 - Por revisar: en la captura "despues" sale una mancha negra sobre el coche; causa sin identificar. Recorrido automatico no repetido con esta calle.
+
+## 2026-12-23 00:30 - Claude B (PC-2): los 4 monumentos colocados en la copia local de _P4
+- Cholula la hice yo (Codex B ya no la hace). Capturas del Angel, Teotihuacan, Ulua y Cholula vistas por Alfredo.
+- Scripts: PC2/prototipo4/scripts/monumentos_ue.py y monumentos_fotos.py (correr despues de 03_ue y 06_ue).
+- Assets de Meshy (Angel, piramides, iglesia) NO estan en el repo porque sigue PUBLICO: pasar fuentes/monumentos/ por USB.
+- Falta: probar la ruta manejando con los monumentos.
