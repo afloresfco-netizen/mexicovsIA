@@ -1,4 +1,6 @@
-# TABLERO ÚNICO — Demo v2, 24 dic 2026
+# TABLERO ÚNICO
+> **REGLA DE ALFREDO: UN SOLO MAPA, `L_MundoAbierto`.** Nadie crea ni guarda otros mapas del mundo (nada de `_P4`, `_Pruebas`, copias). Lo nuevo se entrega como SCRIPT o assets y se aplica al mapa único en una tanda. Los Level Instances (Polanco, Centro) son partes de ese mapa, no mapas aparte.
+ — Demo v2, 24 dic 2026
 **Este es el único lugar donde se ve el estado. Si algo no está aquí, no cuenta.** Lo actualiza Claude A (orquestador) al final de cada tanda; los demás solo escriben sus entregas en su bitácora y yo las paso aquí.
 Regla de oro: una pieza está terminada cuando se vio en Unreal con la luz final (ORDEN_Y_ESTILO). Estados: **EN JUEGO** (visto en captura) · **IMPORTADO** (en el proyecto, sin ver) · **ENTREGADO** (en GitHub, sin importar) · **PAUSADO**.
 
@@ -35,5 +37,5 @@ Los modulares reemplazan cubos SOLO junto a la ruta (Masaryk, acceso al Centro, 
 
 ## Un solo camino de integración (22 dic noche)
 1. **Tanda 1** en `L_MundoAbierto` (muros ya puestos, árboles B2, pasto) → capturas.
-2. **Tanda 2** = el prototipo de 4 estados de PC-2 se crea como COPIA de ese mapa (`L_MundoAbierto_P4`): hereda lo de la laptop y suma modulares, Veracruz y teclas 6-9. Scripts y C++ ya preparados en la laptop (sin compilar). Nada se tira: lo de PC-2 y lo de la laptop terminan en el mismo mapa.
-3. La Demo sale de `L_MundoAbierto_P4` si pasa la ruta completa del 23; si no, del mapa principal.
+2. **Tanda 2** = el prototipo de 4 estados de PC-2 se escribe DIRECTO en `L_MundoAbierto` (un solo mapa, con respaldo previo): hereda lo de la laptop y suma modulares, Veracruz y teclas 6-9. Scripts y C++ ya preparados en la laptop (sin compilar). Nada se tira: lo de PC-2 y lo de la laptop terminan en el mismo mapa.
+3. La Demo sale de `L_MundoAbierto`. Si algo falla, se restaura el respaldo `_backups/pre_p4`.

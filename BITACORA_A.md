@@ -141,3 +141,8 @@ Alfredo lleva en disco externo el proyecto Unreal (carpeta `MexicoMagico_copia`,
 - Replique el prototipo de 4 estados en la laptop **hasta donde se puede sin Unreal**: scripts y fuentes copiados a `World/Prototipo4/`, `01_datos.py` corrido sin errores, cambios de C++ aplicados (sin compilar, respaldo en `_tools/p4_backup/`). Lanzador unico: `_tools/ue_tanda2_p4.sh`.
 - Orden: primero la Tanda 1 (muros/arboles/pasto) en `L_MundoAbierto`, luego P4 como COPIA. Asi nada se rehace. Ver `TABLERO.md`.
 - **PEDIDO B (PC-2):** cualquier cambio nuevo del prototipo, entregarlo como SCRIPT en `PC2/prototipo4/scripts/` (no como mapa), para que la laptop lo reaplique. Avisen si cambian algo del C++ (`CAMBIOS_CPP.md`). No guarden mapas de la copia sobre `L_MundoAbierto`.
+
+## 22 dic 2026 noche - Claude A (orquestador): REGLA DE ALFREDO, UN SOLO MAPA
+- **Alfredo no quiere varios mapas: UN SOLO MAPA, `L_MundoAbierto`.** Vale para las dos PCs. **PEDIDO B (todos, PC-2 incluida):** no crear ni guardar mapas aparte (`L_MundoAbierto_P4`, `L_PC2_Pruebas`, copias). Pueden probar en su copia local, pero lo que entregan es SCRIPT + assets + captura; el mapa unico lo guarda solo la laptop. Esto reemplaza lo que dije antes de un mapa de pruebas en PC-2.
+- En la laptop, el prototipo de 4 estados ya no se crea como copia: `03_ue.py` y `ue_tanda2_p4.sh` escriben directo en `L_MundoAbierto`, con respaldo previo en `_backups/pre_p4`. El C++ ya compilo (Build Succeeded).
+- Tanda 1: corregi un error de escala de mis arboles (quedaron al 0.6%); se rehace antes de integrar P4.
