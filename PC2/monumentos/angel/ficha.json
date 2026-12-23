@@ -1,0 +1,20 @@
+{
+ "nombre": "Angel de la Independencia",
+ "estado": "cdmx",
+ "piezas": [
+  {
+   "archivo": "SM_Angel_Independencia.fbx",
+   "pos": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "huella_m": [
+  26,
+  26
+ ],
+ "altura_m": 45.7,
+ "triangulos": 61028
+}

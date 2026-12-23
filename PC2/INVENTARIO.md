@@ -52,3 +52,4 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 | Capturas en Unreal de los 4 estados | `PC2/capturas_unreal/` |
 - prototipo4 (segunda tanda, 22 dic): scripts 05_datos.py y 06_ue.py integran caseta, lote_04/05/06, tacos y paisaje en L_MundoAbierto_P4; peatones en CAMBIOS_CPP.md
 - San Juan de Ulua (monumento Veracruz, 11k tris, FBX + ficha) | `PC2/monumentos/ulua/` | no
+| Angel de la Independencia (monumento, ~45 m) | `PC2/monumentos/angel/` | no, falta colocar |

@@ -1,0 +1,4 @@
+Angel de la Independencia. Modelo original procedural (angel.py), Claude PC-2.
+Medidas: aproximadas, de conocimiento general (unos 45 m de alto). Sin planos oficiales.
+Ranuras: M_MON_Cantera (textura lote_03 cantera_calida, CC0), M_MON_Marmol, M_MON_Oro, M_MON_Bronce.
+61k triangulos. Solo probado en Blender. Antes de vender: confirmar si el monumento requiere permiso (INBAL/INAH, sin verificar).
