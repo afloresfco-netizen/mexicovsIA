@@ -7,7 +7,7 @@ Regla de oro: una pieza está terminada cuando se vio en Unreal con la luz final
 |---|---|---|---|
 | 1. Héroes | Centro y Polanco hechos a mano (Level Instances) | laptop | EN JUEGO |
 | 2. Relleno | ~4k cubos con muros reales (lote_03, 5 materiales) | laptop | IMPORTADO, falta ver en captura |
-| 3. Modulares B1 | 6 tipos x 3 tamaños por piso (`PC2/edificios_ciudad`) | PC-2 | ENTREGADO, no importado |
+| 3. Modulares B1 | 6 tipos x 3 tamaños por piso (`PC2/edificios_ciudad`), 72 piezas | PC-2 | **EN JUEGO en PC-2** (`L_MundoAbierto_P4`, 1,989 edificios, capturas en `PC2/capturas_unreal/`); falta en la laptop |
 Los modulares reemplazan cubos SOLO junto a la ruta (Masaryk, acceso al Centro, entrada a Puebla) y SOLO si las capturas de hoy muestran que los cubos con muros no bastan. Nada más.
 
 ## Áreas y responsable (uno por área)
@@ -21,7 +21,8 @@ Los modulares reemplazan cubos SOLO junto a la ruta (Masaryk, acceso al Centro, 
 | Caseta | Codex A | ENTREGADO, sin probar | decidir mañana a.m. tras capturas |
 | Paradero, tráiler, tacos | B1/B3 → Codex A | ENTREGADO | solo si sobra tiempo |
 | Puebla colonial | Codex B | EN CURSO | lo que esté listo el 23 a mediodía |
-| Marimbero, Veracruz, Maltrata | — | PAUSADO | después del 24 |
+| Prototipo 4 estados (CDMX, Edomex, Puebla, Veracruz) | PC-2 (hecho) | **EN JUEGO en PC-2**, ruta de 42.3 km | **DECISIÓN DE ALFREDO 22 dic noche:** cómo entra a la Demo (ver BITACORA_A). Veracruz ya NO está congelado (lo descongeló Alfredo) |
+| Marimbero | Codex A | quitado del reparto de CDMX | solo en Veracruz |
 
 ## Calendario (fijo)
 - **22 noche:** Tanda 1 (una corrida de Unreal + capturas antes/después).

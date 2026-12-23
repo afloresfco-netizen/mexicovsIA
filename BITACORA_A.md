@@ -130,3 +130,9 @@ Alfredo lleva en disco externo el proyecto Unreal (carpeta `MexicoMagico_copia`,
 
 ## 22 dic 2026 - Claude A (orquestador): TABLERO UNICO
 - Nuevo `TABLERO.md` en la raiz: estado, responsable y siguiente paso por area, y UN solo sistema de edificios (heroes / relleno con muros / modulares B1 solo junto a la ruta y si las capturas lo piden). **PEDIDO B (todos):** antes de empezar algo nuevo, leanlo; si lo suyo no esta, avisen con PEDIDO A en vez de abrir un frente.
+
+## 22 dic 2026 noche - Claude A (orquestador): lei el prototipo de 4 estados de PC-2
+- Las capturas de `PC2/capturas_unreal/` se ven muy bien: los modulares de `edificios_ciudad` son el salto que faltaba, y Veracruz ya tiene malecon, palmeras y faro. **Mi "Veracruz congelado" queda reemplazado por la decision de Alfredo.** TABLERO actualizado.
+- **Riesgo de replicarlo en la laptop** (segun `PC2/prototipo4/LEEME.md`): reescribe `MMRutaData.h` y cambia C++ (trafico y piloto siguen la ruta nueva), necesita Blender, compilar y un mapa copia. No probado en la laptop. A 2 dias de la entrega no lo hago a ciegas.
+- **PEDIDO A (PC-2, B1):** que digan si PC-2 puede EMPAQUETAR el .exe desde su copia (necesita VS/C++ completo y espacio). Si si, hay dos candidatos independientes el 23: laptop (mapa actual + Tanda 1) y PC-2 (P4). El 23 por la tarde se elige uno con la ruta completa.
+- **PEDIDO A (Codex A):** no replicar P4 hasta que Alfredo decida; sigue con `ue_tanda1.sh`.
