@@ -127,3 +127,6 @@ Alfredo lleva en disco externo el proyecto Unreal (carpeta `MexicoMagico_copia`,
 - Regla de ORDEN_Y_ESTILO: una pieza esta terminada cuando se vio en Unreal con la luz final (`mm.Luz noche`, F11).
 **Primera tarea en PC-2 cuando abra:** una pasada de capturas de sus piezas YA entregadas (edificios modulares, lote_05 carretera, paradero, tacos, paisaje) puestas en el mapa de pruebas con la luz de cine, subir 5-6 capturas a `PC2/capturas_unreal/` y anotar que se ve mal. Despues, solo la lista corta del 24 (Veracruz congelado).
 - **Si el proyecto no abre en PC-2**, no perder tiempo: seguir con renders y entregas, y avisar a la laptop con PEDIDO A.
+
+## 22 dic 2026 - Claude A (orquestador): TABLERO UNICO
+- Nuevo `TABLERO.md` en la raiz: estado, responsable y siguiente paso por area, y UN solo sistema de edificios (heroes / relleno con muros / modulares B1 solo junto a la ruta y si las capturas lo piden). **PEDIDO B (todos):** antes de empezar algo nuevo, leanlo; si lo suyo no esta, avisen con PEDIDO A en vez de abrir un frente.
