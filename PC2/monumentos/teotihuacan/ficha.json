@@ -1,0 +1,72 @@
+{
+ "nombre": "Piramides del Sol y la Luna, Teotihuacan",
+ "estado": "Estado de Mexico",
+ "piezas": [
+  [
+   "SM_Piramide_Luna.fbx",
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "SM_Plataforma_Adosada_Luna.fbx",
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "SM_Plaza_Luna.fbx",
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "SM_Piramide_Sol.fbx",
+   [
+    230,
+    -820,
+    0
+   ]
+  ]
+ ],
+ "huella_m": [
+  225,
+  237.5
+ ],
+ "altura_m": 65.3,
+ "triangulos": 2428,
+ "notas": "Posicion relativa del Sol respecto a la Luna APROXIMADA (el Sol queda ~0.8 km al sur y ~230 m al este sobre la Calzada de los Muertos); ambos giran ~15.5 grados al este del norte en la realidad. La Plataforma Adosada y la Plaza ya estan colocadas respecto a la Luna (origen = centro de la base de la piramide). Frente (escalinata) hacia -Y.",
+ "medidas": {
+  "SM_Piramide_Sol": {
+   "ancho": 225.0,
+   "fondo": 237.5,
+   "alto": 65.3,
+   "tris": 1218
+  },
+  "SM_Piramide_Luna": {
+   "ancho": 140.0,
+   "fondo": 157.5,
+   "alto": 44.2,
+   "tris": 1002
+  },
+  "SM_Plataforma_Adosada_Luna": {
+   "ancho": 60.0,
+   "fondo": 44.5,
+   "alto": 7.5,
+   "tris": 188
+  },
+  "SM_Plaza_Luna": {
+   "ancho": 160.0,
+   "fondo": 178.0,
+   "alto": 2.2,
+   "tris": 20
+  }
+ },
+ "version": "v1 procedural (Blender); v2 con detalle de Meshy pendiente de visto bueno de creditos"
+}
