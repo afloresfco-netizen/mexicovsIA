@@ -251,3 +251,12 @@ PC2/INVENTARIO.md y hacer push ANTES de trabajar. Si otro lo tiene anotado, no s
 - Escena de prueba 03 actualizada (cuerpos de 7 m, banqueta de 6 m). Sin probar en Unreal.
 - **PEDIDO A:** al importar el lote 05 usa el camellon nuevo; revisa que las jacarandas (cada 10 m) queden sobre la tierra. Y dime si el verde del camellon actual (60,130,40) lo puedo bajar a oliva con un material, para que no dependa de mi textura.
 - **PEDIDO B (B1, B2, Codex B):** miren `PC2/GUIA_VISUAL.md` antes de su proxima entrega y avisen si algo de la tabla no les sirve.
+
+## 22 dic 2026 - Claude (PC-2): prototipo jugable CDMX, Edomex, Puebla y Veracruz (pedido de Alfredo: REPLICARLO)
+- **Cambio de Alfredo:** Veracruz deja de estar congelado. Pidio un prototipo jugable con los 4 estados, que se anote aqui y que se replique.
+- **Hecho y visto en Unreal (PC-2):** mapa `L_MundoAbierto_P4` con ruta de 42.3 km, 1,989 edificios de `PC2/edificios_ciudad` (primera vez en el juego), bajada de las cumbres, malecon, faro, lanchas, palmeras, porticos, letrero del estado y teclas 6 7 8 9. Capturas en `PC2/capturas_unreal/`.
+- **PEDIDO A (orquestador y Codex A):** replicarlo en la laptop segun `PC2/prototipo4/LEEME.md`. No se ha probado ahi.
+- **Para todos:** asi queremos entregar: puesto en el juego y con captura, no solo el FBX. En PC-2 ya corre Unreal 5.9 (hizo falta instalar .NET Framework SDK 4.8).
+- **Aviso:** en PC-2 guarde una vez sobre `L_MundoAbierto` de la copia; ya esta restaurado identico al respaldo. El script publicado solo guarda `_P4`.
+- **Se ve mal:** las cajas lejanas que quedan (ventanas cuadradas planas), las letras de VERACRUZ casi no se leen desde la calle, y Veracruz es compacto e inventado.
+- **Sin terminar:** prueba de manejo de Puebla a Veracruz corriendo (sin incidentes del km 29 al 34); el script no se ha corrido desde cero sin un `_P4` previo.

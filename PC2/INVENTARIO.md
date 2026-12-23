@@ -43,3 +43,9 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 | Trailer: tractocamion + caja seca, plataforma, pipa (`PC2/lote_06/trailer`), publicado | B1 |
 | Gasolinera, llantera, topes, 17 FBX (`PC2/lote_06/paradero`), publicado | B1 |
 | Cazo de carnitas (Meshy), silla y mesa de plastico sueltas, servicio de mesa; escena de parada de tacos (`PC2/escena_tacos`), publicado | B1 |
+
+## Prototipo de 4 estados
+| Que | Donde |
+|---|---|
+| Ruta a Veracruz, malecon, faro, lanchas, palmera, porticos de estado, teclas de viaje; como replicarlo | `PC2/prototipo4/` |
+| Capturas en Unreal de los 4 estados | `PC2/capturas_unreal/` |
