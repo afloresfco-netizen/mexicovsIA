@@ -47,14 +47,19 @@ class Mesh:
             return
         f.material_index = MATS.index(mat)
         f.smooth = False
-        nn = f.normal
-        ax = max(range(3), key=lambda i: abs(nn[i]))
+        f.normal_update()
+        nn = f.normal.copy()
+        # proyeccion por cara segun su normal: planos horizontales en XY; muros y taludes con u horizontal
+        # y v a lo largo de la pendiente real (longitud de superficie), 6 m por repeticion
+        if abs(nn.z) > 0.95:
+            tu, tv = Vector((1, 0, 0)), Vector((0, 1, 0))
+        else:
+            tu = Vector((-nn.y, nn.x, 0)).normalized()
+            tv = nn.cross(tu).normalized()
+            if tv.z < 0: tv = -tv
         for lp in f.loops:
             c = lp.vert.co
-            if ax == 2: uv = (c.x, c.y)
-            elif ax == 0: uv = (c.y, c.z)
-            else: uv = (c.x, c.z)
-            lp[self.uv].uv = (uv[0] / TILE, uv[1] / TILE)
+            lp[self.uv].uv = (c.dot(tu) / TILE, c.dot(tv) / TILE)
 
     def build(self):
         me = bpy.data.meshes.new(self.name)

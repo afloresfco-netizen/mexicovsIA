@@ -16,8 +16,10 @@ MATERIALES (4, solo nombres): M_TEO_Piedra, M_TEO_Estuco, M_TEO_Escalon, M_TEO_P
 
 FUENTE DE LAS MEDIDAS: valores publicos aproximados de arqueologia (Sol ~225 m x ~64 m; Luna ~140 x 150 m x ~43 m). NO medidos en sitio ni sacados de planos del INAH.
   Las proporciones son una interpretacion: el Sol real tiene la escalinata reconstruida y mas cuerpos erosionados; aqui es una version limpia y legible desde 200 m.
-LIMITES: sin templo en la cima, sin LOD ni colision, texturas procedurales (se ven en franjas a menos de 30 m). Solo probado en Blender.
+LIMITES: sin templo en la cima, sin LOD ni colision, texturas procedurales (sin detalle fotografico a menos de 30 m). Solo probado en Blender.
 LICENCIA: mallas y texturas ORIGINALES de B3, generadas por script (scripts/teo_modelo.py, scripts/teo_texturas.py), sin descargas. Uso comercial dentro del juego.
   Pendiente antes de vender: permiso del INAH por tratarse de un sitio arqueologico (sin verificar).
 Estilo: PC2/GUIA_VISUAL.md (saturacion maxima 0.60, sin blanco/negro puro).
 captura.png: arriba la Luna desde el sur por la plaza (con 6 figuras de 1.75 m para escala); abajo el Sol. Sol bajo, Cycles 64 spp.
+
+v1.1 (22 dic noche): UV corregidas. Cada cara se proyecta segun su normal: planos horizontales en XY; muros, taludes y escalinata con u horizontal y v a lo largo de la pendiente real; 6 m por repeticion. Bloques de piedra casi cuadrados y juntas mas suaves (antes salian franjas horizontales). Texturas y FBX regenerados.

@@ -49,7 +49,7 @@ def blocks(rows, seed, wmin, wmax):
 
 
 def piedra():
-    ids, mort, n = blocks(9, 5, 0.45, 1.1)
+    ids, mort, n = blocks(13, 5, 0.22, 0.5)               # bloques casi cuadrados (0.45 m de alto, 0.33-0.75 m de ancho a 6 m de tile)
     tone = rng.uniform(-1, 1, n)[ids]
     base = np.array([112, 98, 84], float)               # piedra volcanica gris-parda
     warm = np.array([14, 8, 2], float)
@@ -57,7 +57,7 @@ def piedra():
     big = noise(40, 1); mid = noise(10, 2); fine = noise(2.2, 3)
     for c in range(3):
         img[..., c] = base[c] + tone * 11 + big * 7 + mid * 5 + fine * 4 + (tone * warm[c])
-    img *= (1 - 0.40 * mort[..., None] * (0.7 + 0.3 * fine[..., None]))
+    img *= (1 - 0.28 * mort[..., None] * (0.7 + 0.3 * fine[..., None]))   # juntas mas suaves: sin franjas de lejos
     # mortero/juntas: tierra oscura
     h = 0.55 * (1 - mort) + 0.12 * mid + 0.06 * fine + 0.12 * tone
     return img, h
