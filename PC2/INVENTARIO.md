@@ -54,3 +54,4 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 - San Juan de Ulua (monumento Veracruz, 11k tris, FBX + ficha) | `PC2/monumentos/ulua/` | no
 | Angel de la Independencia (monumento, ~45 m) | `PC2/monumentos/angel/` | no, falta colocar |
 | Cholula: cerro-piramide y santuario (monumento) | PC2/monumentos/cholula/ (FBX privado solo en PC-2) | si, en copia local P4 |
+- Agua de Veracruz (23 dic): mar con olas, color por profundidad y espuma en orilla y rocas, texturas propias por codigo; `PC2/prototipo4/scripts/agua_datos.py`, `agua_ue.py`, `agua_fotos.py`. En copia local P4; correr despues de 03_ue.py
