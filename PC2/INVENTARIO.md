@@ -19,6 +19,7 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 ## En GitHub
 | Que | Donde |
 |---|---|
+| Guia visual unica: paleta, saturacion maxima, rugosidad, desgaste y luz de prueba (B3) | `PC2/GUIA_VISUAL.md` |
 | Referencias IA: 12 coches y 10 de Puebla | `LAPTOP/referencias/` |
 | Capturas del juego | `LAPTOP/capturas/` |
 | Senales verdes, postes, bardas, espectaculares, topes; texturas pasto, talavera, ladrillo, cantera, aplanado | `PC2/lote_01/` |
@@ -27,7 +28,7 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 | 9 muros y 6 decals de desgaste | `PC2/lote_03/fachadas_superficies/` |
 | Muestra de balcon, puerta y ventana (Codex B) | `PC2/lote_03/fachadas_piezas/` |
 | Puestos de comida, sillas, mesas, sombrillas, cajones; 20 letreros de puesto | `PC2/lote_04/` |
-| Acotamiento (3.1 m, talud), camellon (barrera 0.9 m, jardinera 2/4/6 m), guarnicion, delineadores; asfalto, grava, talud, pasto de camellon, lineas, decals (v2 con anchos reales, B3) | `PC2/lote_05/` |
+| Acotamiento (3.1 m, talud), camellon (barrera 0.9 m, jardinera 2/4 m y Masaryk 2.61 m), guarnicion, delineadores; asfalto, grava, talud, pasto de camellon, lineas, decals (v2 con anchos reales, B3) | `PC2/lote_05/` |
 | Caseta de cobro, pluma, comal, lona, foquitos, conos; layout | `PC2/heroe_caseta/` |
 | 6 edificios de ciudad modulares x 3 plantas (72 FBX), ventanas con interior, cortina metalica; usan los 40 letreros | `PC2/edificios_ciudad/` |
 | 40 letreros en JPG | `LAPTOP/referencias/letreros/` |
@@ -38,7 +39,6 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 |---|---|
 | Arboles de ciudad, ajuste (ficus y jacaranda entregados 21 dic; falta verlos en Unreal) | B2 |
 | Orilla de carretera y camellon | B3 |
-| Guia visual unica (paleta, rugosidad, desgaste, luz) `PC2/GUIA_VISUAL.md` y camellon de Masaryk a 2.6 m (reemplaza la jardinera de 6 m) | B3 |
 | Puebla colonial | Codex B |
 | Trailer: tractocamion + caja seca, plataforma, pipa (`PC2/lote_06/trailer`), publicado | B1 |
 | Gasolinera, llantera, topes, 17 FBX (`PC2/lote_06/paradero`), publicado | B1 |

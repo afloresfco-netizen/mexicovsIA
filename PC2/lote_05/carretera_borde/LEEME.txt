@@ -10,7 +10,8 @@ FBX QUE SE REEMPLAZAN (mismos nombres, reimportar encima) en mallas/
   SM_Camellon_Barrera_Concreto_4m          REEMPLAZA (altura 0.84 -> 0.90 m)
   SM_Camellon_Barrera_Antideslumbrante_4m  REEMPLAZA (0.90 m + pantalla hasta 1.63 m)
   SM_Camellon_Jardinera_4m, _Ancho_4m      REEMPLAZAN (pasto nuevo, tierra abombada)
-FBX NUEVO: SM_Camellon_Jardinera_6m_4m (6 m de ancho, como el camellon de Masaryk de dorada_1; si Masaryk mide otra cosa, dime el ancho)
+FBX NUEVO (v2.1, 22 dic): SM_Camellon_Jardinera_Masaryk_4m, 2.61 m de ancho = camellon real de Masaryk (World/Polanco/layout.json: ejes a 9.61 m, cuerpos de 7 m).
+FBX ELIMINADO: SM_Camellon_Jardinera_6m_4m (el 6 m era un supuesto mio y estaba mal; no importarlo).
 Sin cambios: SM_Camellon_Jardinera_Remate, SM_Guarnicion_4m, SM_Poste_Delineador_Blanco/_Ambar.
 
 COMO COLOCARLOS (modulos de 4.0 m a lo largo de +Y, paso 4.0; metros, +Z arriba; el eje del camino va en X en las escenas de prueba)
@@ -25,8 +26,8 @@ COMO COLOCARLOS (modulos de 4.0 m a lo largo de +Y, paso 4.0; metros, +Z arriba;
   - La linea blanca/amarilla de estos modulos duplica la de A (A ya pinta las suyas a +-8.2 y +-0.85): oculta esa ranura (M_MA_Linea_*) si ya la tienes.
     Las lineas van 6 mm sobre el pavimento del acotamiento; el pavimento queda 4 mm bajo z=0 en el borde del carril para no pelear con tu asfalto.
   URBANO / MASARYK
-  - SM_Camellon_Jardinera_{4m,Ancho_4m,6m_4m}: centrado en x=0, guarnicion de 0.18 x 0.20 m, tierra abombada con pasto hasta z=0.24-0.28.
-    El pie de los arboles va en z~0.2. Colocacion: origen (x, 0) rot -90. SM_Camellon_Jardinera_Remate: nariz redonda de 2 m de ancho (escalar XY para 6 m).
+  - SM_Camellon_Jardinera_{4m,Ancho_4m,Masaryk_4m}: centrado en x=0, guarnicion de 0.18 x 0.20 m, tierra abombada con pasto hasta z=0.24-0.28.
+    El pie de los arboles va en z~0.2. Colocacion: origen (x, 0) rot -90. SM_Camellon_Jardinera_Remate: nariz redonda de 2 m de ancho (escalar XY x1.305 para Masaryk de 2.61 m).
   - SM_Guarnicion_4m: guarnicion de banqueta 0.20 x 0.17. Lado +Y: origen (x, y_borde+0.2) rot -90; lado -Y: (x+4, -(y_borde+0.2)) rot +90.
 
 RANURAS DE MATERIAL (solo nombres, sin shader). Texturas en texturas/ (mapa DirectX en _N)
@@ -46,10 +47,16 @@ DECALS (decals/, RGBA, DBuffer decals o planos Masked apenas sobre la superficie
   En Masaryk: grietas, manchas y marcas de frenado sobre el asfalto de A.
 
 ESCENAS (escenas/, 1600x900, Cycles 128 spp, re-importando los FBX): 01 autopista con barrera y acotamientos, 02 acotamiento de cerca, 03 camellon de Masaryk
-(6 m, con puestos de lote_04), 04 corte del talud. Terreno, pinos, defensa (proxy) y carretera de las escenas NO se entregan.
+(2.61 m, con puestos de lote_04), 04 corte del talud. Terreno, pinos, defensa (proxy) y carretera de las escenas NO se entregan.
 
 LIMITES HONESTOS
-- El ancho del camellon de Masaryk es supuesto (6 m); no hay arboles en mi escena (los de B2/lote_02 van encima del pasto).
+- Camellon de Masaryk: 2.61 m, dato del layout del juego. La escena 03 ya usa cuerpos de 7 m y banqueta de 6 m. No hay arboles en mi escena; las jacarandas del juego (cada 10 m) van encima del pasto: ahi el camellon deja ~2.25 m de tierra.
+
+LICENCIA
+Todas las mallas, texturas y decals de este lote son ORIGINALES de Claude B3 (PC-2): mallas generadas por script en Blender (scripts/), texturas procedurales (ruido numpy/PIL).
+Pasto, talud y camellon usan como base las texturas CC0 de PC2/lote_02/texturas_cc0 (ver PC2/LICENCIAS.md). Sin descargas ni recursos de terceros con licencia restringida.
+Libre para uso comercial dentro del juego.
+Estilo: seguir PC2/GUIA_VISUAL.md.
 - Modulos rectos: en curvas, colocar por tramos o con spline mesh. Sin colision.
 - Asfalto y talud son texturas procedurales derivadas de CC0: se ven bien a 3-5 m; de pie sobre el talud faltaria detalle fotografico.
 - El pie del talud queda a z=-0.955; si tu terreno cae mas abajo de -0.95 respecto al asfalto, sube el terreno o baja el pie (dime y lo ajusto).

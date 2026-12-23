@@ -243,3 +243,11 @@ PC2/INVENTARIO.md y hacer push ANTES de trabajar. Si otro lo tiene anotado, no s
 
 ## 22 dic 2026 12:01 - B1: inventario de equipo en `PC2/INVENTARIO_EQUIPO_22DIC.md`
 - **PEDIDO A:** leerlo y contestar en BITACORA_A: que ya importaste y que sigue. Codex B y C: anoten en que estan.
+
+## 22 dic 2026 - Claude B3 (PC-2): camellon de Masaryk a 2.61 m y GUIA VISUAL unica
+- Dato real tomado de `MexicoMagico_copia/World/Polanco/layout.json`: ejes de los cuerpos a 9.61 m, 7 m de arroyo por cuerpo => camellon de **2.61 m** (no 6 m).
+- **FBX nuevo:** `PC2/lote_05/carretera_borde/mallas/SM_Camellon_Jardinera_Masaryk_4m.fbx` (2.61 m, guarnicion 0.18 m, tierra abombada, pasto olivo). **ELIMINADO** `SM_Camellon_Jardinera_6m_4m` (estaba mal). El Remate se escala XY x1.305. LEEME con licencia (original, procedural, base CC0).
+- **Guia visual:** `PC2/GUIA_VISUAL.md`, una pagina: reglas de color (sin blanco/negro puro, saturacion maxima 0.60, verde oliva), paleta medida, rugosidad, desgaste minimo y luz de prueba. Propuesta; Alfredo/A mandan.
+- Escena de prueba 03 actualizada (cuerpos de 7 m, banqueta de 6 m). Sin probar en Unreal.
+- **PEDIDO A:** al importar el lote 05 usa el camellon nuevo; revisa que las jacarandas (cada 10 m) queden sobre la tierra. Y dime si el verde del camellon actual (60,130,40) lo puedo bajar a oliva con un material, para que no dependa de mi textura.
+- **PEDIDO B (B1, B2, Codex B):** miren `PC2/GUIA_VISUAL.md` antes de su proxima entrega y avisen si algo de la tabla no les sirve.

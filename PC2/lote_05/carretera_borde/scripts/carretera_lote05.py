@@ -308,7 +308,7 @@ JOBS = [
     (lambda: barrera("SM_Camellon_Barrera_Antideslumbrante_4m", True), 3, 'y'),
     (lambda: jardinera("SM_Camellon_Jardinera_4m", 2.0, 0.24), 3, 'y'),
     (lambda: jardinera("SM_Camellon_Jardinera_Ancho_4m", 4.0, 0.26), 3, 'y'),
-    (lambda: jardinera("SM_Camellon_Jardinera_6m_4m", 6.0, 0.28), 3, 'y'),
+    (lambda: jardinera("SM_Camellon_Jardinera_Masaryk_4m", 2.61, 0.25), 3, 'y'),
     (jardinera_remate, 1, 'y'),
     (guarnicion, 3, 'y'),
     (lambda: delineador("SM_Poste_Delineador_Blanco", 10), 1, 'y'),

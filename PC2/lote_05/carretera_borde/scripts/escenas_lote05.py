@@ -180,22 +180,22 @@ def scene_acotamiento(rng):
 
 def scene_urbano(rng):
     new_scene(); sc = bpy.context.scene
-    # Masaryk: camellon de 6 m entre dos calzadas de 8 m (3..11), banquetas hasta 16 m. Guarnicion en las 4 orillas.
+    # Masaryk REAL (layout.json del juego): camellon 2.61 m, cada cuerpo 7 m (1.305..8.305), banqueta 6 m. Guarnicion en las orillas.
     t = E.make_terrain(); t.location.z = -0.62
     asf = E.make_asphalt()
     acera = E.mk_mat("acera", (0.52, 0.50, 0.47), 0.9)
-    E.plane("calle_n", -60, 140, 3.0, 11.0, 0.0, asf); E.plane("calle_s", -60, 140, -11.0, -3.0, 0.0, asf)
-    E.plane("calle_centro", -60, -4.0, -3.0, 3.0, 0.0, asf)
-    E.plane("acera_n", -60, 140, 11.17, 16.0, 0.17, acera); E.plane("acera_s", -60, 140, -16.0, -11.17, 0.17, acera)
+    E.plane("calle_n", -60, 140, 1.305, 8.305, 0.0, asf); E.plane("calle_s", -60, 140, -8.305, -1.305, 0.0, asf)
+    E.plane("calle_centro", -60, -4.0, -1.305, 1.305, 0.0, asf)
+    E.plane("acera_n", -60, 140, 8.475, 14.3, 0.17, acera); E.plane("acera_s", -60, 140, -14.3, -8.475, 0.17, acera)
     rayas = E.mk_mat("raya_urb", (0.8, 0.8, 0.78), 0.6)
     for x in range(-20, 140, 10):
-        E.plane("raya", x, x + 3, 6.94, 7.06, 0.004, rayas); E.plane("raya", x, x + 3, -7.06, -6.94, 0.004, rayas)
+        E.plane("raya", x, x + 3, 4.8, 4.92, 0.004, rayas); E.plane("raya", x, x + 3, -4.92, -4.8, 0.004, rayas)
     for k in range(0, 36):
         x = -4 + 4 * k
-        inst("SM_Camellon_Jardinera_6m_4m", (x, 0, 0), -90)
-        inst("SM_Guarnicion_4m", (x, 11.2, 0), -90)                # guarnicion de banqueta: ocupa y 11.0..11.2
-        inst("SM_Guarnicion_4m", (x + 4, -11.2, 0), 90)
-    inst("SM_Camellon_Jardinera_Remate", (-4, 0, 0), 90, (3.0, 3.0, 1.0))
+        inst("SM_Camellon_Jardinera_Masaryk_4m", (x, 0, 0), -90)
+        inst("SM_Guarnicion_4m", (x, 8.505, 0), -90)               # guarnicion de banqueta: ocupa y 8.305..8.505
+        inst("SM_Guarnicion_4m", (x + 4, -8.505, 0), 90)
+    inst("SM_Camellon_Jardinera_Remate", (-4, 0, 0), 90, (1.305, 1.305, 1.0))
     for x, y, p in ((10, 5.0, "A"), (38, 9.0, "B"), (70, 6.0, "A")):
         decal(f"D_grietas_asfalto_{p}.png", (x, y), (2.4, 2.4), rng.uniform(0, 360))
     decal("D_mancha_aceite_A.png", (22, 8.4), (1.3, 1.3), 30); decal("D_mancha_aceite_B.png", (54, 4.6), (1.3, 1.3), 80)
@@ -206,7 +206,7 @@ def scene_urbano(rng):
     E.scatter_pines(rng, 70, ymin=30, ymax=140, xr=(-60, 160), clear=())
     o, bg = E.sun_dir(sc, 14, -25, 9.0, (1.0, 0.66, 0.38), sky_rot=215)
     bg.inputs['Strength'].default_value = 0.4
-    E.camera((-10.0, 7.0, 1.2), (24, 1.5, 0.15), 26, fstop=None)
+    E.camera((-10.0, 5.6, 1.2), (24, 0.6, 0.2), 26, fstop=None)
     E.render("escena_03_camellon_urbano", 1600, 900, SAMPLES, exposure=-0.6)
 
 
