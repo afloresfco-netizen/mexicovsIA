@@ -55,3 +55,4 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 | Angel de la Independencia (monumento, ~45 m) | `PC2/monumentos/angel/` | no, falta colocar |
 | Cholula: cerro-piramide y santuario (monumento) | PC2/monumentos/cholula/ (FBX privado solo en PC-2) | si, en copia local P4 |
 - Agua de Veracruz (23 dic): mar con olas, color por profundidad y espuma en orilla y rocas, texturas propias por codigo; `PC2/prototipo4/scripts/agua_datos.py`, `agua_ue.py`, `agua_fotos.py`. En copia local P4; correr despues de 03_ue.py
+- Ciudades junto a la ruta (CDMX con plaza del Angel, Puebla, Veracruz): banquetas, calles interiores, fachadas, mobiliario, puestos, arboles, coches y gente con piezas existentes. Correr al final: PC2/prototipo4/scripts/ciudades_ue.py (etiqueta MMCIU); fotos con ciudades_fotos.py. Aplicado solo en L_MundoAbierto_P4 de PC-2
