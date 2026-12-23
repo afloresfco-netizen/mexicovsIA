@@ -60,6 +60,73 @@ def orm(name, stem):
     return material(name, build)
 
 
+def mundo(name, stem, uv, tint, rough=0.85, manchas=False):
+    """textura proyectada por posicion del mundo (uv = expresion HLSL sobre P en cm), para piezas sin UV utiles"""
+    bc = texture(stem + "_BC.png")
+    def build(m):
+        wp = node(m, unreal.MaterialExpressionWorldPosition, -900, 0)
+        cu = node(m, unreal.MaterialExpressionCustom, -700, 0, code="return " + uv + ";",
+                  output_type=unreal.CustomMaterialOutputType.CMOT_FLOAT2)
+        ci = unreal.CustomInput(); ci.set_editor_property("input_name", "P")
+        cu.set_editor_property("inputs", [ci])
+        mel.connect_material_expressions(wp, "", cu, "P")
+        t = node(m, unreal.MaterialExpressionTextureSample, -500, 0, texture=bc)
+        mel.connect_material_expressions(cu, "", t, "UVs")
+        k = node(m, unreal.MaterialExpressionConstant3Vector, -500, 250, constant=unreal.LinearColor(*tint, 1.0))
+        mul = node(m, unreal.MaterialExpressionMultiply, -250, 0)
+        mel.connect_material_expressions(t, "RGB", mul, "A")
+        mel.connect_material_expressions(k, "", mul, "B")
+        if manchas:
+            cu2 = node(m, unreal.MaterialExpressionCustom, -700, 500, code="return (" + uv + ") * 0.11;",
+                       output_type=unreal.CustomMaterialOutputType.CMOT_FLOAT2)
+            ci2 = unreal.CustomInput(); ci2.set_editor_property("input_name", "P")
+            cu2.set_editor_property("inputs", [ci2])
+            mel.connect_material_expressions(wp, "", cu2, "P")
+            t2 = node(m, unreal.MaterialExpressionTextureSample, -500, 500, texture=bc)
+            mel.connect_material_expressions(cu2, "", t2, "UVs")
+            sq = node(m, unreal.MaterialExpressionMultiply, -250, 500, const_b=2.2)
+            mel.connect_material_expressions(t2, "R", sq, "A")
+            mul2 = node(m, unreal.MaterialExpressionMultiply, -100, 100)
+            mel.connect_material_expressions(mul, "", mul2, "A")
+            mel.connect_material_expressions(sq, "", mul2, "B")
+            mul = mul2
+        mel.connect_material_property(mul, "", unreal.MaterialProperty.MP_BASE_COLOR)
+        const(m, rough, 400, unreal.MaterialProperty.MP_ROUGHNESS)
+    return material(name, build)
+
+
+def piedra_ulua():
+    st = FUE + "/lote_02/texturas_cc0/T_arenisca_sillares_cc0"
+    muro = "float2(P.x + P.y, -P.z) / 900.0"
+    return {"M_Sillar": mundo("M_MON_UluaSillar", st, muro, (.30, .26, .21), manchas=True),
+            "M_Aplanado": mundo("M_MON_UluaMuro", st, muro, (.46, .38, .29), manchas=True),
+            "M_Piso": mundo("M_MON_UluaPiso", st, "P.xy / 900.0", (.32, .28, .23), manchas=True)}
+
+
+def glorieta(x, y, z, hacia):
+    """disco de cantera con borde oscuro y jacarandas alrededor; deja libre la vista desde el camino"""
+    libre = min(math.hypot(q[0][0] - x, q[0][1] - y) - q[1] for q in ruta())
+    radio = max(18.0, min(45.0, libre - 1.0))
+    st = FUE + "/lote_02/texturas_cc0/T_arenisca_sillares_cc0"
+    cil = eal.load_asset("/Engine/BasicShapes/Cylinder")
+    for nombre, r, alto, tinte in (("borde", radio, .16, (.30, .26, .22)), ("piso", radio - 3.0, .20, (.62, .55, .46))):
+        a = actor(cil, "MON_Glorieta_" + nombre, "Monumentos", V(x, y, z + alto - .1), 0.0)
+        a.set_actor_scale3d(unreal.Vector(r * 2, r * 2, .2))
+        a.static_mesh_component.set_material(0, mundo("M_MON_Glorieta_" + nombre, st, "P.xy / 300.0", tinte))
+    arbol = eal.load_asset("/Game/World/Polanco/Meshes/Arboles/SM_PK_Arbol_Jacaranda")
+    frente = math.atan2(hacia[1] - y, hacia[0] - x)
+    n = 0
+    for i in range(16):
+        ang = frente + math.tau * (i + .5) / 16
+        if abs(math.atan2(math.sin(ang - frente), math.cos(ang - frente))) < math.radians(45):
+            continue
+        px, py = x + math.cos(ang) * (radio - 4), y + math.sin(ang) * (radio - 4)
+        if arbol:
+            actor(arbol, "MON_Jacaranda_%02d" % n, "Monumentos", V(px, py, z), i * 47.0)
+            n += 1
+    log("glorieta radio", round(radio), "jacarandas", n)
+
+
 def cho():
     base = MON + "/cholula/texturas/T_cho_iglesia"
     if not os.path.exists(base + "_BC.png"):
@@ -175,7 +242,7 @@ def main_mon():
             m = eal.load_asset("%s/%s/%s" % (DST, nombre, stem))
             if not m:
                 raise RuntimeError("no se importo " + stem)
-            prepare(m, M, nanite=True)
+            prepare(m, {**M, **piedra_ulua()} if nombre == "ulua" else M, nanite=True)
             dx, dy, dz = [pos[i] - ancla[i] for i in range(3)]
             c, s = math.cos(math.radians(yaw)), math.sin(math.radians(yaw))
             px, py = x + dx * c - dy * s, y + dx * s + dy * c
@@ -187,6 +254,8 @@ def main_mon():
                 log("AVISO pieza sobre el camino", stem, round(camino), round(radio_pz))
             if nombre == "teotihuacan":
                 log(stem, "instancias despejadas", despejar(px, py, radio_pz))
+        if nombre == "angel":
+            glorieta(x, y, z, mira)
         puestos[nombre] = {"p": [x, y, z], "alto": ficha["altura_m"], "huella": max(ficha["huella_m"]), "mira_desde": list(mira[:3])}
         log("colocado", nombre, round(x), round(y), round(z), round(yaw))
     json.dump(puestos, open(ROOT + "/data/monumentos_pos.json", "w"), indent=1)
