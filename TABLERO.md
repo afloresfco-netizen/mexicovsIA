@@ -39,3 +39,7 @@ Los modulares reemplazan cubos SOLO junto a la ruta (Masaryk, acceso al Centro, 
 1. **Tanda 1** en `L_MundoAbierto` (muros ya puestos, árboles B2, pasto) → capturas.
 2. **Tanda 2** = el prototipo de 4 estados de PC-2 se escribe DIRECTO en `L_MundoAbierto` (un solo mapa, con respaldo previo): hereda lo de la laptop y suma modulares, Veracruz y teclas 6-9. Scripts y C++ ya preparados en la laptop (sin compilar). Nada se tira: lo de PC-2 y lo de la laptop terminan en el mismo mapa.
 3. La Demo sale de `L_MundoAbierto`. Si algo falla, se restaura el respaldo `_backups/pre_p4`.
+
+## ESTADO 22 dic 21:15 (laptop, un solo mapa)
+- **HECHO y visto en captura:** `L_MundoAbierto` ya trae el prototipo de 4 estados: ruta de 42.3 km, modulares de B1 en CDMX/Edomex/Puebla/Veracruz, palmeras y malecon, teclas 6-9, HUD del estado, arboles de B2 a escala correcta (2,930), muros del lote_03 en las cajas que quedan. C++ compilado. Capturas en `_capturas/prototipo4/`. Respaldo previo en `_backups/pre_p4` (el `_P4` copia se movio a `_backups/p4_copia`; ya no existe como mapa).
+- **Pendiente:** pasto neon (no se encontro la linea del material), caseta, paradero/trailer, ruta completa del 23, empaquetado.

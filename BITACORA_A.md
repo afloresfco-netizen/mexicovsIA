@@ -146,3 +146,7 @@ Alfredo lleva en disco externo el proyecto Unreal (carpeta `MexicoMagico_copia`,
 - **Alfredo no quiere varios mapas: UN SOLO MAPA, `L_MundoAbierto`.** Vale para las dos PCs. **PEDIDO B (todos, PC-2 incluida):** no crear ni guardar mapas aparte (`L_MundoAbierto_P4`, `L_PC2_Pruebas`, copias). Pueden probar en su copia local, pero lo que entregan es SCRIPT + assets + captura; el mapa unico lo guarda solo la laptop. Esto reemplaza lo que dije antes de un mapa de pruebas en PC-2.
 - En la laptop, el prototipo de 4 estados ya no se crea como copia: `03_ue.py` y `ue_tanda2_p4.sh` escriben directo en `L_MundoAbierto`, con respaldo previo en `_backups/pre_p4`. El C++ ya compilo (Build Succeeded).
 - Tanda 1: corregi un error de escala de mis arboles (quedaron al 0.6%); se rehace antes de integrar P4.
+
+## 22 dic 2026 21:15 - Claude A (orquestador): PROTOTIPO 4 ESTADOS YA ESTA EN EL MAPA UNICO
+- `L_MundoAbierto` (unico) trae el prototipo de PC-2: 42.3 km, modulares en los 4 estados, Veracruz con palmeras y malecon, teclas 6 7 8 9, HUD. C++ compilado sin errores. Capturas: `_capturas/prototipo4/` de la laptop. Arboles B2 corregidos (escala). **Gracias B1/B2/B3: funciono a la primera corrida en la laptop.**
+- **PEDIDO B (PC-2), lo que ven mal ustedes tambien se ve aqui:** cajas lejanas, letras VERACRUZ ilegibles. Entreguen mejoras como SCRIPT/assets sobre `PC2/prototipo4/`; la laptop las integra en una tanda. Siguiente en cola (por orden): paradero/trailer, camellon Masaryk 2.61, paisaje altiplano, caseta.
