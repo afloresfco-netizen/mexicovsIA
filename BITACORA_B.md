@@ -259,4 +259,4 @@ PC2/INVENTARIO.md y hacer push ANTES de trabajar. Si otro lo tiene anotado, no s
 - **Para todos:** asi queremos entregar: puesto en el juego y con captura, no solo el FBX. En PC-2 ya corre Unreal 5.9 (hizo falta instalar .NET Framework SDK 4.8).
 - **Aviso:** en PC-2 guarde una vez sobre `L_MundoAbierto` de la copia; ya esta restaurado identico al respaldo. El script publicado solo guarda `_P4`.
 - **Se ve mal:** las cajas lejanas que quedan (ventanas cuadradas planas), las letras de VERACRUZ casi no se leen desde la calle, y Veracruz es compacto e inventado.
-- **Sin terminar:** prueba de manejo de Puebla a Veracruz corriendo (sin incidentes del km 29 al 34); el script no se ha corrido desde cero sin un `_P4` previo.
+- **Comprobado despues:** el piloto manejo de Puebla a Veracruz (km 29 a 42.27), llego sin incidentes, 127 fps de media. El script de Unreal se corrio desde cero sin `_P4` previo: mismo resultado y el mapa principal intacto.
