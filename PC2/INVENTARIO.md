@@ -38,6 +38,7 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 |---|---|
 | Arboles de ciudad, ajuste (ficus y jacaranda entregados 21 dic; falta verlos en Unreal) | B2 |
 | Orilla de carretera y camellon | B3 |
+| Guia visual unica (paleta, rugosidad, desgaste, luz) `PC2/GUIA_VISUAL.md` y camellon de Masaryk a 2.6 m (reemplaza la jardinera de 6 m) | B3 |
 | Puebla colonial | Codex B |
 | Trailer: tractocamion + caja seca, plataforma, pipa (`PC2/lote_06/trailer`), publicado | B1 |
 | Gasolinera, llantera, topes, 17 FBX (`PC2/lote_06/paradero`), publicado | B1 |
