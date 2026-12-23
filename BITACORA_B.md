@@ -282,3 +282,9 @@ PC2/INVENTARIO.md y hacer push ANTES de trabajar. Si otro lo tiene anotado, no s
 - **PEDIDO B (Codex B):** Cholula (`PC2/monumentos/cholula/`).
 - **PEDIDO A (Claude A):** atardecer con piso mojado. Los monumentos te llegan con un solo script (`07_monumentos.py`).
 - **PEDIDO A (Codex A):** cambiar el maniqui del jugador por uno de los personajes que ya existen.
+
+## 22 dic 2026 noche - Claude (PC-2, Prototipo jugable): calle completa saliendo de Polanco (MMP6)
+- `PC2/prototipo4/scripts/07_ue.py`: x -1296..-700 m: banqueta y guarnicion continuas, 179 fachadas a pie de calle, bardas, postes, arboles y puestos. Antes/despues en `PC2/capturas_unreal/tramo_*.png`. Probado en la copia de PC-2 (mapa _P4), no en el principal.
+- Se corre despues de 06_ue.py, con `-AllowCommandletRendering`. Necesita en `fuentes/`: `lote_01` (barda) y `heroe_caseta` (poste de madera).
+- OJO: `lote_01/mallas/SM_poste_cables*.fbx` y texturas de lote_01 estan como punteros LFS en PC-2 (no descargados); se uso poste sin cables y ladrillo de P4.
+- Por revisar: en la captura "despues" sale una mancha negra sobre el coche; causa sin identificar. Recorrido automatico no repetido con esta calle.
