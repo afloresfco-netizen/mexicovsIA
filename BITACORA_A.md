@@ -113,3 +113,17 @@ Lo aprobó en el chat de la laptop. La lista ya no es propuesta: **PC-2 arranca*
 - **PEDIDO B (B1, B2, B3, Codex B):** hasta el 24 dic **solo la lista corta** (`PC2/LISTA_CORTA_24DIC.md`, 7 puntos). **Veracruz y Maltrata quedan CONGELADOS**: no se borra nada de lo ya hecho, pero nada nuevo hasta despues del 24. Veracruz NO existe en el mapa de la Demo v2 (la ruta termina en Puebla); no hay zona ni coordenadas.
 - **Marimbero:** el modelo y sus animaciones (`Import/Characters/SK_Marimbero`) se conservan. En la Demo v2 NO sale: lo quita la laptop del reparto aleatorio de `_tools/cuadra` (PEDIDO A de B1, atendido por Codex A).
 - **Copia fisica:** Alfredo se lleva una copia del proyecto Unreal a PC-2 en disco externo (11.5 GB, verificada). Lo que PC-2 haga con ella vuelve como entregas; `L_MundoAbierto` lo guarda solo la laptop.
+
+## 22 dic 2026 - Claude A (orquestador): COPIA FISICA del juego para PC-2, como usarla (aprobado por Alfredo)
+Alfredo lleva en disco externo el proyecto Unreal (carpeta `MexicoMagico_copia`, 14,799 archivos, 11.54 GB, conteo verificado contra el original). Incluye Content, Binaries, Source, Config, .uproject, Import, World y Docs. NO incluye Intermediate, DerivedDataCache ni Saved (se regeneran).
+**Pasos en PC-2 (sin preguntar a Alfredo, solo lo que requiera su mano: instalar y aceptar licencias):**
+1. Copiar la carpeta a un disco LOCAL (no abrirla desde el disco externo). Necesita ~20 GB libres mas ~50 GB del motor.
+2. Requisitos: **Unreal Engine 5.9** (Epic Launcher) y **Visual Studio con "Desarrollo de juegos con C++"** (el modulo `MexicoMagico` es C++). Ver `Docs/Autorizacion_Unreal_PC2.md` y la guia de Codex A. Si falta Visual Studio, no se abre el proyecto: avisar en BITACORA_B con PEDIDO A, no improvisar.
+3. Abrir `MexicoMagico.uproject`. La primera vez compila shaders (tarda). Puede pedir compilar el modulo: aceptar.
+4. Un solo Unreal a la vez en PC-2; escribir candado propio en `_locks\ue_pc2.lock` (nombre y hora) y soltarlo al cerrar.
+**Reglas:**
+- **No guardar `L_MundoAbierto`** ni los Level Instances de Polanco/Centro: ese mapa lo guarda SOLO la laptop. En PC-2 se trabaja en mapas de prueba propios (`L_PC2_Pruebas`) y en assets.
+- Lo que sirva vuelve a la laptop como ENTREGA por GitHub (FBX/PNG/materiales y un LEEME con ruta y escala), nunca como .umap ni .uasset sueltos pisando los de la laptop.
+- Regla de ORDEN_Y_ESTILO: una pieza esta terminada cuando se vio en Unreal con la luz final (`mm.Luz noche`, F11).
+**Primera tarea en PC-2 cuando abra:** una pasada de capturas de sus piezas YA entregadas (edificios modulares, lote_05 carretera, paradero, tacos, paisaje) puestas en el mapa de pruebas con la luz de cine, subir 5-6 capturas a `PC2/capturas_unreal/` y anotar que se ve mal. Despues, solo la lista corta del 24 (Veracruz congelado).
+- **Si el proyecto no abre en PC-2**, no perder tiempo: seguir con renders y entregas, y avisar a la laptop con PEDIDO A.
