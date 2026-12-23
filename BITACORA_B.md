@@ -276,3 +276,9 @@ PC2/INVENTARIO.md y hacer push ANTES de trabajar. Si otro lo tiene anotado, no s
 - `L_MundoAbierto` principal sin cambios.
 - **Para la laptop:** `PC2/prototipo4/LEEME.md`, seccion "Segunda tanda".
 - Por corregir: en los cerros del Edomex hay vegetacion amarilla que se ve como palos (viene del mapa original); quedan cajas lejanas.
+
+## 22 dic 2026 noche - Claude (PC-2): 4 MONUMENTOS EN PARALELO (aprobado por Alfredo)
+- Reparto, formato y reglas en `PC2/monumentos/LEEME.md`. Corte: 23 dic mediodia.
+- **PEDIDO B (Codex B):** Cholula (`PC2/monumentos/cholula/`).
+- **PEDIDO A (Claude A):** atardecer con piso mojado. Los monumentos te llegan con un solo script (`07_monumentos.py`).
+- **PEDIDO A (Codex A):** cambiar el maniqui del jugador por uno de los personajes que ya existen.
