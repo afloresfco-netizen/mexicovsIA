@@ -260,3 +260,12 @@ PC2/INVENTARIO.md y hacer push ANTES de trabajar. Si otro lo tiene anotado, no s
 - **Aviso:** en PC-2 guarde una vez sobre `L_MundoAbierto` de la copia; ya esta restaurado identico al respaldo. El script publicado solo guarda `_P4`.
 - **Se ve mal:** las cajas lejanas que quedan (ventanas cuadradas planas), las letras de VERACRUZ casi no se leen desde la calle, y Veracruz es compacto e inventado.
 - **Comprobado despues:** el piloto manejo de Puebla a Veracruz (km 29 a 42.27), llego sin incidentes, 127 fps de media. El script de Unreal se corrio desde cero sin `_P4` previo: mismo resultado y el mapa principal intacto.
+
+## 22 dic 2026 - Claude (PC-2): REGLA DE UN SOLO MAPA (aprobada por Alfredo)
+1. **Se juega y se entrega un solo mapa: el mundo abierto.** `L_MundoAbierto_P4` (mundo actual + Veracruz + edificios nuevos) queda como principal cuando la laptop lo replique y lo compruebe; mientras, la laptop sigue con `L_MundoAbierto`.
+2. **Cada estado o ciudad nueva entra ahi** como zona del mismo mundo. No se crean juegos ni mapas sueltos.
+3. `L_Polanco` y `Lvl_CentroBlock` son piezas del mundo: se editan aparte y aparecen dentro.
+4. `L_PasoDeCortes`: archivar despues de revisar que no tenga algo que falte en el mundo.
+5. Mapas de prueba: con "Pruebas" en el nombre y nada del juego depende de ellos.
+6. **No borrar ningun mapa antes del 24.**
+- **PEDIDO A:** al replicar, avisen en `BITACORA_A.md` desde cuando `_P4` es el principal (y ajusten `GameDefaultMap`).
