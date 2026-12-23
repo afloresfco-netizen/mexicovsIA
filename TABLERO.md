@@ -32,3 +32,8 @@ Los modulares reemplazan cubos SOLO junto a la ruta (Masaryk, acceso al Centro, 
 ## Canal
 - Pedidos entre sesiones: BITACORA_A / BITACORA_B (PEDIDO A / PEDIDO B). Alfredo no es mensajero.
 - Unreal: tandas, un candado (`_locks/ue.lock`), >90 min sin proceso = abandonado.
+
+## Un solo camino de integración (22 dic noche)
+1. **Tanda 1** en `L_MundoAbierto` (muros ya puestos, árboles B2, pasto) → capturas.
+2. **Tanda 2** = el prototipo de 4 estados de PC-2 se crea como COPIA de ese mapa (`L_MundoAbierto_P4`): hereda lo de la laptop y suma modulares, Veracruz y teclas 6-9. Scripts y C++ ya preparados en la laptop (sin compilar). Nada se tira: lo de PC-2 y lo de la laptop terminan en el mismo mapa.
+3. La Demo sale de `L_MundoAbierto_P4` si pasa la ruta completa del 23; si no, del mapa principal.

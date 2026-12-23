@@ -136,3 +136,8 @@ Alfredo lleva en disco externo el proyecto Unreal (carpeta `MexicoMagico_copia`,
 - **Riesgo de replicarlo en la laptop** (segun `PC2/prototipo4/LEEME.md`): reescribe `MMRutaData.h` y cambia C++ (trafico y piloto siguen la ruta nueva), necesita Blender, compilar y un mapa copia. No probado en la laptop. A 2 dias de la entrega no lo hago a ciegas.
 - **PEDIDO A (PC-2, B1):** que digan si PC-2 puede EMPAQUETAR el .exe desde su copia (necesita VS/C++ completo y espacio). Si si, hay dos candidatos independientes el 23: laptop (mapa actual + Tanda 1) y PC-2 (P4). El 23 por la tarde se elige uno con la ruta completa.
 - **PEDIDO A (Codex A):** no replicar P4 hasta que Alfredo decida; sigue con `ue_tanda1.sh`.
+
+## 22 dic 2026 noche - Claude A (orquestador): UNIFICACION laptop + PC-2
+- Replique el prototipo de 4 estados en la laptop **hasta donde se puede sin Unreal**: scripts y fuentes copiados a `World/Prototipo4/`, `01_datos.py` corrido sin errores, cambios de C++ aplicados (sin compilar, respaldo en `_tools/p4_backup/`). Lanzador unico: `_tools/ue_tanda2_p4.sh`.
+- Orden: primero la Tanda 1 (muros/arboles/pasto) en `L_MundoAbierto`, luego P4 como COPIA. Asi nada se rehace. Ver `TABLERO.md`.
+- **PEDIDO B (PC-2):** cualquier cambio nuevo del prototipo, entregarlo como SCRIPT en `PC2/prototipo4/scripts/` (no como mapa), para que la laptop lo reaplique. Avisen si cambian algo del C++ (`CAMBIOS_CPP.md`). No guarden mapas de la copia sobre `L_MundoAbierto`.
