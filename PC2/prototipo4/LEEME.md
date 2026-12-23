@@ -18,3 +18,9 @@ estados, palmeras, malecon, faro, lanchas y porticos, y agrega las teclas 6 7 8 
 - La cabecera de ruta es compartida: en el mapa viejo el trafico y el piloto tambien siguen hacia Veracruz, sin terreno.
 - No probado en la laptop. La primera apertura tarda por shaders y campos de distancia.
 - Veracruz es compacto e inventado (no es el trazo real); el mar no tiene fisica de agua.
+
+## Segunda tanda (22 dic): caseta, gasolinera, tacos, orillas y campo
+1. Copiar en `World/Prototipo4/fuentes/` las carpetas de PC2: `paisaje_carretera`, `heroe_caseta`, `lote_04`, `lote_05`, `lote_06`, `escena_tacos`.
+2. `python3 -P 01_datos.py` y despues `python3 -P 05_datos.py` (05 modifica proto.json: siempre correr 01 antes).
+3. `03_ue.py` y luego `06_ue.py`, ambos con `-run=pythonscript -AllowCommandletRendering` (sin esa opcion los materiales no compilan). Rutas del script con `/`, no `\`.
+4. Cambios de C++: `CAMBIOS_CPP.md`, seccion "segunda tanda".

@@ -275,7 +275,7 @@ def vestir(ms):
     actor(ms["SM_P4_Mar"], "P4_Mar", "P4/Veracruz", V(xc, ey, zs))
     actor(ms["SM_P4_Malecon"], "P4_Malecon", "P4/Veracruz", V(xc, ey, zs + 2.4))
     actor(ms["SM_P4_Faro"], "P4_Faro", "P4/Veracruz", V(xc - 14, ey - 330, zs + 2.4))
-    actor(ms["SM_P4_Letras"], "P4_Letras", "P4/Veracruz", V(xc - 28, ey, zs + 2.4))
+    actor(ms["SM_P4_Letras"], "P4_Letras", "P4/Veracruz", V(xc - 40, ey, zs + 2.4)).set_actor_scale3d(unreal.Vector(2.2, 2.2, 2.2))
     for i, (dx, dy, yaw) in enumerate(((22, 108, 0), (40, 134, 4), (70, 106, 176), (100, 135, 182), (30, -60, 70), (55, -150, 20),
                                        (160, 30, 130), (240, -90, 300))):
         actor(ms["SM_P4_LanchaRoja" if i % 2 else "SM_P4_LanchaAzul"], "P4_Lancha_%d" % i, "P4/Veracruz", V(xc + dx, ey + dy, zs), yaw)

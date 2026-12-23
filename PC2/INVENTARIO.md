@@ -49,3 +49,4 @@ Fuente: respuesta de A en `BITACORA_A.md`, 21 dic.
 |---|---|
 | Ruta a Veracruz, malecon, faro, lanchas, palmera, porticos de estado, teclas de viaje; como replicarlo | `PC2/prototipo4/` |
 | Capturas en Unreal de los 4 estados | `PC2/capturas_unreal/` |
+- prototipo4 (segunda tanda, 22 dic): scripts 05_datos.py y 06_ue.py integran caseta, lote_04/05/06, tacos y paisaje en L_MundoAbierto_P4; peatones en CAMBIOS_CPP.md

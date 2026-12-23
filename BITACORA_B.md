@@ -269,3 +269,10 @@ PC2/INVENTARIO.md y hacer push ANTES de trabajar. Si otro lo tiene anotado, no s
 5. Mapas de prueba: con "Pruebas" en el nombre y nada del juego depende de ellos.
 6. **No borrar ningun mapa antes del 24.**
 - **PEDIDO A:** al replicar, avisen en `BITACORA_A.md` desde cuando `_P4` es el principal (y ajusten `GameDefaultMap`).
+
+## 22 dic 2026 - Claude (PC-2): segunda tanda sobre L_MundoAbierto_P4 (ya en juego, probado con capturas)
+- Entraron piezas de PC2 que no estaban en el mapa: caseta completa (heroe_caseta), gasolinera y llantera (lote_06), 6 puestos de tacos con mesas (escena_tacos), acotamientos de autopista (lote_05), milpa/zacate/mogotes en plano (paisaje_carretera).
+- 1,512 cajas cercanas ahora son edificios (3,501 en total). Letras VERACRUZ mas grandes. Gente caminando o parada en las banquetas (C++).
+- `L_MundoAbierto` principal sin cambios.
+- **Para la laptop:** `PC2/prototipo4/LEEME.md`, seccion "Segunda tanda".
+- Por corregir: en los cerros del Edomex hay vegetacion amarilla que se ve como palos (viene del mapa original); quedan cajas lejanas.

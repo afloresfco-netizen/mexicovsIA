@@ -123,3 +123,90 @@ Sin esto, viajar a una zona mas baja cuenta como caida y el rescate regresa al j
 ```cpp
 	void Olvidar(AActor* Actor) { Tracked.Remove(Actor); }
 ```
+
+## 22 dic (segunda tanda): gente en las banquetas y puntos de foto
+En `MMMundoSubsystem.h`: struct `FMMPeaton {TWeakObjectPtr<AActor> Actor; float S, Right, Speed; int32 Dir;}` antes de `FMMHighwayCar`; en la clase `void UpdatePeatones(float DeltaTime);` y `TArray<FMMPeaton> Peatones;`.
+En `Tick`, despues de `TravelKeys();`: `if (bStarted) { UpdatePeatones(FMath::Min(DeltaTime, 0.1f)); }`
+Includes: `Animation/SkeletalMeshActor.h`, `Animation/AnimSequence.h`, `Engine/SkeletalMesh.h`. Funcion nueva:
+
+```cpp
+// gente en las banquetas de las calles fuera del Centro y Polanco (esas traen la suya)
+void UMMMundoSubsystem::UpdatePeatones(float DeltaTime)
+{
+	const APawn* Player = UGameplayStatics::GetPlayerPawn(this, 0);
+	if (!Player || Main.P.Num() < 2)
+	{
+		return;
+	}
+	const FVector Here = Player->GetActorLocation();
+	const float PlayerS = Main.S[PlayerIndex];
+
+	for (int32 n = Peatones.Num() - 1; n >= 0; --n)
+	{
+		AActor* A = Peatones[n].Actor.Get();
+		if (!A || FVector::Dist2D(A->GetActorLocation(), Here) > 13000.0f)
+		{
+			if (A)
+			{
+				A->Destroy();
+			}
+			Peatones.RemoveAtSwap(n);
+		}
+	}
+
+	if (Peatones.Num() < 36)
+	{
+		FMMPeaton P;
+		P.S = PlayerS + FMath::FRandRange(-6000.0f, 11000.0f);
+		P.Right = (FMath::RandBool() ? 1.0f : -1.0f) * FMath::FRandRange(980.0f, 1150.0f);
+		P.Dir = FMath::RandBool() ? 1 : -1;
+		P.Speed = FMath::RandRange(0, 3) == 0 ? 0.0f : FMath::FRandRange(95.0f, 135.0f);
+		int32 Kind = 0;
+		const FVector Center = Main.At(P.S, 0.0f, 1, nullptr, &Kind);
+		if (P.S > 500.0f && P.S < Main.Total() - 500.0f && Kind == 0 && !InBlock(Center, 3000.0f))
+		{
+			static const TCHAR* Names[] = {TEXT("Man1"), TEXT("Man2"), TEXT("Man3"), TEXT("Woman1"), TEXT("Woman2"), TEXT("Chacal"),
+				TEXT("Montachoques"), TEXT("Gotica"), TEXT("Karen"), TEXT("Homeless"), TEXT("Marimbero")};
+			// el marimbero solo sale en Veracruz
+			const FString Name = Names[FMath::RandRange(0, Center.X > 2930000.0f ? 10 : 9)];
+			const FString Dir = FString::Printf(TEXT("/Game/Characters/NPC/%s/"), *Name);
+			USkeletalMesh* Mesh = LoadObject<USkeletalMesh>(nullptr, *(Dir + TEXT("SK_") + Name + TEXT(".SK_") + Name));
+			const FString Clip = FString::Printf(TEXT("A_%s_%s"), *Name, P.Speed > 0.0f ? TEXT("Walk") : TEXT("Idle"));
+			UAnimSequence* Anim = LoadObject<UAnimSequence>(nullptr, *(Dir + TEXT("Anims/") + Clip + TEXT(".") + Clip));
+			FVector Spot = Main.At(P.S, P.Right, 1);
+			FHitResult Hit;
+			if (Mesh && Anim && GetWorld()->LineTraceSingleByChannel(Hit, Spot + FVector(0, 0, 150.0f), Spot - FVector(0, 0, 300.0f), ECC_Visibility))
+			{
+				ASkeletalMeshActor* Actor = GetWorld()->SpawnActor<ASkeletalMeshActor>(Hit.ImpactPoint, FRotator::ZeroRotator);
+				if (Actor)
+				{
+					Actor->Tags.Add(WorldTag);
+					USkeletalMeshComponent* Body = Actor->GetSkeletalMeshComponent();
+					Body->SetMobility(EComponentMobility::Movable);
+					Body->SetSkeletalMeshAsset(Mesh);
+					Body->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+					Body->PlayAnimation(Anim, true);
+					P.Actor = Actor;
+					Peatones.Add(P);
+				}
+			}
+		}
+	}
+
+	for (FMMPeaton& P : Peatones)
+	{
+		AActor* A = P.Actor.Get();
+		if (!A)
+		{
+			continue;
+		}
+		P.S += P.Speed * P.Dir * DeltaTime;
+		FVector Forward;
+		const FVector Spot = Main.At(P.S, P.Right, 1, &Forward);
+		const float Yaw = (Forward * float(P.Dir)).Rotation().Yaw - 90.0f; // la malla mira hacia +Y
+		A->SetActorLocationAndRotation(FVector(Spot.X, Spot.Y, A->GetActorLocation().Z), FRotator(0.0f, Yaw, 0.0f));
+	}
+}
+
+```
+Fotos: `TravelTo` acepta 4 destinos mas (caseta 639500, gasolinera 1853200, tacos 169550, autopista 1100000, en cm de X), giro de camara `{0,0,0,0,0,48,72,0}` y `RunPhotos` hace 8 capturas.
